@@ -1,0 +1,23 @@
+<?xml version="1.0"?>
+<sdf version="1.9">
+    <model name="marker_green">
+      <static>true</static>
+      <pose>3.5 1.0 0.3 0 0 0</pose>
+      <link name="body">
+        <collision name="collision">
+          <geometry>
+            <box><size>0.25 0.25 0.6</size></box>
+          </geometry>
+        </collision>
+        <visual name="visual">
+          <geometry>
+            <box><size>0.25 0.25 0.6</size></box>
+          </geometry>
+          <material>
+            <ambient>0 1 0 1</ambient>
+            <diffuse>0 1 0 1</diffuse>
+          </material>
+        </visual>
+      </link>
+    </model>
+    </sdf>
