@@ -6,7 +6,7 @@ from nav2_msgs.action import NavigateToPose
 from rclpy.action import ActionClient
 from rclpy.node import Node
 
-from frontier_layout1_clearance_test import preview, read_inputs
+from scripts.frontier_layout1_clearance_test import preview, read_inputs
 
 
 def navigate(node, client, frame, x, y):

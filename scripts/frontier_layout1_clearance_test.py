@@ -9,7 +9,7 @@ from rclpy.qos import DurabilityPolicy, QoSProfile, ReliabilityPolicy
 from rclpy.time import Time
 from tf2_ros import Buffer, TransformException, TransformListener
 
-from frontier_demo import (
+from scripts.frontier_demo import (
     cells_with_clearance,
     connected_groups,
     distances_from,
