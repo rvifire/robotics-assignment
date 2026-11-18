@@ -1,8 +1,11 @@
 '''
 Monte Carlo Localisation Core
+
+Particle Filter for localisation
 '''
-import numpy as np
 import math
+
+import numpy as np
 
 
 def normalise_angle(angle):
@@ -10,7 +13,6 @@ def normalise_angle(angle):
     Normalise an angle (or array of angles) in between -pi and pi
 
     Parameters:
-
     angle : float or ndarray
     '''
     return np.arctan2(np.sin(angle), np.cos(angle))
@@ -129,3 +131,62 @@ class ParticleFilter:
         self.weights = np.empty(shape=self.n_particles)
         self.weights.fill(1/self.n_particles)
 
+    def update_weights(self, mm, angle_min, angle_increment, range_min, range_max, ranges, x_sens_off, y_sens_off):
+        '''
+        Weight every particle based on the fitness of the given laser scan at its given pose
+
+        Parameters:
+        mm : MeasurementModel
+            Measurement model build from recent map
+        angle_min : float
+            Angle of first beam relative to heading
+        angle_increment : float
+            Angle between consecutive beams
+        range_min : float
+            Minimum beam range
+        range_max : float
+            Maximum beam range
+        ranges : ndarray 
+            Range of every beam in the scan
+        x_sens_off : float
+            Sensor offset in x axis relative to robot center
+        y_sens_off : float
+            Sensor offset in y axis relative to robot center
+        '''
+
+        # Build array of angles for each beam        
+        angles = angle_min + (np.arange(len(ranges)) * angle_increment)
+
+        ranges = np.asarray(ranges)
+
+        valid = (ranges >= range_min) & (ranges <= range_max)
+
+        # Discard beams which are not valid
+        angles = angles[valid]
+        ranges = ranges[valid]
+
+        # Calculate endpoints and lookup likelihood grid
+        x_end, y_end = mm.calculate_endpoints(self.particles, ranges, angles, x_sens_off, y_sens_off)
+
+        p = mm.endpoint_lookup(x_end, y_end)
+
+        # Multiply likelihoods together
+        q = np.prod(p, axis=1)
+
+        # Normalise weights
+        self.weights = q / np.sum(q)
+
+        return q
+
+    def resample(self):
+        '''
+        Resample particles with replacement according to weights
+        '''
+        
+        # replace=True handles bootstrap sampling with replacement
+        self.particles = self.rand.choice(a=self.particles, size=self.n_particles, replace= True, p=self.weights, shuffle=False)
+
+        # Reset weights
+        self.weights = np.empty(shape=self.n_particles)
+        self.weights.fill(1/self.n_particles)
+    
