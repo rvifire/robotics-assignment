@@ -189,4 +189,17 @@ class ParticleFilter:
         # Reset weights
         self.weights = np.empty(shape=self.n_particles)
         self.weights.fill(1/self.n_particles)
+
+    def estimate_pose(self):
+        '''
+        Compute estimated pose as weighted sum of all particle positions and headings
+        '''
+        x = self.particles[:, 0]
+        y = self.particles[:, 1] 
+        theta = self.particles[:, 2]
+        x_pos = np.sum(x*self.weights)
+        y_pos = np.sum(y*self.weights)
+        heading = np.arctan2(np.sum(np.sin(theta)*self.weights), np.sum(np.cos(theta)*self.weights))
+
+        return (x_pos,y_pos,heading)
     
