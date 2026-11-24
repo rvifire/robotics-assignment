@@ -1,5 +1,5 @@
 from argparse import ArgumentParser
-from math import floor, hypot
+from math import floor, hypot, ceil
 from time import monotonic
 
 import rclpy
@@ -106,6 +106,15 @@ def preview(
     }
     groups = connected_groups(frontiers)
     print(f"可达前沿：{len(frontiers)} 格，分成 {len(groups)} 组")
+
+    sr, sc = start
+    n = ceil(0.265 / size)
+    free = free | {
+        (sr + dr, sc + dc)
+        for dr in range(-n, n + 1)
+        for dc in range(-n, n + 1)
+        if hypot(dr, dc) * size <= 0.265
+    }
 
     safe_cells = cells_with_clearance(free, size, radius=0.215)
     if start not in safe_cells:
