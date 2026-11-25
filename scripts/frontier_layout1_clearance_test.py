@@ -39,6 +39,8 @@ def read_inputs(node, fresh_map=False):
     listener = TransformListener(tf_buffer, node)
 
     deadline = monotonic() + 15
+
+    last_error = None
     try:
         while rclpy.ok() and monotonic() < deadline:
             rclpy.spin_once(node, timeout_sec=0.2)
@@ -48,11 +50,15 @@ def read_inputs(node, fresh_map=False):
                 transform = tf_buffer.lookup_transform(
                     latest_map.header.frame_id, "base_link", Time()
                 )
-            except TransformException:
+            except TransformException as error:
+                last_error = error
                 continue
             return latest_map, transform.transform.translation
-        missing = "/map" if latest_map is None else "地图到 base_link 的 TF"
-        raise SystemExit(f"等待超时，没有收到 {missing}")
+        if not rclpy.ok():
+            raise SystemExit("ROS shut down while waiting")
+        if latest_map is None:
+            raise SystemExit("等待超时，没有收到 /map")
+        raise SystemExit(f"Timed out waiting for the map to base_link TF: {last_error}")
     finally:
         listener.unregister()
         node.destroy_subscription(subscription)
