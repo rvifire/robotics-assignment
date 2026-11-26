@@ -1,4 +1,5 @@
 from argparse import ArgumentParser
+from time import sleep
 
 import rclpy
 from action_msgs.msg import GoalStatus
@@ -7,6 +8,10 @@ from rclpy.action import ActionClient
 from rclpy.node import Node
 
 from scripts.frontier_layout1_clearance_test import preview, read_inputs
+
+
+class NavigationFailed(Exception):
+    """Nav2 rejected or aborted a goal; the robot's state is still known."""
 
 
 def navigate(node, client, frame, x, y):
@@ -18,10 +23,10 @@ def navigate(node, client, frame, x, y):
 
     print(f"发送目标 ({x:.3f}, {y:.3f}) 米", flush=True)
     request = client.send_goal_async(goal)
-    rclpy.spin_until_future_complete(node, request)
+    rclpy.spin_until_future_complete(node, request, timeout_sec=15.0)
     handle = request.result()
     if not handle.accepted:
-        raise SystemExit("Nav2 拒绝目标，停止探索")
+        raise NavigationFailed("Nav2 Rejects Goal")
 
     result = handle.get_result_async()
     rclpy.spin_until_future_complete(node, result, timeout_sec=90.0)
@@ -35,8 +40,8 @@ def navigate(node, client, frame, x, y):
 
     response = result.result()
     if response.status != GoalStatus.STATUS_SUCCEEDED:
-        raise SystemExit(
-            f"导航失败，停止探索。状态 {response.status}，"
+        raise NavigationFailed(
+            f"导航失败。状态 {response.status}，"
             f"错误码 {response.result.error_code}，{response.result.error_msg}"
         )
 
@@ -59,6 +64,7 @@ def main():
             raise SystemExit("没有连接到 Nav2 导航服务器")
 
         history = list(args.visited)
+        failures = 0
 
         for number in range(1, args.rounds + 1):
             print(f"\n第 {number} 轮", flush=True)
@@ -68,8 +74,17 @@ def main():
                 grid, position, min_distance=0.50,
                 history=history, strategy=args.strategy
             )
-            navigate(node, client, grid.header.frame_id, x, y)
             history.append((x, y))
+            try:
+                navigate(node, client, grid.header.frame_id, x, y)
+            except NavigationFailed as error:
+                failures += 1
+                print(f"第 {number} 轮失败：{error} ({failures}/5)", flush=True)
+                if failures >= 5:
+                    raise SystemExit("Continuous navigation failure, aborting")
+                sleep(2)
+                continue
+            failures = 0
             print(f"第 {number} 轮到达成功，已记录目标", flush=True)
 
         print(f"已达到 {args.rounds} 轮上限，停止探索。")
