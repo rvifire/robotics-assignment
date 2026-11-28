@@ -35,7 +35,7 @@ def navigate(node, client, frame, x, y):
         rclpy.spin_until_future_complete(node, cancel, timeout_sec=5.0)
         rclpy.spin_until_future_complete(node, result, timeout_sec=5.0)
         if result.done() and result.result().status == GoalStatus.STATUS_CANCELED:
-            raise SystemExit("本轮超时，Nav2 已确认取消，停止探索")
+            raise NavigationFailed("Timed out after 90 s; Nav2 confirmed the cancel")
         raise SystemExit("本轮超时，已请求取消，请检查小车和 Nav2 状态")
 
     response = result.result()
