@@ -40,6 +40,7 @@ def generate_launch_description():
             "/camera/image@sensor_msgs/msg/Image[gz.msgs.Image",
             "/camera/depth_image@sensor_msgs/msg/Image[gz.msgs.Image",
             "/camera/camera_info@sensor_msgs/msg/CameraInfo[gz.msgs.CameraInfo",
+            "/joint_states@sensor_msgs/msg/JointState[gz.msgs.Model",
         ],
         output="screen",
     )
@@ -108,6 +109,15 @@ def generate_launch_description():
         output="screen",
     )
 
+    noisy_odom = ExecuteProcess(
+        cmd=[
+            "python3", "-m", "localisation.noisy_odometry",
+            "--ros-args", "-p", "use_sim_time:=true",
+            "-p", "noise_scale:=0.06",
+        ],
+        output="screen",
+    )
+
     localisation = ExecuteProcess(
         cmd=[
             "python3", "-m", "localisation.localisation_node",
@@ -142,7 +152,7 @@ def generate_launch_description():
         DeclareLaunchArgument("explore", default_value="true", choices=["true", "false"]),
         DeclareLaunchArgument("strategy", default_value="most-visible", choices=["nearest", "most-visible"]),
         DeclareLaunchArgument("rounds", default_value="5"),
-        gazebo, robot, bridge, detector, lidar_tf, camera_tf, ground_truth, localisation,rviz,
+        gazebo, robot, bridge, detector, lidar_tf, camera_tf, ground_truth, noisy_odom, localisation,rviz,
         TimerAction(period=1.0, actions=[slam]),
         TimerAction(period=3.0, actions=[nav2]),
         TimerAction(period=15.0, actions=[frontier])
