@@ -5,7 +5,7 @@ from time import monotonic
 
 import rclpy
 from action_msgs.msg import GoalStatus
-from nav2_msgs.action import ComputePathToPose, NavigateToPose, Spin
+from nav2_msgs.action import BackUp, ComputePathToPose, NavigateToPose, Spin
 from nav_msgs.msg import OccupancyGrid
 from rclpy.action import ActionClient
 from rclpy.node import Node
@@ -59,6 +59,7 @@ class Mission(Node):
         self.planner = ActionClient(self, ComputePathToPose, "/compute_path_to_pose")
         self.navigator = ActionClient(self, NavigateToPose, "/navigate_to_pose")
         self.spinner = ActionClient(self, Spin, "/spin")
+        self.backer = ActionClient(self, BackUp, "/backup")
 
     def on_map(self, msg):
         self.latest_map = msg
@@ -183,6 +184,18 @@ class Mission(Node):
         goal.pose.position.x, goal.pose.position.y = xy
         goal.pose.orientation.w = 1.
 
+    def back_up(self):
+        """Reverse a short distance so the start footprint is clear again."""
+        goal = BackUp.Goal()
+        goal.target.x = 0.25
+        goal.speed = 0.1
+        goal.time_allowance.sec = 10
+        print("Backing up 0.25 m to clear the start footprint", flush=True)
+        try:
+            self._action(self.backer, goal, 15)
+        except ActionFailed as error:
+            print(f"Back-up failed: {error}", flush=True)
+
     def observe(self, grid):
         goal = Spin.Goal()
         goal.target_yaw = 6.283185
@@ -225,9 +238,18 @@ class Mission(Node):
             grid, xy = self.inputs()
             self.blocked = [(p, until) for p, until in self.blocked if until > self.now()]
             blocked = [p for p, until in self.blocked]
-            frontier, search, travel = candidates(
-                grid, xy, self.args.strategy, self.history, self.covered, blocked,
-                radius=self.args.radius, search_only=self.args.search_only)
+            try:
+                frontier, search, travel = candidates(
+                    grid, xy, self.args.strategy, self.history, self.covered, blocked,
+                    radius=self.args.radius, search_only=self.args.search_only)
+            except ValueError as error:
+                # Robot stopped too close to an obstacle: treat as a normal failure.
+                failures += 1
+                print(f"Round failed ({failures}/5): {error}", flush=True)
+                if failures >= 5:
+                    raise StopMission("MISSION INCOMPLETE: five consecutive movement/observation failures.")
+                self.back_up()
+                continue
             print(f"Round {number}: frontier candidates={len(frontier)}, search candidates={len(search)}", flush=True)
             chosen = None
             for mode, pool in (("FRONTIER", frontier), ("SEARCH", search)):
