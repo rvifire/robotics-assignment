@@ -1,0 +1,201 @@
+parallels@ubuntu-gnu-linux-24-04-3:~/Downloads/robotics-assignment-fuqing-frontier-search$ results="$HOME/Downloads/layout2_start_tf_v3_pilot/nearest/run_01"
+
+ls -lh "$results"
+
+cat "$results/nearest_20261202_194855_623832.json"
+
+tail -n 160 "$results"/console_*.log
+total 16K
+-rw-rw-r-- 1 parallels parallels 9.3K Dec  2 19:48 console_20261202_192541.log
+-rw-rw-r-- 1 parallels parallels  911 Dec  2 19:48 nearest_20261202_194855_623832.json
+{
+  "strategy": "nearest",
+  "outcome": "MISSION TIMEOUT: simulation-time budget reached.",
+  "success": false,
+  "simulation_start_s": 30.489,
+  "simulation_end_s": 1234.868,
+  "simulation_elapsed_s": 1204.379,
+  "budget_simulation_s": 1200.0,
+  "rounds_entered": 38,
+  "initial_markers": [],
+  "markers_reported": [
+    "blue",
+    "green"
+  ],
+  "marker_first_received_simulation_s": {
+    "green": 470.045,
+    "blue": 794.342
+  },
+  "failure_counts": {
+    "planning": 0,
+    "navigation": 2,
+    "spin": 3,
+    "backup": 0,
+    "recovery_navigation": 0
+  },
+  "odometry_distance_m": 80.80307582083184,
+  "odometry_samples": 34313,
+  "notes": "Distance is sampled /odom distance, not ground truth. Marker times are receipt times; initial markers count at zero. Distance excludes motion before the first odometry sample and after the stop decision. Separate marker topics may arrive in different orders."
+}
+Navigation succeeded; actual position=(4.740662477761561, -0.9064597623835436)
+Starting full observation spin
+Observation completed; estimated observed bins=748
+Round 7: frontier candidates=83, search candidates=299
+FRONTIER goal: (5.518, -0.358)
+Navigation succeeded; actual position=(5.552754603978176, -0.36734238237800854)
+Starting full observation spin
+Observation completed; estimated observed bins=893
+Round 8: frontier candidates=69, search candidates=325
+FRONTIER goal: (5.518, 2.092)
+Navigation succeeded; actual position=(5.673748739713063, 2.030426565949218)
+Starting full observation spin
+Round failed (1/5): Action failed: status=6, error=703, 
+Round 9: frontier candidates=50, search candidates=355
+FRONTIER goal: (5.018, 2.592)
+Navigation succeeded; actual position=(5.01448470327287, 2.6164331001412493)
+Starting full observation spin
+Observation completed; estimated observed bins=1098
+Round 10: frontier candidates=47, search candidates=376
+FRONTIER goal: (7.215, 2.142)
+Navigation succeeded; actual position=(7.185304159792057, 2.1888231665412214)
+Starting full observation spin
+Round failed (1/5): Action failed: status=6, error=703, 
+Round 11: frontier candidates=30, search candidates=384
+FRONTIER goal: (7.515, 1.592)
+Navigation succeeded; actual position=(7.678988628984234, 1.6278033586817826)
+Starting full observation spin
+Observation completed; estimated observed bins=1301
+Round 12: frontier candidates=27, search candidates=386
+FRONTIER goal: (6.815, 5.292)
+Navigation succeeded; actual position=(7.020234163002566, 5.279465599081506)
+Starting full observation spin
+Observation completed; estimated observed bins=1513
+Round 13: frontier candidates=19, search candidates=385
+FRONTIER goal: (0.515, 5.042)
+Navigation succeeded; actual position=(0.5268467690403575, 5.0407915234316985)
+Starting full observation spin
+Observation completed; estimated observed bins=1720
+Round 14: frontier candidates=1, search candidates=401
+FRONTIER goal: (-0.440, 3.639)
+Navigation succeeded; actual position=(-0.5034984349831526, 3.6923618164376166)
+Starting full observation spin
+Observation completed; estimated observed bins=1906
+Round 15: frontier candidates=0, search candidates=402
+SEARCH goal: (-0.484, 2.388)
+Navigation succeeded; actual position=(-0.4408172677519995, 2.419531169139534)
+Starting full observation spin
+Observation completed; estimated observed bins=2093
+Round 16: frontier candidates=0, search candidates=402
+SEARCH goal: (0.816, 2.438)
+Navigation succeeded; actual position=(0.5804164107886324, 2.381662220857149)
+Starting full observation spin
+Observation completed; estimated observed bins=2255
+Round 17: frontier candidates=0, search candidates=400
+SEARCH goal: (2.017, 2.388)
+Navigation succeeded; actual position=(2.0500681414300157, 2.3807418239365727)
+Starting full observation spin
+Observation completed; estimated observed bins=2453
+Round 18: frontier candidates=0, search candidates=402
+SEARCH goal: (2.067, 1.188)
+Navigation succeeded; actual position=(2.1392934259130936, 1.2360879904535722)
+Starting full observation spin
+Observation completed; estimated observed bins=2629
+Round 19: frontier candidates=0, search candidates=401
+SEARCH goal: (2.117, -0.412)
+Navigation succeeded; actual position=(2.245294421734849, -0.36214867708953236)
+Starting full observation spin
+Observation completed; estimated observed bins=2842
+Round 20: frontier candidates=0, search candidates=402
+SEARCH goal: (3.217, -0.812)
+Navigation succeeded; actual position=(3.0008021091270614, -0.9627261847972706)
+Starting full observation spin
+Observation completed; estimated observed bins=2961
+Round 21: frontier candidates=0, search candidates=400
+SEARCH goal: (3.967, 1.638)
+Navigation succeeded; actual position=(3.976733231999212, 1.5733010967590113)
+Starting full observation spin
+Observation completed; estimated observed bins=3131
+Round 22: frontier candidates=0, search candidates=401
+SEARCH goal: (3.567, 3.238)
+Navigation succeeded; actual position=(3.6292261039207063, 3.229664787420189)
+Starting full observation spin
+Observation completed; estimated observed bins=3344
+Round 23: frontier candidates=0, search candidates=402
+SEARCH goal: (3.617, 4.438)
+Navigation succeeded; actual position=(3.725469923591124, 4.405470832738796)
+Starting full observation spin
+Observation completed; estimated observed bins=3520
+Round 24: frontier candidates=0, search candidates=403
+SEARCH goal: (5.209, 4.387)
+Navigation succeeded; actual position=(4.986867316330132, 4.453684012092019)
+Starting full observation spin
+Observation completed; estimated observed bins=3712
+Round 25: frontier candidates=0, search candidates=402
+SEARCH goal: (5.009, 5.637)
+Navigation succeeded; actual position=(5.1451436670555015, 5.591998473381722)
+Starting full observation spin
+Observation completed; estimated observed bins=3897
+Round 26: frontier candidates=0, search candidates=402
+SEARCH goal: (3.559, 5.837)
+Navigation succeeded; actual position=(3.5700810057038237, 5.845323884433446)
+Starting full observation spin
+Observation completed; estimated observed bins=4086
+Round 27: frontier candidates=0, search candidates=404
+SEARCH goal: (1.960, 5.836)
+Navigation succeeded; actual position=(1.955312067215587, 5.842288361156848)
+Starting full observation spin
+Observation completed; estimated observed bins=4289
+Round 28: frontier candidates=0, search candidates=404
+SEARCH goal: (-0.440, 5.835)
+Round failed (1/5): Action timed out; terminal state confirmed.
+Round 29: frontier candidates=0, search candidates=405
+SEARCH goal: (0.410, 5.785)
+Navigation succeeded; actual position=(0.42316184159827097, 5.794914582474576)
+Starting full observation spin
+Observation completed; estimated observed bins=4415
+Round 30: frontier candidates=0, search candidates=405
+SEARCH goal: (-0.740, 5.835)
+Navigation succeeded; actual position=(-0.7431046712381537, 5.833201133941143)
+Starting full observation spin
+Observation completed; estimated observed bins=4588
+Round 31: frontier candidates=0, search candidates=404
+SEARCH goal: (-0.743, 5.185)
+Navigation succeeded; actual position=(-0.6832213467544745, 5.198645481865354)
+Starting full observation spin
+Observation completed; estimated observed bins=4659
+Round 32: frontier candidates=0, search candidates=403
+SEARCH goal: (1.207, 3.985)
+Navigation succeeded; actual position=(1.316219626232304, 4.026122271988406)
+Starting full observation spin
+Observation completed; estimated observed bins=4833
+Round 33: frontier candidates=0, search candidates=401
+SEARCH goal: (-0.843, 1.185)
+Navigation succeeded; actual position=(-0.8393167422564227, 1.1820117322844184)
+Starting full observation spin
+Observation completed; estimated observed bins=5003
+Round 34: frontier candidates=0, search candidates=400
+SEARCH goal: (-0.793, -0.815)
+Navigation succeeded; actual position=(-0.6563780927773974, -0.7823138295696472)
+Starting full observation spin
+Observation completed; estimated observed bins=5159
+Round 35: frontier candidates=0, search candidates=401
+SEARCH goal: (0.807, -0.815)
+Navigation succeeded; actual position=(0.5990377095529631, -0.7035668743348242)
+Starting full observation spin
+Observation completed; estimated observed bins=5245
+Round 36: frontier candidates=0, search candidates=395
+SEARCH goal: (0.607, 0.835)
+Navigation succeeded; actual position=(0.7408644104240327, 0.7775459713219931)
+Starting full observation spin
+Observation completed; estimated observed bins=5339
+Round 37: frontier candidates=0, search candidates=393
+SEARCH goal: (6.407, 2.835)
+Navigation succeeded; actual position=(6.197793068293629, 2.9498742011411285)
+Starting full observation spin
+Observation completed; estimated observed bins=5531
+Round 38: frontier candidates=0, search candidates=392
+MISSION TIMEOUT: simulation-time budget reached.
+RESULT SAVED: /home/parallels/Downloads/layout2_start_tf_v3_pilot/nearest/run_01/nearest_20261202_194855_623832.json
+METRICS: elapsed=1204.379 sim s; odometry distance=80.80307582083184 m; failures={'planning': 0, 'navigation': 2, 'spin': 3, 'backup': 0, 'recovery_navigation': 0}
+parallels@ubuntu-gnu-linux-24-04-3:~/Downloads/robotics-assignment-fuqing-frontier-search$ 
+

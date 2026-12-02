@@ -98,6 +98,31 @@ class Grid:
                     seen.add(self.coverage_key(other))
         return seen
 
+    def start_clear(self, position, radius):
+        """Check the actual circular start against occupied cell rectangles.
+        Unknown footprint cells retain the existing start-escape policy.
+        Candidate goal clearance still uses the original conservative erosion.
+        """
+        x, y = position
+        if self.cell(x, y) not in self.free:
+            return False
+        if (x - radius <= self.ox or y - radius <= self.oy or
+                x + radius >= self.ox + self.width * self.resolution or
+                y + radius >= self.oy + self.height * self.resolution):
+            return False
+        lo_r, lo_c = self.cell(x - radius, y - radius)
+        hi_r, hi_c = self.cell(x + radius, y + radius)
+        for r in range(lo_r, hi_r + 1):
+            for c in range(lo_c, hi_c + 1):
+                if (r, c) not in self.occupied:
+                    continue
+                left, bottom = self.ox + c * self.resolution, self.oy + r * self.resolution
+                dx = max(left - x, 0., x - left - self.resolution)
+                dy = max(bottom - y, 0., y - bottom - self.resolution)
+                if dx * dx + dy * dy <= radius * radius + 1e-12:
+                    return False
+        return True
+
     def traversable(self, start, radius):
         """Strict known-free goal cells; a bounded start escape can tolerate
         unknown footprint cells, but never known obstacles or map boundaries.
@@ -127,7 +152,11 @@ def candidates(grid, position, strategy, history, covered, blocked,
         raise ValueError("Robot centre is not in known free space; inspect map/TF.")
     safe, allowed = grid.traversable(start, radius)
     if start not in allowed:
-        raise ValueError("Start footprint intersects an obstacle or map boundary.")
+        if not grid.start_clear(position, radius):
+            raise ValueError("Start footprint intersects an obstacle or map boundary.")
+        # The occupied-cell erosion is centred on a cell, not the actual robot.
+        # Admit only this verified start; keep every goal and other cell unchanged.
+        allowed.add(start)
     travel = distances([start], allowed)
 
     def eligible(cell, exclusions, minimum):

@@ -37,6 +37,8 @@ class Mission(Node):
             Parameter("use_sim_time", Parameter.Type.BOOL, True)])
         self.args = args
         self.metrics = MissionMetrics(self)
+        self.metrics.failures['backup'] = 0
+        self.metrics.failures['recovery_navigation'] = 0
         self.latest_map = None
         self.marker_seen = False
         self.complete = False
@@ -136,7 +138,7 @@ class Mission(Node):
         try:
             return self._action(client, goal, seconds)
         except ActionFailed:
-            kind = 'planning' if client is self.planner else 'navigation' if client is self.navigator else 'spin'
+            kind = 'planning' if client is self.planner else 'navigation' if client is self.navigator else 'backup' if client is self.backer else 'spin'
             self.metrics.failures[kind] += 1
             raise
 
@@ -192,9 +194,93 @@ class Mission(Node):
         goal.time_allowance.sec = 10
         print("Backing up 0.25 m to clear the start footprint", flush=True)
         try:
-            self._action(self.backer, goal, 15)
+            self.action(self.backer, goal, 15)
+            return True
         except ActionFailed as error:
             print(f"Back-up failed: {error}", flush=True)
+            return False
+
+    def recover_start(self):
+        """Exceptional path only; normal proposals/ranking are unchanged."""
+        from pathlib import Path
+        import json
+        folder = Path(self.args.results_dir).expanduser()
+        folder.mkdir(parents=True, exist_ok=True)
+        tag = str(self.get_clock().now().nanoseconds)
+        grid, xy = self.inputs()
+        msg = self.latest_map
+        (folder / ("recovery_" + tag + ".json")).write_text(json.dumps({
+            "simulation_s": self.now(), "robot_xy": xy,
+            "frame": grid.frame, "width": grid.width, "height": grid.height,
+            "resolution": grid.resolution, "origin_xy": [grid.ox, grid.oy],
+            "radius": self.args.radius, "occupancy": list(msg.data),
+        }))
+
+        def clear(g, position):
+            start = g.cell(*position)
+            _, allowed = g.traversable(start, self.args.radius)
+            return start in g.free and (start in allowed or g.start_clear(position, self.args.radius))
+
+        # Permit an incoming map/TF update to resolve a transient discrepancy.
+        end = monotonic() + 3
+        while monotonic() < end:
+            self.step()
+        grid, xy = self.inputs()
+        if clear(grid, xy):
+            print("Start clearance restored after map/TF refresh", flush=True)
+            return
+        if self.backer.wait_for_server(timeout_sec=2):
+            self.back_up()
+            grid, xy = self.inputs()
+            if clear(grid, xy):
+                print("Start clearance restored after checked back-up", flush=True)
+                return
+
+        # No unchecked velocity commands: Nav2 must accept both path and motion.
+        # A .5m planner tolerance may substitute an unsafe endpoint, so verify it.
+        safe, _ = grid.traversable(grid.cell(*xy), self.args.radius)
+        points = sorted(
+            (cell for cell in safe if .4 <= hypot(
+                grid.world(cell)[0] - xy[0], grid.world(cell)[1] - xy[1]) <= .8),
+            key=lambda cell: (hypot(grid.world(cell)[0] - xy[0],
+                                    grid.world(cell)[1] - xy[1]), cell))
+        proposed = []
+        for cell in points:
+            point = grid.world(cell)
+            if all(hypot(point[0]-p[0], point[1]-p[1]) >= .25 for p in proposed):
+                proposed.append(point)
+            if len(proposed) >= 3:
+                break
+        for point in proposed:
+            plan = ComputePathToPose.Goal()
+            self.target(plan.goal, grid, point)
+            plan.planner_id = "GridBased"
+            plan.use_start = False
+            try:
+                result = self.action(self.planner, plan, 10)
+                if not result.path.poses or result.path.header.frame_id != grid.frame:
+                    continue
+                p = result.path.poses[-1].pose.position
+                if grid.cell(p.x, p.y) not in safe:
+                    print("Recovery planner endpoint is not clearance-safe; skipped", flush=True)
+                    continue
+                goal = NavigateToPose.Goal()
+                self.target(goal.pose, grid, (p.x, p.y))
+                print(f"Checked local recovery goal: {(p.x, p.y)}", flush=True)
+                try:
+                    self._action(self.navigator, goal, 20)
+                except ActionFailed:
+                    self.metrics.failures["recovery_navigation"] += 1
+                    raise
+            except ActionFailed as error:
+                print(f"Local recovery rejected/failed: {error}", flush=True)
+            grid, xy = self.inputs()
+            if clear(grid, xy):
+                print("Start clearance restored after local navigation", flush=True)
+                return
+            # Recompute proposals next time, rather than use stale map coordinates.
+            break
+        raise StopMission("MISSION INCOMPLETE: no checked recovery restored start clearance.")
 
     def observe(self, grid):
         goal = Spin.Goal()
@@ -229,6 +315,7 @@ class Mission(Node):
             raise StopMission("MISSION STOPPED: no marker status received.")
         self.metrics.begin()
         self.started = self.metrics.start
+        print("BUILD: start_tf_fix_v3", flush=True)
         print(f"Mission started: strategy={self.args.strategy}, budget={self.args.timeout}s simulation time", flush=True)
         # Observe the starting location too, under the same rule for both strategies.
         self.observe(grid)
@@ -243,12 +330,13 @@ class Mission(Node):
                     grid, xy, self.args.strategy, self.history, self.covered, blocked,
                     radius=self.args.radius, search_only=self.args.search_only)
             except ValueError as error:
-                # Robot stopped too close to an obstacle: treat as a normal failure.
-                failures += 1
-                print(f"Round failed ({failures}/5): {error}", flush=True)
-                if failures >= 5:
-                    raise StopMission("MISSION INCOMPLETE: five consecutive movement/observation failures.")
-                self.back_up()
+                if str(error) not in (
+                    "Start footprint intersects an obstacle or map boundary.",
+                    "Robot centre is not in known free space; inspect map/TF.",
+                ):
+                    raise
+                print(f"Start clearance recovery: {error}", flush=True)
+                self.recover_start()
                 continue
             print(f"Round {number}: frontier candidates={len(frontier)}, search candidates={len(search)}", flush=True)
             chosen = None
