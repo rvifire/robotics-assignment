@@ -33,6 +33,9 @@ class Localisation(Node):
         super().__init__('localisation')
 
         # Particle filter
+        self.declare_parameter('init_mode', "uniform")
+        self.declare_parameter('min_update_distance', 0.25)
+        self.declare_parameter('min_update_heading', 0.314)
         self.declare_parameter('n_particles', 1000)
         self.declare_parameter('seed', 0)
         self.declare_parameter('alphas', [0.05, 0.05, 0.05, 0.05])
@@ -56,8 +59,11 @@ class Localisation(Node):
 
         self.odom_latest = None
         self.odom_last_update = None
+        self.map_odom_tf = (0.0,0.0,0.0)
 
         # Read values in
+        self.min_upd_d = self.get_parameter('min_update_distance').value
+        self.min_upd_h = self.get_parameter('min_update_heading').value
         n_particles = self.get_parameter('n_particles').value
         seed = self.get_parameter('seed').value
         alphas = tuple(self.get_parameter('alphas').value)
@@ -72,13 +78,14 @@ class Localisation(Node):
         self.y_sens_off = self.get_parameter('y_sens_off').value
 
         self.pf = ParticleFilter(n_particles, seed, alphas)
-        self.pf.init_concentrated_particles(
-            self.get_parameter('initial_x').value,
-            self.get_parameter('initial_y').value,
-            self.get_parameter('initial_theta').value,
-            self.get_parameter('sigma_xy').value,
-            self.get_parameter('sigma_theta').value,
-        )
+        if self.get_parameter('init_mode').value == "concentrated":
+            self.pf.init_concentrated_particles(
+                self.get_parameter('initial_x').value,
+                self.get_parameter('initial_y').value,
+                self.get_parameter('initial_theta').value,
+                self.get_parameter('sigma_xy').value,
+                self.get_parameter('sigma_theta').value,
+            )
 
         # How far ahead odom -> transform is stamped, Nav2 lookups fail if too old
         self.declare_parameter('transform_tolerance', 0.2)
@@ -151,6 +158,25 @@ class Localisation(Node):
             f'origin ({msg.info.origin.position.x}, {msg.info.origin.position.y:})'
         )
 
+        if self.pf.particles is None and self.get_parameter('init_mode').value == "uniform":
+            self.pf.init_uniform_particles(self.mm)
+
+            # Publish particle cloud
+            cloud = PoseArray()
+            cloud.header.stamp = msg.header.stamp
+            cloud.header.frame_id = 'map'
+            for x, y, th in self.pf.particles:
+                p = Pose()
+                p.position.x = float(x)
+                p.position.y = float(y)
+                p.orientation.z = float(np.sin(th/2))
+                p.orientation.w =  float(np.cos(th/2))
+                cloud.poses.append(p)
+            self.particles_pub.publish(cloud)
+
+            self.get_logger().info('Particles initialised in unoccupied cells')
+
+
     def on_odom_msg(self, msg):
         '''
         Store latest odometry pose as (x, y, theta)
@@ -171,7 +197,7 @@ class Localisation(Node):
         Run a complete MCL loop per recieved scan
         '''
         if self.mm is None:
-            self.get_logger().info("Waiting for '/map")
+            self.get_logger().info("Waiting for '/map'")
             return
         
         if self.odom_latest is None:
@@ -183,6 +209,16 @@ class Localisation(Node):
         # First scan nothing to predict
         if self.odom_last_update is None : 
             self.odom_last_update = odom_now
+            return
+
+        olx, oly, olth = self.odom_last_update
+        onx, ony, onth = odom_now
+        d_trans = np.hypot(onx - olx, ony - oly)
+        d_rot = np.abs(np.arctan2(np.sin(onth - olth), np.cos(onth - olth))) 
+
+        if d_trans <  self.min_upd_d and d_rot < self.min_upd_h:
+            # Robot rotation and translation below threshold
+            self.pub_map_odom(msg, self.map_odom_tf)
             return
 
         self.pf.predict(odom_prev=self.odom_last_update, odom_now=odom_now)
@@ -197,9 +233,6 @@ class Localisation(Node):
                                y_sens_off = self.y_sens_off)
 
         self.pf.resample()
-
-        self.pf.estimate_pose()
-
         # Publish particle cloud
         cloud = PoseArray()
         cloud.header.stamp = msg.header.stamp
@@ -225,6 +258,15 @@ class Localisation(Node):
         ep.orientation.w =  float(np.cos(eth/2))
         self.pose_pub.publish(est)
 
+        self.map_odom_tf = transform_vals(odom_now, ex, ey, eth)
+        self.pub_map_odom(msg, self.map_odom_tf)
+        self.get_logger().info(f'Estimate ({ex}, {ey}, {eth} rad)')
+
+        # This pose becomes previous for the next scan
+        self.odom_last_update = odom_now
+
+
+    def pub_map_odom(self, msg, tf_vals):
         # Publish map -> odom correction
         # Stamped ahead by transform_tolerance so lookup succeeds
         t = TransformStamped()
@@ -233,20 +275,13 @@ class Localisation(Node):
         t.header.frame_id = 'map'
         t.child_frame_id = 'odom'
 
-        x_m, y_m, th_m = transform_vals(odom_now, ex, ey, eth)
+        x_m, y_m, th_m = tf_vals
         t.transform.translation.x = float(x_m)
         t.transform.translation.y = float(y_m)
         t.transform.rotation.z = float(np.sin(th_m / 2))
         t.transform.rotation.w = float(np.cos(th_m / 2))
         self.tf_broadcaster.sendTransform(t)
-        self.get_logger().info(f'Estimate ({ex}, {ey}, {eth} rad)')
-
-        # This pose becomes previous for the next scan
-        self.odom_last_update = odom_now
-
-
-
- 
+        
 def transform_vals(odom_pose, ex,ey,eth):
     '''
     Computes the map > odom transform

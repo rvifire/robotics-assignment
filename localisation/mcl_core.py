@@ -101,8 +101,24 @@ class ParticleFilter:
 
 
     # Initial particles are generated uniformly spread over the known map
-    def init_uniform_particles(self):
-        raise NotImplementedError
+    def init_uniform_particles(self, mm):
+
+        # Returns 2d ndarray of row,col indicies of unoccupied cells
+        free_indicies = np.argwhere(mm.grid == 0)
+
+        if len(free_indicies) == 0: return
+
+        self.particles = np.zeros((self.n_particles, 3))
+
+        choices = self.rand.choice(free_indicies, self.n_particles)
+
+        self.particles[:, 0] = mm.origin_x + choices[:, 1] * mm.resolution
+        self.particles[:, 1] = mm.origin_y + choices[:, 0] * mm.resolution
+        self.particles[:, 2] = self.rand.uniform(-(np.pi), np.pi, self.n_particles)
+
+        # Weight values
+        self.weights = np.empty(shape=self.n_particles)
+        self.weights.fill(1/self.n_particles)
 
     # Initial particles are generated concentrated around a know start position
     def init_concentrated_particles(self, x_init, y_init, theta_init, sigma_xy, sigma_theta):
@@ -170,13 +186,18 @@ class ParticleFilter:
 
         p = mm.endpoint_lookup(x_end, y_end)
 
-        # Multiply likelihoods together
-        q = np.prod(p, axis=1)
+        # Summed log likelihood for each particle
+        log_p = np.log(p)
+        log_q = np.sum(log_p, axis=1)
 
+        # Find max log-likelihood
+        max_q = np.max(log_q)
+
+        lse_q = max_q + np.log(np.sum(np.exp(log_q - max_q)))
+
+        self.weights = np.exp(log_q - lse_q)
         # Normalise weights
-        self.weights = q / np.sum(q)
-
-        return q
+        self.weights = self.weights/ np.sum(self.weights)
 
     def resample(self):
         '''

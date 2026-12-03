@@ -3,6 +3,9 @@ localisation:
     use_sim_time: true
 
     # Particle filter
+    init_mode: "uniform"
+    min_update_distance: 0.25
+    min_update_heading: 0.314
     n_particles: 500
     seed: 0
     alphas: [0.05, 0.05, 0.05, 0.05]
