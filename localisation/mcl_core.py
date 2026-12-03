@@ -39,6 +39,8 @@ class ParticleFilter:
         self.alphas = alphas
         self.particles = None
         self.weights = None
+        self.w_slow = 0.0
+        self.w_fast = 0.0
 
 
     def predict(self, odom_prev, odom_now):
@@ -173,18 +175,35 @@ class ParticleFilter:
         # Multiply likelihoods together
         q = np.prod(p, axis=1)
 
+        #take average of all particles as a measure of how well they estimate the robot
+        w_avg = np.mean(q)
+        if self.w_slow == 0.0:
+            self.w_slow = w_avg
+            self.w_fast = w_avg
+        else:
+            self.w_slow += 0.001 * (w_avg - self.w_slow)
+            self.w_fast += 0.1 * (w_avg - self.w_fast)
+
         # Normalise weights
         self.weights = q / np.sum(q)
 
         return q
 
-    def resample(self):
+    def resample(self,mm):
         '''
         Resample particles with replacement according to weights
         '''
         
         # replace=True handles bootstrap sampling with replacement
         self.particles = self.rand.choice(a=self.particles, size=self.n_particles, replace= True, p=self.weights, shuffle=False)
+
+        if self.w_slow > 0.0:
+            ratio = self.w_fast / self.w_slow
+            p_inject = 0.05 * max(0.0, 1.0 - ratio / 0.5)
+            replace = self.rand.random(self.n_particles) < p_inject
+            k = int(replace.sum())
+            if k and len(mm.free_rows):
+                self.particles[replace] = mm.sample_free_poses(k, self.rand)
 
         # Reset weights
         self.weights = np.empty(shape=self.n_particles)

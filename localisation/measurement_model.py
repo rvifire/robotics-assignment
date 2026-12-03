@@ -55,6 +55,8 @@ class MeasurementModel:
 
         self.grid = raw.reshape(self.height, self.width)
 
+        self.free_rows, self.free_cols = np.nonzero(self.grid == 0)
+
         # Reformat grid for edt
         edt_input = np.where(self.grid == 100, 0, 1)
 
@@ -98,6 +100,16 @@ class MeasurementModel:
         vals[inside] = self.like_field[row[inside], col[inside]]
 
         return vals
+
+
+    def sample_free_poses(self, k, rng):
+        idx = rng.integers(0, len(self.free_rows), k)
+        # uses rng to randomise the particles position relactive to a cell (Such that multiple particles choosing the same cell arent in the exact same position)
+
+        x = self.origin_x + (self.free_cols[idx] + rng.random(k)) * self.resolution
+        y = self.origin_y + (self.free_rows[idx] + rng.random(k)) * self.resolution
+        th = rng.uniform(-np.pi, np.pi, k)
+        return np.column_stack((x, y, th))
 
 
     def calculate_endpoints(self, particles, ranges, angles, x_sens_off, y_sens_off):

@@ -196,9 +196,10 @@ class Localisation(Node):
                                x_sens_off = self.x_sens_off, 
                                y_sens_off = self.y_sens_off)
 
-        self.pf.resample()
+        ex, ey, eth = self.pf.estimate_pose()
 
-        self.pf.estimate_pose()
+        self.pf.resample(self.mm)
+
 
         # Publish particle cloud
         cloud = PoseArray()
@@ -213,8 +214,6 @@ class Localisation(Node):
             cloud.poses.append(p)
         self.particles_pub.publish(cloud)
 
-        # Publish estimated pose
-        ex, ey, eth = self.pf.estimate_pose()
         est = PoseWithCovarianceStamped()
         est.header.stamp = msg.header.stamp
         est.header.frame_id = 'map'
