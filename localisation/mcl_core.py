@@ -7,6 +7,10 @@ import math
 
 import numpy as np
 
+def logaddexp(loga, logb):
+    max_log = max(loga, logb)
+
+    return max_log + np.log(np.exp(loga - max_log) + np.exp(logb - max_log))
 
 def normalise_angle(angle):
     '''
@@ -39,6 +43,8 @@ class ParticleFilter:
         self.alphas = alphas
         self.particles = None
         self.weights = None
+        self.w_slow = 0.0
+        self.w_fast = 0.0
 
 
     def predict(self, odom_prev, odom_now):
@@ -195,17 +201,43 @@ class ParticleFilter:
 
         lse_q = max_q + np.log(np.sum(np.exp(log_q - max_q)))
 
+        #take average of all particles as a measure of how well they estimate the robot
+        # w_avg = np.mean(q)
+        log_w_avg = lse_q - np.log(self.n_particles)
+
+        if self.w_slow == 0.0:
+            self.w_slow = log_w_avg
+            self.w_fast = log_w_avg
+        else:
+            # self.w_slow += 0.001 * (w_avg - self.w_slow)
+            # w_slow = 0.999 * w_slow + 0.001 * w_avg
+            self.w_slow = logaddexp(np.log(0.999) + self.w_slow, np.log(0.001) + log_w_avg)
+
+            # self.w_fast += 0.1 * (w_avg - self.w_fast)
+            # w_fast = 0.9 * w_fast + 0.1 * w_avg
+            self.w_fast = logaddexp(np.log(0.9) + self.w_fast, np.log(0.1) + log_w_avg)
+
         self.weights = np.exp(log_q - lse_q)
         # Normalise weights
         self.weights = self.weights/ np.sum(self.weights)
 
-    def resample(self):
+
+    def resample(self,mm):
         '''
         Resample particles with replacement according to weights
         '''
         
         # replace=True handles bootstrap sampling with replacement
         self.particles = self.rand.choice(a=self.particles, size=self.n_particles, replace= True, p=self.weights, shuffle=False)
+
+        if self.w_slow > 0.0:
+            # ratio = self.w_fast / self.w_slow
+            ratio = np.exp(self.w_fast - self.w_slow)
+            p_inject = 0.05 * max(0.0, 1.0 - ratio / 0.5)
+            replace = self.rand.random(self.n_particles) < p_inject
+            k = int(replace.sum())
+            if k and len(mm.free_rows):
+                self.particles[replace] = mm.sample_free_poses(k, self.rand)
 
         # Reset weights
         self.weights = np.empty(shape=self.n_particles)
