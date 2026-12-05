@@ -128,7 +128,7 @@ def generate_launch_description():
 
     frontier = ExecuteProcess(
         cmd=[
-            "python3", "-m", "scripts.frontier_layout1_loop_test",
+            "python3", "-m", "scripts.frontier_search",
             "--strategy", LaunchConfiguration("strategy"),
             "--rounds", LaunchConfiguration("rounds"),
         ],

@@ -187,6 +187,13 @@ class ParticleFilter:
         angles = angles[valid]
         ranges = ranges[valid]
 
+        # Subsample beams using all 360 makes weights overconfident for a few particles
+        MAX_BEAMS = 60
+        if len(ranges) > MAX_BEAMS:
+            # Too many beams keep every step-th one
+            step = len(ranges) // MAX_BEAMS
+            angles, ranges = angles[::step], ranges[::step]
+
         # Calculate endpoints and lookup likelihood grid
         x_end, y_end = mm.calculate_endpoints(self.particles, ranges, angles, x_sens_off, y_sens_off)
 
@@ -230,7 +237,7 @@ class ParticleFilter:
         # replace=True handles bootstrap sampling with replacement
         self.particles = self.rand.choice(a=self.particles, size=self.n_particles, replace= True, p=self.weights, shuffle=False)
 
-        if self.w_slow > 0.0:
+        if self.w_slow != 0.0:
             # ratio = self.w_fast / self.w_slow
             ratio = np.exp(self.w_fast - self.w_slow)
             p_inject = 0.05 * max(0.0, 1.0 - ratio / 0.5)

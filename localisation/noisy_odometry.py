@@ -17,7 +17,7 @@ class WheelOdometry(Node):
     def __init__(self):
         super().__init__("noisy_odometry")
         self.radius = 0.08  * 1.02 # increment wheel radius for added noise
-        self.sep = 0.32 
+        self.sep = 0.283
         self.noise = 0.06
 
         self.rng = np.random.default_rng() # random seed each run
