@@ -1,0 +1,29 @@
+{
+  "strategy": "nearest",
+  "outcome": "MISSION TIMEOUT: simulation-time budget reached.",
+  "success": false,
+  "simulation_start_s": 63.107,
+  "simulation_end_s": 1263.134,
+  "simulation_elapsed_s": 1200.027,
+  "budget_simulation_s": 1200.0,
+  "rounds_entered": 35,
+  "initial_markers": [
+    "red"
+  ],
+  "markers_reported": [
+    "green",
+    "red"
+  ],
+  "marker_first_received_simulation_s": {
+    "red": 0.0,
+    "green": 465.4200000000001
+  },
+  "failure_counts": {
+    "planning": 0,
+    "navigation": 1,
+    "spin": 0
+  },
+  "odometry_distance_m": 67.45666465273979,
+  "odometry_samples": 33649,
+  "notes": "Distance is sampled /odom distance, not ground truth. Marker times are receipt times; initial markers count at zero. Distance excludes motion before the first odometry sample and after the stop decision. Separate marker topics may arrive in different orders."
+}

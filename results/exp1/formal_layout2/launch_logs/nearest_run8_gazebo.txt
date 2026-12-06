@@ -1,0 +1,59 @@
+[INFO] [launch]: All log files can be found below /home/parallels/.ros/log/2026-12-04-13-47-25-924645-ubuntu-gnu-linux-24-04-3-69751
+[INFO] [launch]: Default logging verbosity is set to INFO
+[INFO] [gz-1]: process started with pid [69759]
+[INFO] [create-2]: process started with pid [69760]
+[INFO] [parameter_bridge-3]: process started with pid [69761]
+[INFO] [python3-4]: process started with pid [69762]
+[INFO] [static_transform_publisher-5]: process started with pid [69763]
+[INFO] [static_transform_publisher-6]: process started with pid [69764]
+[INFO] [python3-7]: process started with pid [69765]
+[static_transform_publisher-6] [INFO] [1796392046.037545693] [camera_static_tf]: Spinning until stopped - publishing transform
+[static_transform_publisher-6] translation: ('0.180000', '0.000000', '0.240000')
+[static_transform_publisher-6] rotation: ('-0.500000', '0.500000', '-0.500000', '0.500000')
+[static_transform_publisher-6] from 'base_link' to 'junhui_robot/base_link/rgbd_camera'
+[static_transform_publisher-5] [INFO] [1796392046.037775901] [lidar_static_tf]: Spinning until stopped - publishing transform
+[static_transform_publisher-5] translation: ('0.000000', '0.000000', '0.290000')
+[static_transform_publisher-5] rotation: ('0.000000', '0.000000', '0.000000', '1.000000')
+[static_transform_publisher-5] from 'base_link' to 'junhui_robot/base_link/lidar'
+[parameter_bridge-3] [INFO] [1796392046.088537818] [ros_gz_bridge]: Creating ROS->GZ Bridge: [/cmd_vel (geometry_msgs/msg/Twist) -> /cmd_vel (gz.msgs.Twist)] (Lazy 0)
+[parameter_bridge-3] [INFO] [1796392046.093832651] [ros_gz_bridge]: Creating GZ->ROS Bridge: [/odom (gz.msgs.Odometry) -> /odom (nav_msgs/msg/Odometry)] (Lazy 0)
+[parameter_bridge-3] [INFO] [1796392046.098061568] [ros_gz_bridge]: Creating GZ->ROS Bridge: [/tf (gz.msgs.Pose_V) -> /tf (tf2_msgs/msg/TFMessage)] (Lazy 0)
+[parameter_bridge-3] [INFO] [1796392046.101317235] [ros_gz_bridge]: Creating GZ->ROS Bridge: [/clock (gz.msgs.Clock) -> /clock (rosgraph_msgs/msg/Clock)] (Lazy 0)
+[parameter_bridge-3] [INFO] [1796392046.103305026] [ros_gz_bridge]: Creating GZ->ROS Bridge: [/scan (gz.msgs.LaserScan) -> /scan (sensor_msgs/msg/LaserScan)] (Lazy 0)
+[parameter_bridge-3] [INFO] [1796392046.108230568] [ros_gz_bridge]: Creating GZ->ROS Bridge: [/camera/image (gz.msgs.Image) -> /camera/image (sensor_msgs/msg/Image)] (Lazy 0)
+[parameter_bridge-3] [INFO] [1796392046.108492985] [ros_gz_bridge]: Creating GZ->ROS Bridge: [/camera/depth_image (gz.msgs.Image) -> /camera/depth_image (sensor_msgs/msg/Image)] (Lazy 0)
+[parameter_bridge-3] [INFO] [1796392046.108643193] [ros_gz_bridge]: Creating GZ->ROS Bridge: [/camera/camera_info (gz.msgs.CameraInfo) -> /camera/camera_info (sensor_msgs/msg/CameraInfo)] (Lazy 0)
+[python3-7] [INFO] [1796392046.560486860] [ground_truth_publisher]: Waiting for junhui_robot ground truth.
+[create-2] [INFO] [1796392046.665807193] [ros_gz_sim]: Entity creation successful.
+[python3-4] [INFO] [1796392046.682979485] [marker_detector]: Detector started. Waiting for camera data.
+[INFO] [create-2]: process has finished cleanly [pid 69760]
+[gz-1] libEGL warning: egl: failed to create dri2 screen
+[gz-1] libEGL warning: egl: failed to create dri2 screen
+[gz-1] libEGL warning: NEEDS EXTENSION: falling back to kms_swrast
+[gz-1] libEGL warning: egl: failed to create dri2 screen
+[gz-1] libEGL warning: egl: failed to create dri2 screen
+[gz-1] libEGL warning: NEEDS EXTENSION: falling back to kms_swrast
+[python3-7] [INFO] [1796392048.471986861] [ground_truth_publisher]: Publishing /evaluation/ground_truth_pose in world frame.
+[parameter_bridge-3] [INFO] [1796392122.638379771] [ros_gz_bridge]: Passing message from ROS geometry_msgs/msg/Twist to Gazebo gz.msgs.Twist (showing msg only once per type)
+[python3-4] [INFO] [1796392729.704335311] [marker_detector]: FOUND green: range=0.904 m; total=1/3
+[python3-4] [INFO] [1796392884.886798885] [marker_detector]: FOUND blue: range=0.730 m; total=2/3
+[WARNING] [launch]: user interrupted with ctrl-c (SIGINT)
+[static_transform_publisher-5] [INFO] [1796393632.606149824] [rclcpp]: signal_handler(SIGINT/SIGTERM)
+[parameter_bridge-3] [INFO] [1796393632.606197241] [rclcpp]: signal_handler(SIGINT/SIGTERM)
+[static_transform_publisher-6] [INFO] [1796393632.611106783] [rclcpp]: signal_handler(SIGINT/SIGTERM)
+[INFO] [parameter_bridge-3]: process has finished cleanly [pid 69761]
+[INFO] [static_transform_publisher-5]: process has finished cleanly [pid 69763]
+[INFO] [static_transform_publisher-6]: process has finished cleanly [pid 69764]
+[INFO] [python3-7]: process has finished cleanly [pid 69765]
+[INFO] [python3-4]: process has finished cleanly [pid 69762]
+[ERROR] [gz-1]: process[gz-1] failed to terminate '5' seconds after receiving 'SIGINT', escalating to 'SIGTERM'
+[INFO] [gz-1]: sending signal 'SIGTERM' to process[gz-1]
+[gz-1] /opt/ros/jazzy/opt/gz_sim_vendor/lib/ruby/gz/cmdsim8.rb:201:in `kill': No such process (Errno::ESRCH)
+[gz-1] 	from /opt/ros/jazzy/opt/gz_sim_vendor/lib/ruby/gz/cmdsim8.rb:201:in `killProcess'
+[gz-1] 	from /opt/ros/jazzy/opt/gz_sim_vendor/lib/ruby/gz/cmdsim8.rb:569:in `handle_signal'
+[gz-1] 	from /opt/ros/jazzy/opt/gz_sim_vendor/lib/ruby/gz/cmdsim8.rb:579:in `block in execute'
+[gz-1] 	from /opt/ros/jazzy/opt/gz_sim_vendor/lib/ruby/gz/cmdsim8.rb:584:in `wait2'
+[gz-1] 	from /opt/ros/jazzy/opt/gz_sim_vendor/lib/ruby/gz/cmdsim8.rb:584:in `execute'
+[gz-1] 	from /opt/ros/jazzy/opt/gz_tools_vendor/bin/gz:316:in `<main>'
+[gz-1] Escalating to SIGKILL on [Gazebo Sim Server]
+[ERROR] [gz-1]: process has died [pid 69759, exit code 1, cmd 'gz sim -r /home/parallels/Downloads/robotics-assignment-ruiyang-lidar-escape/worlds/indoor_layout_2.sdf'].

@@ -1,0 +1,27 @@
+{
+  "strategy": "most-visible",
+  "outcome": "MISSION STOPPED: interrupted.",
+  "success": false,
+  "simulation_start_s": 44.314,
+  "simulation_end_s": 761.769,
+  "simulation_elapsed_s": 717.455,
+  "budget_simulation_s": 1200.0,
+  "rounds_entered": 28,
+  "initial_markers": [],
+  "markers_reported": [
+    "blue",
+    "green"
+  ],
+  "marker_first_received_simulation_s": {
+    "green": 41.800000000000004,
+    "blue": 195.005
+  },
+  "failure_counts": {
+    "planning": 0,
+    "navigation": 1,
+    "spin": 0
+  },
+  "odometry_distance_m": 67.68541346036282,
+  "odometry_samples": 33166,
+  "notes": "Distance is sampled /odom distance, not ground truth. Marker times are receipt times; initial markers count at zero. Distance excludes motion before the first odometry sample and after the stop decision. Separate marker topics may arrive in different orders."
+}

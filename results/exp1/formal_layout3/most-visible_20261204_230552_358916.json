@@ -1,0 +1,29 @@
+{
+  "strategy": "most-visible",
+  "outcome": "MISSION SUCCESS: all three markers found.",
+  "success": true,
+  "simulation_start_s": 62.177,
+  "simulation_end_s": 665.041,
+  "simulation_elapsed_s": 602.864,
+  "budget_simulation_s": 1200.0,
+  "rounds_entered": 20,
+  "initial_markers": [],
+  "markers_reported": [
+    "blue",
+    "green",
+    "red"
+  ],
+  "marker_first_received_simulation_s": {
+    "blue": 182.93900000000002,
+    "red": 346.53999999999996,
+    "green": 602.8389999999999
+  },
+  "failure_counts": {
+    "planning": 0,
+    "navigation": 0,
+    "spin": 0
+  },
+  "odometry_distance_m": 67.45192323138568,
+  "odometry_samples": 14862,
+  "notes": "Distance is sampled /odom distance, not ground truth. Marker times are receipt times; initial markers count at zero. Distance excludes motion before the first odometry sample and after the stop decision. Separate marker topics may arrive in different orders."
+}

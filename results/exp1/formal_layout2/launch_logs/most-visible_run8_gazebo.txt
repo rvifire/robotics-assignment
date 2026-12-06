@@ -1,0 +1,50 @@
+[INFO] [launch]: All log files can be found below /home/parallels/.ros/log/2026-12-04-13-11-12-227465-ubuntu-gnu-linux-24-04-3-60287
+[INFO] [launch]: Default logging verbosity is set to INFO
+[INFO] [gz-1]: process started with pid [60295]
+[INFO] [create-2]: process started with pid [60296]
+[INFO] [parameter_bridge-3]: process started with pid [60297]
+[INFO] [python3-4]: process started with pid [60298]
+[INFO] [static_transform_publisher-5]: process started with pid [60299]
+[INFO] [static_transform_publisher-6]: process started with pid [60300]
+[INFO] [python3-7]: process started with pid [60301]
+[static_transform_publisher-5] [INFO] [1796389872.327182115] [lidar_static_tf]: Spinning until stopped - publishing transform
+[static_transform_publisher-5] translation: ('0.000000', '0.000000', '0.290000')
+[static_transform_publisher-5] rotation: ('0.000000', '0.000000', '0.000000', '1.000000')
+[static_transform_publisher-5] from 'base_link' to 'junhui_robot/base_link/lidar'
+[static_transform_publisher-6] [INFO] [1796389872.342249698] [camera_static_tf]: Spinning until stopped - publishing transform
+[static_transform_publisher-6] translation: ('0.180000', '0.000000', '0.240000')
+[static_transform_publisher-6] rotation: ('-0.500000', '0.500000', '-0.500000', '0.500000')
+[static_transform_publisher-6] from 'base_link' to 'junhui_robot/base_link/rgbd_camera'
+[parameter_bridge-3] [INFO] [1796389872.376884448] [ros_gz_bridge]: Creating ROS->GZ Bridge: [/cmd_vel (geometry_msgs/msg/Twist) -> /cmd_vel (gz.msgs.Twist)] (Lazy 0)
+[parameter_bridge-3] [INFO] [1796389872.382962656] [ros_gz_bridge]: Creating GZ->ROS Bridge: [/odom (gz.msgs.Odometry) -> /odom (nav_msgs/msg/Odometry)] (Lazy 0)
+[parameter_bridge-3] [INFO] [1796389872.384006531] [ros_gz_bridge]: Creating GZ->ROS Bridge: [/tf (gz.msgs.Pose_V) -> /tf (tf2_msgs/msg/TFMessage)] (Lazy 0)
+[parameter_bridge-3] [INFO] [1796389872.386276240] [ros_gz_bridge]: Creating GZ->ROS Bridge: [/clock (gz.msgs.Clock) -> /clock (rosgraph_msgs/msg/Clock)] (Lazy 0)
+[parameter_bridge-3] [INFO] [1796389872.389261198] [ros_gz_bridge]: Creating GZ->ROS Bridge: [/scan (gz.msgs.LaserScan) -> /scan (sensor_msgs/msg/LaserScan)] (Lazy 0)
+[parameter_bridge-3] [INFO] [1796389872.392169990] [ros_gz_bridge]: Creating GZ->ROS Bridge: [/camera/image (gz.msgs.Image) -> /camera/image (sensor_msgs/msg/Image)] (Lazy 0)
+[parameter_bridge-3] [INFO] [1796389872.392710990] [ros_gz_bridge]: Creating GZ->ROS Bridge: [/camera/depth_image (gz.msgs.Image) -> /camera/depth_image (sensor_msgs/msg/Image)] (Lazy 0)
+[parameter_bridge-3] [INFO] [1796389872.393059990] [ros_gz_bridge]: Creating GZ->ROS Bridge: [/camera/camera_info (gz.msgs.CameraInfo) -> /camera/camera_info (sensor_msgs/msg/CameraInfo)] (Lazy 0)
+[python3-7] [INFO] [1796389872.682627282] [ground_truth_publisher]: Waiting for junhui_robot ground truth.
+[create-2] [INFO] [1796389872.973878073] [ros_gz_sim]: Entity creation successful.
+[python3-4] [INFO] [1796389872.998848365] [marker_detector]: Detector started. Waiting for camera data.
+[INFO] [create-2]: process has finished cleanly [pid 60296]
+[gz-1] libEGL warning: egl: failed to create dri2 screen
+[gz-1] libEGL warning: egl: failed to create dri2 screen
+[gz-1] libEGL warning: NEEDS EXTENSION: falling back to kms_swrast
+[gz-1] libEGL warning: egl: failed to create dri2 screen
+[gz-1] libEGL warning: egl: failed to create dri2 screen
+[gz-1] libEGL warning: NEEDS EXTENSION: falling back to kms_swrast
+[python3-7] [INFO] [1796389874.767708491] [ground_truth_publisher]: Publishing /evaluation/ground_truth_pose in world frame.
+[parameter_bridge-3] [INFO] [1796389950.462648485] [ros_gz_bridge]: Passing message from ROS geometry_msgs/msg/Twist to Gazebo gz.msgs.Twist (showing msg only once per type)
+[python3-4] [INFO] [1796390100.139762432] [marker_detector]: FOUND green: range=0.769 m; total=1/3
+[python3-4] [INFO] [1796390132.212337155] [marker_detector]: FOUND blue: range=0.882 m; total=2/3
+[python3-4] [INFO] [1796390233.835177329] [marker_detector]: FOUND red: range=0.950 m; total=3/3
+[WARNING] [launch]: user interrupted with ctrl-c (SIGINT)
+[static_transform_publisher-6] [INFO] [1796390237.177204330] [rclcpp]: signal_handler(SIGINT/SIGTERM)
+[parameter_bridge-3] [INFO] [1796390237.178438414] [rclcpp]: signal_handler(SIGINT/SIGTERM)
+[static_transform_publisher-5] [INFO] [1796390237.183275955] [rclcpp]: signal_handler(SIGINT/SIGTERM)
+[INFO] [parameter_bridge-3]: process has finished cleanly [pid 60297]
+[INFO] [static_transform_publisher-5]: process has finished cleanly [pid 60299]
+[INFO] [static_transform_publisher-6]: process has finished cleanly [pid 60300]
+[INFO] [python3-4]: process has finished cleanly [pid 60298]
+[INFO] [python3-7]: process has finished cleanly [pid 60301]
+[INFO] [gz-1]: process has finished cleanly [pid 60295]

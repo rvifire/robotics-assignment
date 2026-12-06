@@ -1,0 +1,34 @@
+[INFO] [launch]: All log files can be found below /home/parallels/.ros/log/2026-12-04-12-25-15-383820-ubuntu-gnu-linux-24-04-3-48789
+[INFO] [launch]: Default logging verbosity is set to INFO
+[INFO] [async_slam_toolbox_node-1]: process started with pid [48805]
+[async_slam_toolbox_node-1] [INFO] [1796387115.685116634] [slam_toolbox]: Node using stack size 40000000
+[async_slam_toolbox_node-1] [INFO] [1796387115.871815634] [slam_toolbox]: Configuring
+[async_slam_toolbox_node-1] [INFO] [1796387115.880993759] [slam_toolbox]: Using solver plugin solver_plugins::CeresSolver
+[async_slam_toolbox_node-1] [INFO] [1796387115.883223300] [slam_toolbox]: CeresSolver: Using SCHUR_JACOBI preconditioner.
+[INFO] [launch.user]: [LifecycleLaunch] Slamtoolbox node is activating.
+[async_slam_toolbox_node-1] [INFO] [1796387115.917400509] [slam_toolbox]: Activating
+[async_slam_toolbox_node-1] Info: clipped range threshold to be within minimum and maximum range!
+[async_slam_toolbox_node-1] Registering sensor: [Custom Described Lidar]
+[async_slam_toolbox_node-1] [WARN] [1796387116.035705675] [slam_toolbox]: maximum laser range setting (20.0 m) exceeds the capabilities of the used Lidar (8.0 m)
+[async_slam_toolbox_node-1] [INFO] [1796387124.822957346] [slam_toolbox]: Message Filter dropping message: frame 'junhui_robot/base_link/lidar' at time 15.700 for reason 'the timestamp on the message is earlier than all the data in the transform cache'
+[async_slam_toolbox_node-1] [INFO] [1796387132.766653767] [slam_toolbox]: Message Filter dropping message: frame 'junhui_robot/base_link/lidar' at time 22.600 for reason 'the timestamp on the message is earlier than all the data in the transform cache'
+[async_slam_toolbox_node-1] [INFO] [1796387228.336429604] [slam_toolbox]: Message Filter dropping message: frame 'junhui_robot/base_link/lidar' at time 105.700 for reason 'the timestamp on the message is earlier than all the data in the transform cache'
+[async_slam_toolbox_node-1] [INFO] [1796387233.305721606] [slam_toolbox]: Message Filter dropping message: frame 'junhui_robot/base_link/lidar' at time 110.000 for reason 'the timestamp on the message is earlier than all the data in the transform cache'
+[async_slam_toolbox_node-1] [INFO] [1796387324.350295608] [slam_toolbox]: Message Filter dropping message: frame 'junhui_robot/base_link/lidar' at time 184.200 for reason 'the timestamp on the message is earlier than all the data in the transform cache'
+[async_slam_toolbox_node-1] [INFO] [1796387399.395230769] [slam_toolbox]: Message Filter dropping message: frame 'junhui_robot/base_link/lidar' at time 240.500 for reason 'the timestamp on the message is earlier than all the data in the transform cache'
+[async_slam_toolbox_node-1] [INFO] [1796387446.052326916] [slam_toolbox]: Message Filter dropping message: frame 'junhui_robot/base_link/lidar' at time 275.800 for reason 'the timestamp on the message is earlier than all the data in the transform cache'
+[async_slam_toolbox_node-1] WARNING: Logging before InitGoogleLogging() is written to STDERR
+[async_slam_toolbox_node-1] W20261204 12:32:44.548558 48805 preprocessor.cc:67] Specified options.num_threads: 50 exceeds maximum available from the threading model Ceres was compiled with: 2.  Bounding to maximum number available.
+[async_slam_toolbox_node-1] W20261204 12:32:45.475731 48805 preprocessor.cc:67] Specified options.num_threads: 50 exceeds maximum available from the threading model Ceres was compiled with: 2.  Bounding to maximum number available.
+[async_slam_toolbox_node-1] W20261204 12:32:46.303227 48805 preprocessor.cc:67] Specified options.num_threads: 50 exceeds maximum available from the threading model Ceres was compiled with: 2.  Bounding to maximum number available.
+[async_slam_toolbox_node-1] [INFO] [1796387579.443789646] [slam_toolbox]: Message Filter dropping message: frame 'junhui_robot/base_link/lidar' at time 376.600 for reason 'the timestamp on the message is earlier than all the data in the transform cache'
+[async_slam_toolbox_node-1] W20261204 12:33:04.617303 48825 preprocessor.cc:67] Specified options.num_threads: 50 exceeds maximum available from the threading model Ceres was compiled with: 2.  Bounding to maximum number available.
+[async_slam_toolbox_node-1] W20261204 12:33:06.230683 48805 preprocessor.cc:67] Specified options.num_threads: 50 exceeds maximum available from the threading model Ceres was compiled with: 2.  Bounding to maximum number available.
+[async_slam_toolbox_node-1] [INFO] [1796387595.812985321] [slam_toolbox]: Message Filter dropping message: frame 'junhui_robot/base_link/lidar' at time 388.500 for reason 'the timestamp on the message is earlier than all the data in the transform cache'
+[async_slam_toolbox_node-1] [INFO] [1796387606.407618284] [slam_toolbox]: Message Filter dropping message: frame 'junhui_robot/base_link/lidar' at time 396.900 for reason 'the timestamp on the message is earlier than all the data in the transform cache'
+[async_slam_toolbox_node-1] [INFO] [1796387622.618713167] [slam_toolbox]: Message Filter dropping message: frame 'junhui_robot/base_link/lidar' at time 408.600 for reason 'the timestamp on the message is earlier than all the data in the transform cache'
+[async_slam_toolbox_node-1] [INFO] [1796387655.440454058] [slam_toolbox]: Message Filter dropping message: frame 'junhui_robot/base_link/lidar' at time 432.600 for reason 'the timestamp on the message is earlier than all the data in the transform cache'
+[WARNING] [launch]: user interrupted with ctrl-c (SIGINT)
+[async_slam_toolbox_node-1] [INFO] [1796387717.802030421] [rclcpp]: signal_handler(SIGINT/SIGTERM)
+[INFO] [async_slam_toolbox_node-1]: process has finished cleanly [pid 48805]
+[async_slam_toolbox_node-1] Unregistering sensor: Custom Described Lidar

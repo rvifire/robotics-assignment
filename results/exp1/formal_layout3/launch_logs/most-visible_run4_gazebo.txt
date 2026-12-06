@@ -1,0 +1,54 @@
+[INFO] [launch]: All log files can be found below /home/armand/.ros/log/2026-12-04-18-44-41-805948-DESKTOP-2VBNKEQ-21701
+[INFO] [launch]: Default logging verbosity is set to INFO
+[INFO] [gz-1]: process started with pid [21708]
+[INFO] [create-2]: process started with pid [21709]
+[INFO] [parameter_bridge-3]: process started with pid [21710]
+[INFO] [python3-4]: process started with pid [21711]
+[INFO] [static_transform_publisher-5]: process started with pid [21712]
+[INFO] [static_transform_publisher-6]: process started with pid [21713]
+[INFO] [python3-7]: process started with pid [21714]
+[static_transform_publisher-5] [INFO] [1796409881.957060598] [lidar_static_tf]: Spinning until stopped - publishing transform
+[static_transform_publisher-5] translation: ('0.000000', '0.000000', '0.290000')
+[static_transform_publisher-5] rotation: ('0.000000', '0.000000', '0.000000', '1.000000')
+[static_transform_publisher-5] from 'base_link' to 'junhui_robot/base_link/lidar'
+[static_transform_publisher-6] [INFO] [1796409881.960590866] [camera_static_tf]: Spinning until stopped - publishing transform
+[static_transform_publisher-6] translation: ('0.180000', '0.000000', '0.240000')
+[static_transform_publisher-6] rotation: ('-0.500000', '0.500000', '-0.500000', '0.500000')
+[static_transform_publisher-6] from 'base_link' to 'junhui_robot/base_link/rgbd_camera'
+[parameter_bridge-3] [INFO] [1796409882.001388438] [ros_gz_bridge]: Creating ROS->GZ Bridge: [/cmd_vel (geometry_msgs/msg/Twist) -> /cmd_vel (gz.msgs.Twist)] (Lazy 0)
+[parameter_bridge-3] [INFO] [1796409882.005597278] [ros_gz_bridge]: Creating GZ->ROS Bridge: [/odom (gz.msgs.Odometry) -> /odom (nav_msgs/msg/Odometry)] (Lazy 0)
+[parameter_bridge-3] [INFO] [1796409882.008635751] [ros_gz_bridge]: Creating GZ->ROS Bridge: [/tf (gz.msgs.Pose_V) -> /tf (tf2_msgs/msg/TFMessage)] (Lazy 0)
+[parameter_bridge-3] [INFO] [1796409882.010971634] [ros_gz_bridge]: Creating GZ->ROS Bridge: [/clock (gz.msgs.Clock) -> /clock (rosgraph_msgs/msg/Clock)] (Lazy 0)
+[parameter_bridge-3] [INFO] [1796409882.013432217] [ros_gz_bridge]: Creating GZ->ROS Bridge: [/scan (gz.msgs.LaserScan) -> /scan (sensor_msgs/msg/LaserScan)] (Lazy 0)
+[parameter_bridge-3] [INFO] [1796409882.016657926] [ros_gz_bridge]: Creating GZ->ROS Bridge: [/camera/image (gz.msgs.Image) -> /camera/image (sensor_msgs/msg/Image)] (Lazy 0)
+[parameter_bridge-3] [INFO] [1796409882.017858063] [ros_gz_bridge]: Creating GZ->ROS Bridge: [/camera/depth_image (gz.msgs.Image) -> /camera/depth_image (sensor_msgs/msg/Image)] (Lazy 0)
+[parameter_bridge-3] [INFO] [1796409882.018669267] [ros_gz_bridge]: Creating GZ->ROS Bridge: [/camera/camera_info (gz.msgs.CameraInfo) -> /camera/camera_info (sensor_msgs/msg/CameraInfo)] (Lazy 0)
+[python3-7] [INFO] [1796409882.563362609] [ground_truth_publisher]: Waiting for junhui_robot ground truth.
+[create-2] [INFO] [1796409882.677491035] [ros_gz_sim]: Entity creation successful.
+[INFO] [create-2]: process has finished cleanly [pid 21709]
+[python3-4] [INFO] [1796409882.992235749] [marker_detector]: Detector started. Waiting for camera data.
+[python3-7] [INFO] [1796409885.042366649] [ground_truth_publisher]: Publishing /evaluation/ground_truth_pose in world frame.
+[parameter_bridge-3] [INFO] [1796409946.291078516] [ros_gz_bridge]: Passing message from ROS geometry_msgs/msg/Twist to Gazebo gz.msgs.Twist (showing msg only once per type)
+[python3-4] [INFO] [1796409969.338951432] [marker_detector]: FOUND green: range=0.793 m; total=1/3
+[python3-4] [INFO] [1796410015.993554238] [marker_detector]: FOUND blue: range=0.927 m; total=2/3
+[gz-1] NodeShared::Publish() Error: Interrupted system call
+[gz-1] NodeShared::Publish() Error: Interrupted system call
+[gz-1] NodeShared::Publish() Error: Interrupted system call
+[gz-1] NodeShared::Publish() Error: Interrupted system call
+[gz-1] NodeShared::Publish() Error: Interrupted system call
+[gz-1] NodeShared::Publish() Error: Interrupted system call
+[gz-1] NodeShared::Publish() Error: Interrupted system call
+[gz-1] NodeShared::Publish() Error: Interrupted system call
+[gz-1] NodeShared::Publish() Error: Interrupted system call
+[gz-1] NodeShared::Publish() Error: Interrupted system call
+[python3-4] [INFO] [1796410733.614531771] [marker_detector]: FOUND red: range=0.907 m; total=3/3
+[WARNING] [launch]: user interrupted with ctrl-c (SIGINT)
+[static_transform_publisher-6] [INFO] [1796410736.846503963] [rclcpp]: signal_handler(SIGINT/SIGTERM)
+[static_transform_publisher-5] [INFO] [1796410736.846540627] [rclcpp]: signal_handler(SIGINT/SIGTERM)
+[parameter_bridge-3] [INFO] [1796410736.846590110] [rclcpp]: signal_handler(SIGINT/SIGTERM)
+[INFO] [parameter_bridge-3]: process has finished cleanly [pid 21710]
+[INFO] [static_transform_publisher-5]: process has finished cleanly [pid 21712]
+[INFO] [static_transform_publisher-6]: process has finished cleanly [pid 21713]
+[INFO] [python3-7]: process has finished cleanly [pid 21714]
+[INFO] [python3-4]: process has finished cleanly [pid 21711]
+[INFO] [gz-1]: process has finished cleanly [pid 21708]

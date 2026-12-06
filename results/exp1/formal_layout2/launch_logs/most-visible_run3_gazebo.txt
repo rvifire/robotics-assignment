@@ -1,0 +1,69 @@
+[INFO] [launch]: All log files can be found below /home/parallels/.ros/log/2026-12-04-11-45-44-997406-ubuntu-gnu-linux-24-04-3-38281
+[INFO] [launch]: Default logging verbosity is set to INFO
+[INFO] [gz-1]: process started with pid [38289]
+[INFO] [create-2]: process started with pid [38290]
+[INFO] [parameter_bridge-3]: process started with pid [38291]
+[INFO] [python3-4]: process started with pid [38292]
+[INFO] [static_transform_publisher-5]: process started with pid [38293]
+[INFO] [static_transform_publisher-6]: process started with pid [38294]
+[INFO] [python3-7]: process started with pid [38295]
+[static_transform_publisher-6] [INFO] [1796384745.099160087] [camera_static_tf]: Spinning until stopped - publishing transform
+[static_transform_publisher-6] translation: ('0.180000', '0.000000', '0.240000')
+[static_transform_publisher-6] rotation: ('-0.500000', '0.500000', '-0.500000', '0.500000')
+[static_transform_publisher-6] from 'base_link' to 'junhui_robot/base_link/rgbd_camera'
+[static_transform_publisher-5] [INFO] [1796384745.118043587] [lidar_static_tf]: Spinning until stopped - publishing transform
+[static_transform_publisher-5] translation: ('0.000000', '0.000000', '0.290000')
+[static_transform_publisher-5] rotation: ('0.000000', '0.000000', '0.000000', '1.000000')
+[static_transform_publisher-5] from 'base_link' to 'junhui_robot/base_link/lidar'
+[parameter_bridge-3] [INFO] [1796384745.173087712] [ros_gz_bridge]: Creating ROS->GZ Bridge: [/cmd_vel (geometry_msgs/msg/Twist) -> /cmd_vel (gz.msgs.Twist)] (Lazy 0)
+[parameter_bridge-3] [INFO] [1796384745.182134378] [ros_gz_bridge]: Creating GZ->ROS Bridge: [/odom (gz.msgs.Odometry) -> /odom (nav_msgs/msg/Odometry)] (Lazy 0)
+[parameter_bridge-3] [INFO] [1796384745.183290045] [ros_gz_bridge]: Creating GZ->ROS Bridge: [/tf (gz.msgs.Pose_V) -> /tf (tf2_msgs/msg/TFMessage)] (Lazy 0)
+[parameter_bridge-3] [INFO] [1796384745.185699503] [ros_gz_bridge]: Creating GZ->ROS Bridge: [/clock (gz.msgs.Clock) -> /clock (rosgraph_msgs/msg/Clock)] (Lazy 0)
+[parameter_bridge-3] [INFO] [1796384745.191160003] [ros_gz_bridge]: Creating GZ->ROS Bridge: [/scan (gz.msgs.LaserScan) -> /scan (sensor_msgs/msg/LaserScan)] (Lazy 0)
+[parameter_bridge-3] [INFO] [1796384745.193162378] [ros_gz_bridge]: Creating GZ->ROS Bridge: [/camera/image (gz.msgs.Image) -> /camera/image (sensor_msgs/msg/Image)] (Lazy 0)
+[parameter_bridge-3] [INFO] [1796384745.195202212] [ros_gz_bridge]: Creating GZ->ROS Bridge: [/camera/depth_image (gz.msgs.Image) -> /camera/depth_image (sensor_msgs/msg/Image)] (Lazy 0)
+[parameter_bridge-3] [INFO] [1796384745.196486587] [ros_gz_bridge]: Creating GZ->ROS Bridge: [/camera/camera_info (gz.msgs.CameraInfo) -> /camera/camera_info (sensor_msgs/msg/CameraInfo)] (Lazy 0)
+[python3-7] [INFO] [1796384745.475605837] [ground_truth_publisher]: Waiting for junhui_robot ground truth.
+[python3-4] [INFO] [1796384745.725480129] [marker_detector]: Detector started. Waiting for camera data.
+[create-2] [WARN] [1796384750.150249589] [ros_gz_sim]: Waiting for service [/world/group6_indoor/create] to become available ...
+[create-2] [WARN] [1796384755.151406091] [ros_gz_sim]: Waiting for service [/world/group6_indoor/create] to become available ...
+[create-2] [WARN] [1796384760.152630010] [ros_gz_sim]: Waiting for service [/world/group6_indoor/create] to become available ...
+[create-2] [WARN] [1796384765.153968388] [ros_gz_sim]: Waiting for service [/world/group6_indoor/create] to become available ...
+[create-2] [WARN] [1796384770.154799224] [ros_gz_sim]: Waiting for service [/world/group6_indoor/create] to become available ...
+[create-2] [WARN] [1796384775.157037684] [ros_gz_sim]: Waiting for service [/world/group6_indoor/create] to become available ...
+[create-2] [WARN] [1796384780.160130520] [ros_gz_sim]: Waiting for service [/world/group6_indoor/create] to become available ...
+[create-2] [WARN] [1796384785.163127481] [ros_gz_sim]: Waiting for service [/world/group6_indoor/create] to become available ...
+[create-2] [WARN] [1796384790.165315566] [ros_gz_sim]: Waiting for service [/world/group6_indoor/create] to become available ...
+[create-2] [WARN] [1796384795.166355694] [ros_gz_sim]: Waiting for service [/world/group6_indoor/create] to become available ...
+[create-2] [WARN] [1796384800.168541988] [ros_gz_sim]: Waiting for service [/world/group6_indoor/create] to become available ...
+[create-2] [WARN] [1796384805.169995740] [ros_gz_sim]: Waiting for service [/world/group6_indoor/create] to become available ...
+[create-2] [WARN] [1796384810.170505868] [ros_gz_sim]: Waiting for service [/world/group6_indoor/create] to become available ...
+[create-2] [WARN] [1796384815.171277037] [ros_gz_sim]: Waiting for service [/world/group6_indoor/create] to become available ...
+[create-2] [WARN] [1796384820.175251997] [ros_gz_sim]: Waiting for service [/world/group6_indoor/create] to become available ...
+[create-2] [WARN] [1796384825.176330375] [ros_gz_sim]: Waiting for service [/world/group6_indoor/create] to become available ...
+[create-2] [WARN] [1796384830.177066502] [ros_gz_sim]: Waiting for service [/world/group6_indoor/create] to become available ...
+[create-2] [WARN] [1796384835.177952338] [ros_gz_sim]: Waiting for service [/world/group6_indoor/create] to become available ...
+[WARNING] [launch]: user interrupted with ctrl-c (SIGINT)
+[static_transform_publisher-6] [INFO] [1796384838.570776548] [rclcpp]: signal_handler(SIGINT/SIGTERM)
+[static_transform_publisher-5] [INFO] [1796384838.570852089] [rclcpp]: signal_handler(SIGINT/SIGTERM)
+[create-2] [INFO] [1796384838.571312756] [rclcpp]: signal_handler(SIGINT/SIGTERM)
+[parameter_bridge-3] [INFO] [1796384838.574863506] [rclcpp]: signal_handler(SIGINT/SIGTERM)
+[INFO] [parameter_bridge-3]: process has finished cleanly [pid 38291]
+[INFO] [static_transform_publisher-6]: process has finished cleanly [pid 38294]
+[INFO] [static_transform_publisher-5]: process has finished cleanly [pid 38293]
+[INFO] [python3-7]: process has finished cleanly [pid 38295]
+[INFO] [python3-4]: process has finished cleanly [pid 38292]
+[create-2] [WARN] [1796384840.180274465] [ros_gz_sim]: Waiting for service [/world/group6_indoor/create] to become available ...
+[create-2] [INFO] [1796384840.180326382] [ros_gz_sim]: Entity creation was interrupted.
+[INFO] [create-2]: process has finished cleanly [pid 38290]
+[ERROR] [gz-1]: process[gz-1] failed to terminate '5' seconds after receiving 'SIGINT', escalating to 'SIGTERM'
+[INFO] [gz-1]: sending signal 'SIGTERM' to process[gz-1]
+[gz-1] /opt/ros/jazzy/opt/gz_sim_vendor/lib/ruby/gz/cmdsim8.rb:201:in `kill': No such process (Errno::ESRCH)
+[gz-1] 	from /opt/ros/jazzy/opt/gz_sim_vendor/lib/ruby/gz/cmdsim8.rb:201:in `killProcess'
+[gz-1] 	from /opt/ros/jazzy/opt/gz_sim_vendor/lib/ruby/gz/cmdsim8.rb:569:in `handle_signal'
+[gz-1] 	from /opt/ros/jazzy/opt/gz_sim_vendor/lib/ruby/gz/cmdsim8.rb:579:in `block in execute'
+[gz-1] 	from /opt/ros/jazzy/opt/gz_sim_vendor/lib/ruby/gz/cmdsim8.rb:584:in `wait2'
+[gz-1] 	from /opt/ros/jazzy/opt/gz_sim_vendor/lib/ruby/gz/cmdsim8.rb:584:in `execute'
+[gz-1] 	from /opt/ros/jazzy/opt/gz_tools_vendor/bin/gz:316:in `<main>'
+[gz-1] Escalating to SIGKILL on [Gazebo Sim Server]
+[ERROR] [gz-1]: process has died [pid 38289, exit code 1, cmd 'gz sim -r /home/parallels/Downloads/robotics-assignment-ruiyang-lidar-escape/worlds/indoor_layout_2.sdf'].

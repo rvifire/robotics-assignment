@@ -1,0 +1,83 @@
+[INFO] [launch]: All log files can be found below /home/armand/.ros/log/2026-12-04-20-56-55-125833-DESKTOP-2VBNKEQ-47744
+[INFO] [launch]: Default logging verbosity is set to INFO
+[INFO] [gz-1]: process started with pid [47757]
+[INFO] [create-2]: process started with pid [47758]
+[INFO] [parameter_bridge-3]: process started with pid [47759]
+[INFO] [python3-4]: process started with pid [47760]
+[INFO] [static_transform_publisher-5]: process started with pid [47761]
+[INFO] [static_transform_publisher-6]: process started with pid [47762]
+[INFO] [python3-7]: process started with pid [47763]
+[static_transform_publisher-5] [INFO] [1796417815.277007291] [lidar_static_tf]: Spinning until stopped - publishing transform
+[static_transform_publisher-5] translation: ('0.000000', '0.000000', '0.290000')
+[static_transform_publisher-5] rotation: ('0.000000', '0.000000', '0.000000', '1.000000')
+[static_transform_publisher-5] from 'base_link' to 'junhui_robot/base_link/lidar'
+[static_transform_publisher-6] [INFO] [1796417815.280574775] [camera_static_tf]: Spinning until stopped - publishing transform
+[static_transform_publisher-6] translation: ('0.180000', '0.000000', '0.240000')
+[static_transform_publisher-6] rotation: ('-0.500000', '0.500000', '-0.500000', '0.500000')
+[static_transform_publisher-6] from 'base_link' to 'junhui_robot/base_link/rgbd_camera'
+[parameter_bridge-3] [INFO] [1796417815.329298292] [ros_gz_bridge]: Creating ROS->GZ Bridge: [/cmd_vel (geometry_msgs/msg/Twist) -> /cmd_vel (gz.msgs.Twist)] (Lazy 0)
+[parameter_bridge-3] [INFO] [1796417815.332102432] [ros_gz_bridge]: Creating GZ->ROS Bridge: [/odom (gz.msgs.Odometry) -> /odom (nav_msgs/msg/Odometry)] (Lazy 0)
+[parameter_bridge-3] [INFO] [1796417815.334531227] [ros_gz_bridge]: Creating GZ->ROS Bridge: [/tf (gz.msgs.Pose_V) -> /tf (tf2_msgs/msg/TFMessage)] (Lazy 0)
+[parameter_bridge-3] [INFO] [1796417815.336688971] [ros_gz_bridge]: Creating GZ->ROS Bridge: [/clock (gz.msgs.Clock) -> /clock (rosgraph_msgs/msg/Clock)] (Lazy 0)
+[parameter_bridge-3] [INFO] [1796417815.338143837] [ros_gz_bridge]: Creating GZ->ROS Bridge: [/scan (gz.msgs.LaserScan) -> /scan (sensor_msgs/msg/LaserScan)] (Lazy 0)
+[parameter_bridge-3] [INFO] [1796417815.340239123] [ros_gz_bridge]: Creating GZ->ROS Bridge: [/camera/image (gz.msgs.Image) -> /camera/image (sensor_msgs/msg/Image)] (Lazy 0)
+[parameter_bridge-3] [INFO] [1796417815.341023386] [ros_gz_bridge]: Creating GZ->ROS Bridge: [/camera/depth_image (gz.msgs.Image) -> /camera/depth_image (sensor_msgs/msg/Image)] (Lazy 0)
+[parameter_bridge-3] [INFO] [1796417815.341949898] [ros_gz_bridge]: Creating GZ->ROS Bridge: [/camera/camera_info (gz.msgs.CameraInfo) -> /camera/camera_info (sensor_msgs/msg/CameraInfo)] (Lazy 0)
+[python3-7] [INFO] [1796417815.957085161] [ground_truth_publisher]: Waiting for junhui_robot ground truth.
+[create-2] [INFO] [1796417816.030390741] [ros_gz_sim]: Entity creation successful.
+[INFO] [create-2]: process has finished cleanly [pid 47758]
+[python3-4] [INFO] [1796417816.235296689] [marker_detector]: Detector started. Waiting for camera data.
+[python3-7] [INFO] [1796417818.437584429] [ground_truth_publisher]: Publishing /evaluation/ground_truth_pose in world frame.
+[parameter_bridge-3] [INFO] [1796417882.721590049] [ros_gz_bridge]: Passing message from ROS geometry_msgs/msg/Twist to Gazebo gz.msgs.Twist (showing msg only once per type)
+[gz-1] NodeShared::Publish() Error: Interrupted system call
+[python3-4] [INFO] [1796417910.466073860] [marker_detector]: FOUND green: range=0.762 m; total=1/3
+[gz-1] NodeShared::Publish() Error: Interrupted system call
+[gz-1] NodeShared::Publish() Error: Interrupted system call
+[gz-1] NodeShared::Publish() Error: Interrupted system call
+[gz-1] NodeShared::Publish() Error: Interrupted system call
+[gz-1] NodeShared::Publish() Error: Interrupted system call
+[python3-4] [INFO] [1796418117.645920153] [marker_detector]: FOUND blue: range=0.957 m; total=2/3
+[gz-1] NodeShared::Publish() Error: Interrupted system call
+[gz-1] NodeShared::Publish() Error: Interrupted system call
+[gz-1] NodeShared::Publish() Error: Interrupted system call
+[gz-1] NodeShared::Publish() Error: Interrupted system call
+[gz-1] NodeShared::Publish() Error: Interrupted system call
+[gz-1] NodeShared::Publish() Error: Interrupted system call
+[gz-1] NodeShared::Publish() Error: Interrupted system call
+[gz-1] NodeShared::Publish() Error: Interrupted system call
+[gz-1] NodeShared::Publish() Error: Interrupted system call
+[gz-1] NodeShared::Publish() Error: Interrupted system call
+[gz-1] NodeShared::Publish() Error: Interrupted system call
+[gz-1] NodeShared::Publish() Error: Interrupted system call
+[python3-4] [INFO] [1796418795.636417597] [marker_detector]: FOUND red: range=0.905 m; total=3/3
+[WARNING] [launch]: user interrupted with ctrl-c (SIGINT)
+[static_transform_publisher-6] [INFO] [1796418801.854021336] [rclcpp]: signal_handler(SIGINT/SIGTERM)
+[parameter_bridge-3] [INFO] [1796418801.854078908] [rclcpp]: signal_handler(SIGINT/SIGTERM)
+[static_transform_publisher-5] [INFO] [1796418801.854571960] [rclcpp]: signal_handler(SIGINT/SIGTERM)
+[python3-4] Traceback (most recent call last):
+[python3-4]   File "/home/armand/robotics-v2/scripts/marker_detector.py", line 167, in <module>
+[python3-4]     main()
+[python3-4]   File "/home/armand/robotics-v2/scripts/marker_detector.py", line 157, in main
+[python3-4]     rclpy.spin(node)
+[python3-4]   File "/opt/ros/jazzy/lib/python3.12/site-packages/rclpy/__init__.py", line 247, in spin
+[python3-4]     executor.spin_once()
+[python3-4]   File "/opt/ros/jazzy/lib/python3.12/site-packages/rclpy/executors.py", line 934, in spin_once
+[python3-4]     self._spin_once_impl(timeout_sec)
+[python3-4]   File "/opt/ros/jazzy/lib/python3.12/site-packages/rclpy/executors.py", line 926, in _spin_once_impl
+[python3-4]     raise handler.exception()
+[python3-4]   File "/opt/ros/jazzy/lib/python3.12/site-packages/rclpy/task.py", line 286, in _execute_coroutine_step
+[python3-4]     result = coro.send(None)
+[python3-4]              ^^^^^^^^^^^^^^^
+[python3-4]   File "/opt/ros/jazzy/lib/python3.12/site-packages/rclpy/executors.py", line 592, in handler
+[python3-4]     call_coroutine = take_from_wait_list(entity)
+[python3-4]                      ^^^^^^^^^^^^^^^^^^^^^^^^^^^
+[python3-4]   File "/opt/ros/jazzy/lib/python3.12/site-packages/rclpy/executors.py", line 478, in _take_subscription
+[python3-4]     msg_info = sub.handle.take_message(sub.msg_type, sub.raw)
+[python3-4]                ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+[python3-4] RuntimeError: Unable to convert call argument '0' to Python object (#define PYBIND11_DETAILED_ERROR_MESSAGES or compile in debug mode for details)
+[INFO] [parameter_bridge-3]: process has finished cleanly [pid 47759]
+[INFO] [static_transform_publisher-6]: process has finished cleanly [pid 47762]
+[INFO] [static_transform_publisher-5]: process has finished cleanly [pid 47761]
+[INFO] [python3-7]: process has finished cleanly [pid 47763]
+[ERROR] [python3-4]: process has died [pid 47760, exit code 1, cmd 'python3 /home/armand/robotics-v2/scripts/marker_detector.py --ros-args -p use_sim_time:=true'].
+[INFO] [gz-1]: process has finished cleanly [pid 47757]

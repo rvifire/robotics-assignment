@@ -1,0 +1,45 @@
+[INFO] [launch]: All log files can be found below /home/robot/.ros/log/2026-12-04-01-35-22-718092-WIN-JLI22VBFHR5-1691
+[INFO] [launch]: Default logging verbosity is set to INFO
+[INFO] [gz-1]: process started with pid [1698]
+[INFO] [create-2]: process started with pid [1699]
+[INFO] [parameter_bridge-3]: process started with pid [1700]
+[INFO] [python3-4]: process started with pid [1701]
+[INFO] [static_transform_publisher-5]: process started with pid [1703]
+[INFO] [static_transform_publisher-6]: process started with pid [1706]
+[INFO] [python3-7]: process started with pid [1707]
+[static_transform_publisher-5] [INFO] [1796348122.828677505] [lidar_static_tf]: Spinning until stopped - publishing transform
+[static_transform_publisher-5] translation: ('0.000000', '0.000000', '0.290000')
+[static_transform_publisher-5] rotation: ('0.000000', '0.000000', '0.000000', '1.000000')
+[static_transform_publisher-5] from 'base_link' to 'junhui_robot/base_link/lidar'
+[static_transform_publisher-6] [INFO] [1796348122.830977184] [camera_static_tf]: Spinning until stopped - publishing transform
+[static_transform_publisher-6] translation: ('0.180000', '0.000000', '0.240000')
+[static_transform_publisher-6] rotation: ('-0.500000', '0.500000', '-0.500000', '0.500000')
+[static_transform_publisher-6] from 'base_link' to 'junhui_robot/base_link/rgbd_camera'
+[parameter_bridge-3] [INFO] [1796348122.859292792] [ros_gz_bridge]: Creating ROS->GZ Bridge: [/cmd_vel (geometry_msgs/msg/Twist) -> /cmd_vel (gz.msgs.Twist)] (Lazy 0)
+[parameter_bridge-3] [INFO] [1796348122.861797139] [ros_gz_bridge]: Creating GZ->ROS Bridge: [/odom (gz.msgs.Odometry) -> /odom (nav_msgs/msg/Odometry)] (Lazy 0)
+[parameter_bridge-3] [INFO] [1796348122.863564757] [ros_gz_bridge]: Creating GZ->ROS Bridge: [/tf (gz.msgs.Pose_V) -> /tf (tf2_msgs/msg/TFMessage)] (Lazy 0)
+[parameter_bridge-3] [INFO] [1796348122.865248015] [ros_gz_bridge]: Creating GZ->ROS Bridge: [/clock (gz.msgs.Clock) -> /clock (rosgraph_msgs/msg/Clock)] (Lazy 0)
+[parameter_bridge-3] [INFO] [1796348122.866290285] [ros_gz_bridge]: Creating GZ->ROS Bridge: [/scan (gz.msgs.LaserScan) -> /scan (sensor_msgs/msg/LaserScan)] (Lazy 0)
+[parameter_bridge-3] [INFO] [1796348122.867768122] [ros_gz_bridge]: Creating GZ->ROS Bridge: [/camera/image (gz.msgs.Image) -> /camera/image (sensor_msgs/msg/Image)] (Lazy 0)
+[parameter_bridge-3] [INFO] [1796348122.868355488] [ros_gz_bridge]: Creating GZ->ROS Bridge: [/camera/depth_image (gz.msgs.Image) -> /camera/depth_image (sensor_msgs/msg/Image)] (Lazy 0)
+[parameter_bridge-3] [INFO] [1796348122.868797297] [ros_gz_bridge]: Creating GZ->ROS Bridge: [/camera/camera_info (gz.msgs.CameraInfo) -> /camera/camera_info (sensor_msgs/msg/CameraInfo)] (Lazy 0)
+[python3-7] [INFO] [1796348123.038535806] [ground_truth_publisher]: Waiting for junhui_robot ground truth.
+[gz-1] QStandardPaths: wrong permissions on runtime directory /mnt/wslg/runtime-dir, 0777 instead of 0700
+[python3-4] [INFO] [1796348123.341861421] [marker_detector]: Detector started. Waiting for camera data.
+[create-2] [INFO] [1796348123.465399459] [ros_gz_sim]: Entity creation successful.
+[INFO] [create-2]: process has finished cleanly [pid 1699]
+[python3-7] [INFO] [1796348125.593418402] [ground_truth_publisher]: Publishing /evaluation/ground_truth_pose in world frame.
+[python3-4] [INFO] [1796348125.900173136] [marker_detector]: FOUND red: range=0.712 m; total=1/3
+[parameter_bridge-3] [INFO] [1796348190.910689673] [ros_gz_bridge]: Passing message from ROS geometry_msgs/msg/Twist to Gazebo gz.msgs.Twist (showing msg only once per type)
+[python3-4] [INFO] [1796348285.913684754] [marker_detector]: FOUND green: range=0.952 m; total=2/3
+[python3-4] [INFO] [1796348367.574615043] [marker_detector]: FOUND blue: range=0.969 m; total=3/3
+[WARNING] [launch]: user interrupted with ctrl-c (SIGINT)
+[static_transform_publisher-6] [INFO] [1796348372.175552029] [rclcpp]: signal_handler(SIGINT/SIGTERM)
+[static_transform_publisher-5] [INFO] [1796348372.175562133] [rclcpp]: signal_handler(SIGINT/SIGTERM)
+[parameter_bridge-3] [INFO] [1796348372.175588253] [rclcpp]: signal_handler(SIGINT/SIGTERM)
+[INFO] [parameter_bridge-3]: process has finished cleanly [pid 1700]
+[INFO] [static_transform_publisher-5]: process has finished cleanly [pid 1703]
+[INFO] [static_transform_publisher-6]: process has finished cleanly [pid 1706]
+[INFO] [python3-7]: process has finished cleanly [pid 1707]
+[INFO] [python3-4]: process has finished cleanly [pid 1701]
+[INFO] [gz-1]: process has finished cleanly [pid 1698]

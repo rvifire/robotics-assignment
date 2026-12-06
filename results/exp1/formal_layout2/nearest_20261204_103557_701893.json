@@ -1,0 +1,21 @@
+{
+  "strategy": "nearest",
+  "outcome": "MISSION INCOMPLETE: five consecutive movement/observation failures.",
+  "success": false,
+  "simulation_start_s": 63.403,
+  "simulation_end_s": 507.148,
+  "simulation_elapsed_s": 443.745,
+  "budget_simulation_s": 1200.0,
+  "rounds_entered": 15,
+  "initial_markers": [],
+  "markers_reported": [],
+  "marker_first_received_simulation_s": {},
+  "failure_counts": {
+    "planning": 0,
+    "navigation": 2,
+    "spin": 2
+  },
+  "odometry_distance_m": 15.879850398915817,
+  "odometry_samples": 12931,
+  "notes": "Distance is sampled /odom distance, not ground truth. Marker times are receipt times; initial markers count at zero. Distance excludes motion before the first odometry sample and after the stop decision. Separate marker topics may arrive in different orders."
+}

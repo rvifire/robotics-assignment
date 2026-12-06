@@ -1,0 +1,1438 @@
+[INFO] [launch]: All log files can be found below /home/robot/.ros/log/2026-12-04-16-49-42-150125-WIN-JLI22VBFHR5-5735
+[INFO] [launch]: Default logging verbosity is set to INFO
+[INFO] [controller_server-1]: process started with pid [5740]
+[INFO] [smoother_server-2]: process started with pid [5741]
+[INFO] [planner_server-3]: process started with pid [5742]
+[INFO] [route_server-4]: process started with pid [5743]
+[INFO] [behavior_server-5]: process started with pid [5744]
+[INFO] [bt_navigator-6]: process started with pid [5745]
+[INFO] [waypoint_follower-7]: process started with pid [5746]
+[INFO] [velocity_smoother-8]: process started with pid [5747]
+[INFO] [collision_monitor-9]: process started with pid [5748]
+[INFO] [opennav_docking-10]: process started with pid [5749]
+[INFO] [lifecycle_manager-11]: process started with pid [5750]
+[bt_navigator-6] [INFO] [1796402982.523371196] [bt_navigator]: 
+[bt_navigator-6] 	bt_navigator lifecycle node launched. 
+[bt_navigator-6] 	Waiting on external lifecycle transitions to activate
+[bt_navigator-6] 	See https://design.ros2.org/articles/node_lifecycle.html for more information.
+[opennav_docking-10] [INFO] [1796402982.524029892] [docking_server]: 
+[opennav_docking-10] 	docking_server lifecycle node launched. 
+[opennav_docking-10] 	Waiting on external lifecycle transitions to activate
+[opennav_docking-10] 	See https://design.ros2.org/articles/node_lifecycle.html for more information.
+[opennav_docking-10] [INFO] [1796402982.524206477] [docking_server]: Creating docking_server
+[bt_navigator-6] [INFO] [1796402982.525159499] [bt_navigator]: Creating
+[waypoint_follower-7] [INFO] [1796402982.528883435] [waypoint_follower]: 
+[waypoint_follower-7] 	waypoint_follower lifecycle node launched. 
+[waypoint_follower-7] 	Waiting on external lifecycle transitions to activate
+[waypoint_follower-7] 	See https://design.ros2.org/articles/node_lifecycle.html for more information.
+[waypoint_follower-7] [INFO] [1796402982.529852263] [waypoint_follower]: Creating
+[lifecycle_manager-11] [INFO] [1796402982.529856990] [lifecycle_manager_navigation]: Creating
+[planner_server-3] [INFO] [1796402982.541908957] [planner_server]: 
+[planner_server-3] 	planner_server lifecycle node launched. 
+[planner_server-3] 	Waiting on external lifecycle transitions to activate
+[planner_server-3] 	See https://design.ros2.org/articles/node_lifecycle.html for more information.
+[lifecycle_manager-11] [INFO] [1796402982.543020614] [lifecycle_manager_navigation]: [34m[1mCreating and initializing lifecycle service clients[0m[0m
+[planner_server-3] [INFO] [1796402982.543938256] [planner_server]: Creating
+[smoother_server-2] [INFO] [1796402982.564310525] [smoother_server]: 
+[smoother_server-2] 	smoother_server lifecycle node launched. 
+[smoother_server-2] 	Waiting on external lifecycle transitions to activate
+[smoother_server-2] 	See https://design.ros2.org/articles/node_lifecycle.html for more information.
+[smoother_server-2] [INFO] [1796402982.566489999] [smoother_server]: Creating smoother server
+[velocity_smoother-8] [INFO] [1796402982.570150593] [velocity_smoother]: 
+[velocity_smoother-8] 	velocity_smoother lifecycle node launched. 
+[velocity_smoother-8] 	Waiting on external lifecycle transitions to activate
+[velocity_smoother-8] 	See https://design.ros2.org/articles/node_lifecycle.html for more information.
+[route_server-4] [INFO] [1796402982.944357880] [route_server]: 
+[route_server-4] 	route_server lifecycle node launched. 
+[route_server-4] 	Waiting on external lifecycle transitions to activate
+[route_server-4] 	See https://design.ros2.org/articles/node_lifecycle.html for more information.
+[planner_server-3] [INFO] [1796402982.961753091] [global_costmap.global_costmap]: 
+[planner_server-3] 	global_costmap lifecycle node launched. 
+[planner_server-3] 	Waiting on external lifecycle transitions to activate
+[planner_server-3] 	See https://design.ros2.org/articles/node_lifecycle.html for more information.
+[planner_server-3] [INFO] [1796402982.962230486] [global_costmap.global_costmap]: Creating Costmap
+[behavior_server-5] [INFO] [1796402982.969366185] [behavior_server]: 
+[behavior_server-5] 	behavior_server lifecycle node launched. 
+[behavior_server-5] 	Waiting on external lifecycle transitions to activate
+[behavior_server-5] 	See https://design.ros2.org/articles/node_lifecycle.html for more information.
+[collision_monitor-9] [INFO] [1796402982.978039379] [collision_monitor]: 
+[collision_monitor-9] 	collision_monitor lifecycle node launched. 
+[collision_monitor-9] 	Waiting on external lifecycle transitions to activate
+[collision_monitor-9] 	See https://design.ros2.org/articles/node_lifecycle.html for more information.
+[controller_server-1] [INFO] [1796402982.986859933] [controller_server]: 
+[controller_server-1] 	controller_server lifecycle node launched. 
+[controller_server-1] 	Waiting on external lifecycle transitions to activate
+[controller_server-1] 	See https://design.ros2.org/articles/node_lifecycle.html for more information.
+[controller_server-1] [INFO] [1796402982.991323497] [controller_server]: Creating controller server
+[controller_server-1] [INFO] [1796402983.041022713] [local_costmap.local_costmap]: 
+[controller_server-1] 	local_costmap lifecycle node launched. 
+[controller_server-1] 	Waiting on external lifecycle transitions to activate
+[controller_server-1] 	See https://design.ros2.org/articles/node_lifecycle.html for more information.
+[controller_server-1] [INFO] [1796402983.041726042] [local_costmap.local_costmap]: Creating Costmap
+[lifecycle_manager-11] [INFO] [1796402983.752467505] [lifecycle_manager_navigation]: [34m[1mStarting managed nodes bringup...[0m[0m
+[lifecycle_manager-11] [INFO] [1796402983.752552196] [lifecycle_manager_navigation]: [34m[1mConfiguring controller_server[0m[0m
+[controller_server-1] [INFO] [1796402983.756548627] [controller_server]: Configuring controller interface
+[controller_server-1] [INFO] [1796402983.756608420] [controller_server]: getting progress checker plugins..
+[controller_server-1] [INFO] [1796402983.756796507] [controller_server]: getting goal checker plugins..
+[controller_server-1] [INFO] [1796402983.756927165] [controller_server]: Controller frequency set to 20.0000Hz
+[controller_server-1] [INFO] [1796402983.756987700] [local_costmap.local_costmap]: Configuring
+[controller_server-1] [INFO] [1796402983.775814002] [local_costmap.local_costmap]: Using plugin "voxel_layer"
+[controller_server-1] [INFO] [1796402983.784961700] [local_costmap.local_costmap]: Subscribed to Topics: scan
+[controller_server-1] [INFO] [1796402983.807913284] [local_costmap.local_costmap]: Initialized plugin "voxel_layer"
+[controller_server-1] [INFO] [1796402983.808010529] [local_costmap.local_costmap]: Using plugin "inflation_layer"
+[controller_server-1] [INFO] [1796402983.809211908] [local_costmap.local_costmap]: Initialized plugin "inflation_layer"
+[controller_server-1] [INFO] [1796402983.858234786] [controller_server]: Created progress_checker : progress_checker of type nav2_controller::SimpleProgressChecker
+[controller_server-1] [INFO] [1796402983.858761876] [controller_server]: Controller Server has progress_checker  progress checkers available.
+[controller_server-1] [INFO] [1796402983.859662580] [controller_server]: Created goal checker : general_goal_checker of type nav2_controller::SimpleGoalChecker
+[controller_server-1] [INFO] [1796402983.860333201] [controller_server]: Controller Server has general_goal_checker  goal checkers available.
+[controller_server-1] [INFO] [1796402983.862672148] [controller_server]: Created controller : FollowPath of type nav2_mppi_controller::MPPIController
+[controller_server-1] [INFO] [1796402983.865386448] [controller_server]: Controller period is equal to model dt. Control sequence shifting is ON
+[controller_server-1] [INFO] [1796402983.868265730] [controller_server]: ConstraintCritic instantiated with 1 power and 4.000000 weight.
+[controller_server-1] [INFO] [1796402983.868340432] [controller_server]: Critic loaded : mppi::critics::ConstraintCritic
+[controller_server-1] [INFO] [1796402983.870250455] [controller_server]: InflationCostCritic instantiated with 1 power and 300.000000 / 0.015000 weights. Critic will collision check based on circular cost.
+[controller_server-1] [INFO] [1796402983.870318905] [controller_server]: Critic loaded : mppi::critics::CostCritic
+[controller_server-1] [INFO] [1796402983.870735476] [controller_server]: GoalCritic instantiated with 1 power and 5.000000 weight.
+[controller_server-1] [INFO] [1796402983.870760904] [controller_server]: Critic loaded : mppi::critics::GoalCritic
+[controller_server-1] [INFO] [1796402983.871130876] [controller_server]: GoalAngleCritic instantiated with 1 power, 3.000000 weight, 0.500000 angular threshold and symmetric_yaw_tolerance disabled
+[controller_server-1] [INFO] [1796402983.871176262] [controller_server]: Critic loaded : mppi::critics::GoalAngleCritic
+[controller_server-1] [INFO] [1796402983.871994695] [controller_server]: ReferenceTrajectoryCritic instantiated with 1 power and 14.000000 weight
+[controller_server-1] [INFO] [1796402983.872025914] [controller_server]: Critic loaded : mppi::critics::PathAlignCritic
+[controller_server-1] [INFO] [1796402983.872530050] [controller_server]: Critic loaded : mppi::critics::PathFollowCritic
+[controller_server-1] [INFO] [1796402983.874124335] [controller_server]: PathAngleCritic instantiated with 1 power and 2.000000 weight. Mode set to: Forward Preference
+[controller_server-1] [INFO] [1796402983.874185401] [controller_server]: Critic loaded : mppi::critics::PathAngleCritic
+[controller_server-1] [INFO] [1796402983.875229832] [controller_server]: PreferForwardCritic instantiated with 1 power and 5.000000 weight.
+[controller_server-1] [INFO] [1796402983.875258146] [controller_server]: Critic loaded : mppi::critics::PreferForwardCritic
+[controller_server-1] [INFO] [1796402983.881002494] [controller_server]: Optimizer reset
+[controller_server-1] [INFO] [1796402983.890369815] [MPPIController]: Configured MPPI Controller: FollowPath
+[controller_server-1] [INFO] [1796402983.890479373] [controller_server]: Controller Server has FollowPath  controllers available.
+[lifecycle_manager-11] [INFO] [1796402983.909569499] [lifecycle_manager_navigation]: [34m[1mConfiguring smoother_server[0m[0m
+[smoother_server-2] [INFO] [1796402983.910921054] [smoother_server]: Configuring smoother server
+[smoother_server-2] [INFO] [1796402983.948765156] [smoother_server]: Created smoother : simple_smoother of type nav2_smoother::SimpleSmoother
+[smoother_server-2] [INFO] [1796402983.949564352] [smoother_server]: Smoother Server has simple_smoother  smoothers available.
+[lifecycle_manager-11] [INFO] [1796402983.964241469] [lifecycle_manager_navigation]: [34m[1mConfiguring planner_server[0m[0m
+[planner_server-3] [INFO] [1796402983.964682168] [planner_server]: Configuring
+[planner_server-3] [INFO] [1796402983.964718787] [global_costmap.global_costmap]: Configuring
+[planner_server-3] [INFO] [1796402983.987933177] [global_costmap.global_costmap]: Using plugin "static_layer"
+[planner_server-3] [INFO] [1796402983.994785217] [global_costmap.global_costmap]: Subscribing to the map topic (/map) with transient local durability
+[planner_server-3] [INFO] [1796402984.000278017] [global_costmap.global_costmap]: Initialized plugin "static_layer"
+[planner_server-3] [INFO] [1796402984.000341608] [global_costmap.global_costmap]: Using plugin "obstacle_layer"
+[planner_server-3] [INFO] [1796402984.001951632] [global_costmap.global_costmap]: Subscribed to Topics: scan
+[planner_server-3] [INFO] [1796402984.009429349] [global_costmap.global_costmap]: Initialized plugin "obstacle_layer"
+[planner_server-3] [INFO] [1796402984.009487700] [global_costmap.global_costmap]: Using plugin "inflation_layer"
+[planner_server-3] [INFO] [1796402984.010296104] [global_costmap.global_costmap]: Initialized plugin "inflation_layer"
+[planner_server-3] [INFO] [1796402984.078172811] [global_costmap.global_costmap]: StaticLayer: Resizing costmap to 173 X 161 at 0.050000 m/pix
+[planner_server-3] [INFO] [1796402984.078825093] [planner_server]: Created global planner plugin GridBased of type nav2_navfn_planner::NavfnPlanner
+[planner_server-3] [INFO] [1796402984.078856754] [planner_server]: Configuring plugin GridBased of type NavfnPlanner
+[planner_server-3] [INFO] [1796402984.080292007] [planner_server]: Planner Server has GridBased  planners available.
+[lifecycle_manager-11] [INFO] [1796402984.106684845] [lifecycle_manager_navigation]: [34m[1mConfiguring route_server[0m[0m
+[route_server-4] [INFO] [1796402984.107317648] [route_server]: Configuring
+[route_server-4] [INFO] [1796402984.179332832] [route_server]: Created GraphFileLoader GeoJsonGraphFileLoader of type nav2_route::GeoJsonGraphFileLoader
+[route_server-4] [INFO] [1796402984.179417433] [route_server]: Configuring geojson graph file loader
+[route_server-4] [INFO] [1796402984.179434365] [route_server]: No graph file provided to load yet.
+[route_server-4] [INFO] [1796402984.184198902] [route_server]: Created edge cost function plugin DistanceScorer of type nav2_route::DistanceScorer
+[route_server-4] [INFO] [1796402984.184258976] [route_server]: Configuring distance scorer.
+[route_server-4] [INFO] [1796402984.184490826] [route_server]: Created edge cost function plugin CostmapScorer of type nav2_route::CostmapScorer
+[route_server-4] [INFO] [1796402984.184512146] [route_server]: Configuring costmap scorer.
+[route_server-4] [INFO] [1796402984.189021291] [route_server]: Created route operation AdjustSpeedLimit of type nav2_route::AdjustSpeedLimit
+[route_server-4] [INFO] [1796402984.189136720] [route_server]: Configuring Adjust speed limit operation.
+[route_server-4] [INFO] [1796402984.193205661] [route_server]: Created route operation ReroutingService of type nav2_route::ReroutingService
+[route_server-4] [INFO] [1796402984.193319016] [route_server]: Configuring Rerouting service operation.
+[route_server-4] [INFO] [1796402984.196307615] [route_server]: Created route operation CollisionMonitor of type nav2_route::CollisionMonitor
+[route_server-4] [INFO] [1796402984.196544926] [route_server]: Using costmap topic: local_costmap/costmap_raw instead of server costmap topic: global_costmap/costmap_raw for CollisionMonitor.
+[lifecycle_manager-11] [INFO] [1796402984.205230869] [lifecycle_manager_navigation]: [34m[1mConfiguring behavior_server[0m[0m
+[behavior_server-5] [INFO] [1796402984.205635442] [behavior_server]: Configuring
+[behavior_server-5] [INFO] [1796402984.212699884] [behavior_server]: Creating behavior plugin spin of type nav2_behaviors::Spin
+[behavior_server-5] [INFO] [1796402984.214255034] [behavior_server]: Creating behavior plugin backup of type nav2_behaviors::BackUp
+[behavior_server-5] [INFO] [1796402984.215197813] [behavior_server]: Creating behavior plugin drive_on_heading of type nav2_behaviors::DriveOnHeading
+[behavior_server-5] [INFO] [1796402984.216442925] [behavior_server]: Creating behavior plugin assisted_teleop of type nav2_behaviors::AssistedTeleop
+[behavior_server-5] [INFO] [1796402984.219750480] [behavior_server]: Creating behavior plugin wait of type nav2_behaviors::Wait
+[behavior_server-5] [INFO] [1796402984.236548749] [behavior_server]: Configuring spin
+[behavior_server-5] [INFO] [1796402984.258766367] [behavior_server]: Configuring backup
+[behavior_server-5] [INFO] [1796402984.275631335] [behavior_server]: Configuring drive_on_heading
+[behavior_server-5] [INFO] [1796402984.294315781] [behavior_server]: Configuring assisted_teleop
+[behavior_server-5] [INFO] [1796402984.314102349] [behavior_server]: Configuring wait
+[lifecycle_manager-11] [INFO] [1796402984.331537516] [lifecycle_manager_navigation]: [34m[1mConfiguring velocity_smoother[0m[0m
+[velocity_smoother-8] [INFO] [1796402984.331968573] [velocity_smoother]: Configuring velocity smoother
+[lifecycle_manager-11] [INFO] [1796402984.350262795] [lifecycle_manager_navigation]: [34m[1mConfiguring collision_monitor[0m[0m
+[collision_monitor-9] [INFO] [1796402984.350888567] [collision_monitor]: Configuring
+[collision_monitor-9] [INFO] [1796402984.364330519] [collision_monitor]: [scan]: Creating Scan
+[collision_monitor-9] [INFO] [1796402984.370192830] [collision_monitor]: [FootprintApproach]: Creating Polygon
+[collision_monitor-9] [INFO] [1796402984.370440350] [collision_monitor]: [FootprintApproach]: Polygon points are not defined. Using dynamic subscription instead.
+[collision_monitor-9] [INFO] [1796402984.371583549] [collision_monitor]: [FootprintApproach]: Making footprint subscriber on /local_costmap/published_footprint topic
+[lifecycle_manager-11] [INFO] [1796402984.400419446] [lifecycle_manager_navigation]: [34m[1mConfiguring bt_navigator[0m[0m
+[bt_navigator-6] [INFO] [1796402984.400870983] [bt_navigator]: Configuring
+[bt_navigator-6] [INFO] [1796402984.416595793] [bt_navigator]: Creating navigator id navigate_to_pose of type nav2_bt_navigator::NavigateToPoseNavigator
+[bt_navigator-6] [INFO] [1796402984.579542499] [bt_navigator]: Creating navigator id navigate_through_poses of type nav2_bt_navigator::NavigateThroughPosesNavigator
+[lifecycle_manager-11] [INFO] [1796402984.639615765] [lifecycle_manager_navigation]: [34m[1mConfiguring waypoint_follower[0m[0m
+[waypoint_follower-7] [INFO] [1796402984.640245279] [waypoint_follower]: Configuring
+[waypoint_follower-7] [INFO] [1796402984.707668392] [waypoint_follower]: Created waypoint_task_executor : wait_at_waypoint of type nav2_waypoint_follower::WaitAtWaypoint
+[lifecycle_manager-11] [INFO] [1796402984.709058966] [lifecycle_manager_navigation]: [34m[1mConfiguring docking_server[0m[0m
+[opennav_docking-10] [INFO] [1796402984.709586677] [docking_server]: Configuring docking_server
+[opennav_docking-10] [INFO] [1796402984.709636070] [docking_server]: Controller frequency set to 50.0000Hz
+[opennav_docking-10] [INFO] [1796402984.782927435] [docking_server]: Created charging dock plugin simple_charging_dock of type opennav_docking::SimpleChargingDock
+[opennav_docking-10] [WARN] [1796402984.793293635] [docking_server]: Dock database filepath nor dock parameters set. Docking actions can only be executed specifying the dock pose via the action request. Or update the dock database via the reload_database service.
+[opennav_docking-10] [INFO] [1796402984.793399936] [docking_server]: Docking Server has 1 dock types and 0 dock instances available.
+[lifecycle_manager-11] [INFO] [1796402984.798033258] [lifecycle_manager_navigation]: [34m[1mActivating controller_server[0m[0m
+[controller_server-1] [INFO] [1796402984.798428566] [controller_server]: Activating
+[controller_server-1] [INFO] [1796402984.798469654] [local_costmap.local_costmap]: Activating
+[controller_server-1] [INFO] [1796402984.798479152] [local_costmap.local_costmap]: Checking transform
+[controller_server-1] [INFO] [1796402984.798739727] [local_costmap.local_costmap]: start
+[controller_server-1] [WARN] [1796402984.850338698] [controller_server]: Parameter controller_server.verbose not found
+[controller_server-1] [INFO] [1796402984.853059490] [controller_server]: Optimizer reset
+[controller_server-1] [INFO] [1796402984.853485538] [MPPIController]: Activated MPPI Controller: FollowPath
+[controller_server-1] [INFO] [1796402984.853538769] [controller_server]: Creating bond (controller_server) to lifecycle manager.
+[lifecycle_manager-11] [INFO] [1796402984.968739792] [lifecycle_manager_navigation]: Server controller_server connected with bond.
+[lifecycle_manager-11] [INFO] [1796402984.968821567] [lifecycle_manager_navigation]: [34m[1mActivating smoother_server[0m[0m
+[smoother_server-2] [INFO] [1796402984.969284306] [smoother_server]: Activating
+[smoother_server-2] [INFO] [1796402984.969322128] [smoother_server]: Creating bond (smoother_server) to lifecycle manager.
+[lifecycle_manager-11] [INFO] [1796402985.085037347] [lifecycle_manager_navigation]: Server smoother_server connected with bond.
+[lifecycle_manager-11] [INFO] [1796402985.085131345] [lifecycle_manager_navigation]: [34m[1mActivating planner_server[0m[0m
+[planner_server-3] [INFO] [1796402985.085726245] [planner_server]: Activating
+[planner_server-3] [INFO] [1796402985.085804553] [global_costmap.global_costmap]: Activating
+[planner_server-3] [INFO] [1796402985.085826835] [global_costmap.global_costmap]: Checking transform
+[planner_server-3] [INFO] [1796402985.086239659] [global_costmap.global_costmap]: start
+[planner_server-3] [INFO] [1796402986.092256957] [planner_server]: Activating plugin GridBased of type NavfnPlanner
+[planner_server-3] [INFO] [1796402986.095228734] [planner_server]: Creating bond (planner_server) to lifecycle manager.
+[lifecycle_manager-11] [INFO] [1796402986.211237004] [lifecycle_manager_navigation]: Server planner_server connected with bond.
+[lifecycle_manager-11] [INFO] [1796402986.211330131] [lifecycle_manager_navigation]: [34m[1mActivating route_server[0m[0m
+[route_server-4] [INFO] [1796402986.212045907] [route_server]: Activating
+[route_server-4] [INFO] [1796402986.212327562] [route_server]: Creating bond (route_server) to lifecycle manager.
+[lifecycle_manager-11] [INFO] [1796402986.327992077] [lifecycle_manager_navigation]: Server route_server connected with bond.
+[lifecycle_manager-11] [INFO] [1796402986.328083700] [lifecycle_manager_navigation]: [34m[1mActivating behavior_server[0m[0m
+[behavior_server-5] [INFO] [1796402986.328634145] [behavior_server]: Activating
+[behavior_server-5] [INFO] [1796402986.328662979] [behavior_server]: Activating spin
+[behavior_server-5] [INFO] [1796402986.328673319] [behavior_server]: Activating backup
+[behavior_server-5] [INFO] [1796402986.328680492] [behavior_server]: Activating drive_on_heading
+[behavior_server-5] [INFO] [1796402986.328687446] [behavior_server]: Activating assisted_teleop
+[behavior_server-5] [INFO] [1796402986.328694389] [behavior_server]: Activating wait
+[behavior_server-5] [INFO] [1796402986.328707684] [behavior_server]: Creating bond (behavior_server) to lifecycle manager.
+[lifecycle_manager-11] [INFO] [1796402986.441744440] [lifecycle_manager_navigation]: Server behavior_server connected with bond.
+[lifecycle_manager-11] [INFO] [1796402986.441809163] [lifecycle_manager_navigation]: [34m[1mActivating velocity_smoother[0m[0m
+[velocity_smoother-8] [INFO] [1796402986.442288322] [velocity_smoother]: Activating
+[velocity_smoother-8] [INFO] [1796402986.442409662] [velocity_smoother]: Creating bond (velocity_smoother) to lifecycle manager.
+[lifecycle_manager-11] [INFO] [1796402986.558418699] [lifecycle_manager_navigation]: Server velocity_smoother connected with bond.
+[lifecycle_manager-11] [INFO] [1796402986.558477420] [lifecycle_manager_navigation]: [34m[1mActivating collision_monitor[0m[0m
+[collision_monitor-9] [INFO] [1796402986.558886596] [collision_monitor]: Activating
+[collision_monitor-9] [INFO] [1796402986.558925651] [collision_monitor]: Creating bond (collision_monitor) to lifecycle manager.
+[lifecycle_manager-11] [INFO] [1796402986.673234152] [lifecycle_manager_navigation]: Server collision_monitor connected with bond.
+[lifecycle_manager-11] [INFO] [1796402986.673322239] [lifecycle_manager_navigation]: [34m[1mActivating bt_navigator[0m[0m
+[bt_navigator-6] [INFO] [1796402986.673785192] [bt_navigator]: Activating
+[bt_navigator-6] [INFO] [1796402986.849941321] [bt_navigator]: Creating bond (bt_navigator) to lifecycle manager.
+[lifecycle_manager-11] [INFO] [1796402986.965322686] [lifecycle_manager_navigation]: Server bt_navigator connected with bond.
+[lifecycle_manager-11] [INFO] [1796402986.965437063] [lifecycle_manager_navigation]: [34m[1mActivating waypoint_follower[0m[0m
+[waypoint_follower-7] [INFO] [1796402986.966817567] [waypoint_follower]: Activating
+[waypoint_follower-7] [INFO] [1796402986.966900465] [waypoint_follower]: Creating bond (waypoint_follower) to lifecycle manager.
+[lifecycle_manager-11] [INFO] [1796402987.082693495] [lifecycle_manager_navigation]: Server waypoint_follower connected with bond.
+[lifecycle_manager-11] [INFO] [1796402987.082740294] [lifecycle_manager_navigation]: [34m[1mActivating docking_server[0m[0m
+[opennav_docking-10] [INFO] [1796402987.083282493] [docking_server]: Activating docking_server
+[opennav_docking-10] [INFO] [1796402987.109646681] [docking_server]: Creating bond (docking_server) to lifecycle manager.
+[lifecycle_manager-11] [INFO] [1796402987.228512626] [lifecycle_manager_navigation]: Server docking_server connected with bond.
+[lifecycle_manager-11] [INFO] [1796402987.228655036] [lifecycle_manager_navigation]: [34m[1mManaged nodes are active[0m[0m
+[lifecycle_manager-11] [INFO] [1796402987.228675064] [lifecycle_manager_navigation]: [34m[1mCreating bond timer...[0m[0m
+[planner_server-3] [INFO] [1796402989.686177531] [global_costmap.global_costmap]: Message Filter dropping message: frame 'junhui_robot/base_link/lidar' at time 29.700 for reason 'the timestamp on the message is earlier than all the data in the transform cache'
+[behavior_server-5] [INFO] [1796403020.124096399] [behavior_server]: Running spin
+[behavior_server-5] [INFO] [1796403020.124549289] [behavior_server]: Turning 6.28 for spin behavior.
+[planner_server-3] [INFO] [1796403024.086749670] [global_costmap.global_costmap]: StaticLayer: Resizing costmap to 187 X 161 at 0.050000 m/pix
+[behavior_server-5] [INFO] [1796403027.124927067] [behavior_server]: spin completed successfully
+[bt_navigator-6] [INFO] [1796403028.741865071] [bt_navigator]: Begin navigating from current location (-0.00, 0.00) to (0.50, -0.06)
+[controller_server-1] [INFO] [1796403028.763939403] [controller_server]: Received a goal, begin computing control effort.
+[controller_server-1] [WARN] [1796403028.764149612] [controller_server]: No goal checker was specified in parameter 'current_goal_checker'. Server will use only plugin loaded general_goal_checker . This warning will appear once.
+[controller_server-1] [WARN] [1796403028.764182534] [controller_server]: No progress checker was specified in parameter 'current_progress_checker'. Server will use only plugin loaded progress_checker . This warning will appear once.
+[planner_server-3] [INFO] [1796403029.086473044] [global_costmap.global_costmap]: StaticLayer: Resizing costmap to 187 X 162 at 0.050000 m/pix
+[controller_server-1] [INFO] [1796403029.814451475] [controller_server]: Passing new path to controller.
+[controller_server-1] [INFO] [1796403030.314472052] [controller_server]: Reached the goal!
+[controller_server-1] [INFO] [1796403030.318022187] [controller_server]: Optimizer reset
+[bt_navigator-6] [INFO] [1796403030.342808845] [bt_navigator]: Goal succeeded
+[behavior_server-5] [INFO] [1796403030.346051827] [behavior_server]: Running spin
+[behavior_server-5] [INFO] [1796403030.346195449] [behavior_server]: Turning 6.28 for spin behavior.
+[behavior_server-5] [INFO] [1796403037.246528387] [behavior_server]: spin completed successfully
+[planner_server-3] [INFO] [1796403039.086609420] [global_costmap.global_costmap]: StaticLayer: Resizing costmap to 187 X 162 at 0.050000 m/pix
+[bt_navigator-6] [INFO] [1796403040.053811039] [bt_navigator]: Begin navigating from current location (0.29, 0.02) to (0.78, -0.42)
+[controller_server-1] [INFO] [1796403040.076545351] [controller_server]: Received a goal, begin computing control effort.
+[controller_server-1] [INFO] [1796403041.126808683] [controller_server]: Passing new path to controller.
+[controller_server-1] [INFO] [1796403042.176820708] [controller_server]: Passing new path to controller.
+[controller_server-1] [INFO] [1796403043.176968112] [controller_server]: Passing new path to controller.
+[controller_server-1] [INFO] [1796403044.176772305] [controller_server]: Passing new path to controller.
+[controller_server-1] [INFO] [1796403045.226789967] [controller_server]: Passing new path to controller.
+[controller_server-1] [INFO] [1796403046.226786317] [controller_server]: Passing new path to controller.
+[controller_server-1] [INFO] [1796403047.276771026] [controller_server]: Passing new path to controller.
+[controller_server-1] [INFO] [1796403048.276847597] [controller_server]: Passing new path to controller.
+[controller_server-1] [INFO] [1796403049.326805526] [controller_server]: Passing new path to controller.
+[controller_server-1] [INFO] [1796403050.326772118] [controller_server]: Passing new path to controller.
+[controller_server-1] [ERROR] [1796403050.826982106] [controller_server]: Failed to make progress
+[controller_server-1] [INFO] [1796403050.828211629] [controller_server]: Optimizer reset
+[controller_server-1] [WARN] [1796403050.828265321] [controller_server]: [follow_path] [ActionServer] Aborting handle.
+[controller_server-1] [INFO] [1796403050.845442448] [local_costmap.local_costmap]: Received request to clear entirely the local_costmap
+[controller_server-1] [INFO] [1796403050.846535453] [controller_server]: Received a goal, begin computing control effort.
+[controller_server-1] [WARN] [1796403051.015618555] [controller_server]: Control loop missed its desired rate of 20.0000 Hz. Current loop rate is 6.1350 Hz.
+[controller_server-1] [INFO] [1796403051.365751118] [controller_server]: Passing new path to controller.
+[controller_server-1] [INFO] [1796403052.415825786] [controller_server]: Passing new path to controller.
+[controller_server-1] [INFO] [1796403053.415790124] [controller_server]: Passing new path to controller.
+[controller_server-1] [INFO] [1796403054.420324686] [controller_server]: Passing new path to controller.
+[controller_server-1] [INFO] [1796403055.465741824] [controller_server]: Passing new path to controller.
+[controller_server-1] [INFO] [1796403056.465760386] [controller_server]: Passing new path to controller.
+[controller_server-1] [INFO] [1796403057.515809810] [controller_server]: Passing new path to controller.
+[controller_server-1] [INFO] [1796403058.515814077] [controller_server]: Passing new path to controller.
+[planner_server-3] [INFO] [1796403059.086512119] [global_costmap.global_costmap]: StaticLayer: Resizing costmap to 192 X 162 at 0.050000 m/pix
+[controller_server-1] [INFO] [1796403059.515790542] [controller_server]: Passing new path to controller.
+[controller_server-1] [INFO] [1796403060.565805667] [controller_server]: Passing new path to controller.
+[controller_server-1] [INFO] [1796403061.016852255] [controller_server]: Reached the goal!
+[controller_server-1] [INFO] [1796403061.018720570] [controller_server]: Optimizer reset
+[bt_navigator-6] [INFO] [1796403061.044529555] [bt_navigator]: Goal succeeded
+[behavior_server-5] [INFO] [1796403061.046360727] [behavior_server]: Running spin
+[behavior_server-5] [INFO] [1796403061.046467039] [behavior_server]: Turning 6.28 for spin behavior.
+[planner_server-3] [INFO] [1796403064.086525376] [global_costmap.global_costmap]: StaticLayer: Resizing costmap to 202 X 162 at 0.050000 m/pix
+[behavior_server-5] [INFO] [1796403067.946789471] [behavior_server]: spin completed successfully
+[planner_server-3] [INFO] [1796403069.086517577] [global_costmap.global_costmap]: StaticLayer: Resizing costmap to 202 X 162 at 0.050000 m/pix
+[bt_navigator-6] [INFO] [1796403070.749841396] [bt_navigator]: Begin navigating from current location (0.66, -0.74) to (0.68, 0.82)
+[controller_server-1] [INFO] [1796403070.771314760] [controller_server]: Received a goal, begin computing control effort.
+[controller_server-1] [INFO] [1796403071.821521696] [controller_server]: Passing new path to controller.
+[controller_server-1] [INFO] [1796403072.871532216] [controller_server]: Passing new path to controller.
+[controller_server-1] [INFO] [1796403073.871526260] [controller_server]: Passing new path to controller.
+[controller_server-1] [INFO] [1796403074.871514376] [controller_server]: Passing new path to controller.
+[controller_server-1] [INFO] [1796403075.921531762] [controller_server]: Passing new path to controller.
+[controller_server-1] [INFO] [1796403076.971533980] [controller_server]: Passing new path to controller.
+[controller_server-1] [INFO] [1796403077.971510183] [controller_server]: Passing new path to controller.
+[controller_server-1] [INFO] [1796403078.971508706] [controller_server]: Passing new path to controller.
+[controller_server-1] [INFO] [1796403080.021546773] [controller_server]: Passing new path to controller.
+[controller_server-1] [INFO] [1796403081.021498553] [controller_server]: Passing new path to controller.
+[controller_server-1] [INFO] [1796403082.071518460] [controller_server]: Passing new path to controller.
+[controller_server-1] [INFO] [1796403083.071509599] [controller_server]: Passing new path to controller.
+[controller_server-1] [INFO] [1796403084.021582135] [controller_server]: Reached the goal!
+[controller_server-1] [INFO] [1796403084.022871470] [controller_server]: Optimizer reset
+[bt_navigator-6] [INFO] [1796403084.050467806] [bt_navigator]: Goal succeeded
+[behavior_server-5] [INFO] [1796403084.053954000] [behavior_server]: Running spin
+[behavior_server-5] [INFO] [1796403084.054089678] [behavior_server]: Turning 6.28 for spin behavior.
+[behavior_server-5] [INFO] [1796403091.055011990] [behavior_server]: spin completed successfully
+[bt_navigator-6] [INFO] [1796403096.165269039] [bt_navigator]: Begin navigating from current location (0.63, 0.81) to (1.08, 1.52)
+[controller_server-1] [INFO] [1796403096.176558736] [controller_server]: Received a goal, begin computing control effort.
+[controller_server-1] [INFO] [1796403097.229744745] [controller_server]: Passing new path to controller.
+[controller_server-1] [INFO] [1796403098.277001819] [controller_server]: Passing new path to controller.
+[controller_server-1] [INFO] [1796403099.276808913] [controller_server]: Passing new path to controller.
+[controller_server-1] [INFO] [1796403100.326834477] [controller_server]: Passing new path to controller.
+[controller_server-1] [INFO] [1796403101.326811403] [controller_server]: Passing new path to controller.
+[controller_server-1] [INFO] [1796403101.726887898] [controller_server]: Reached the goal!
+[controller_server-1] [INFO] [1796403101.728368206] [controller_server]: Optimizer reset
+[bt_navigator-6] [INFO] [1796403101.756036387] [bt_navigator]: Goal succeeded
+[behavior_server-5] [INFO] [1796403101.758530877] [behavior_server]: Running spin
+[behavior_server-5] [INFO] [1796403101.758688305] [behavior_server]: Turning 6.28 for spin behavior.
+[behavior_server-5] [INFO] [1796403108.759065145] [behavior_server]: spin completed successfully
+[planner_server-3] [INFO] [1796403109.086525566] [global_costmap.global_costmap]: StaticLayer: Resizing costmap to 202 X 163 at 0.050000 m/pix
+[bt_navigator-6] [INFO] [1796403116.496221311] [bt_navigator]: Begin navigating from current location (1.15, 1.50) to (1.93, 2.42)
+[controller_server-1] [INFO] [1796403116.517088329] [controller_server]: Received a goal, begin computing control effort.
+[controller_server-1] [INFO] [1796403117.567359280] [controller_server]: Passing new path to controller.
+[controller_server-1] [INFO] [1796403118.567289379] [controller_server]: Passing new path to controller.
+[controller_server-1] [INFO] [1796403119.617311328] [controller_server]: Passing new path to controller.
+[controller_server-1] [INFO] [1796403120.617339279] [controller_server]: Passing new path to controller.
+[controller_server-1] [INFO] [1796403121.667308131] [controller_server]: Passing new path to controller.
+[controller_server-1] [INFO] [1796403121.867303062] [controller_server]: Reached the goal!
+[controller_server-1] [INFO] [1796403121.868075528] [controller_server]: Optimizer reset
+[bt_navigator-6] [INFO] [1796403121.898109780] [bt_navigator]: Goal succeeded
+[behavior_server-5] [INFO] [1796403121.899373882] [behavior_server]: Running spin
+[behavior_server-5] [INFO] [1796403121.899508658] [behavior_server]: Turning 6.28 for spin behavior.
+[behavior_server-5] [INFO] [1796403128.899893652] [behavior_server]: spin completed successfully
+[bt_navigator-6] [INFO] [1796403137.211097068] [bt_navigator]: Begin navigating from current location (2.02, 2.33) to (2.53, 2.87)
+[controller_server-1] [INFO] [1796403137.233605289] [controller_server]: Received a goal, begin computing control effort.
+[controller_server-1] [INFO] [1796403138.284199700] [controller_server]: Passing new path to controller.
+[controller_server-1] [INFO] [1796403139.333951811] [controller_server]: Passing new path to controller.
+[controller_server-1] [INFO] [1796403140.333865450] [controller_server]: Passing new path to controller.
+[controller_server-1] [INFO] [1796403141.333846792] [controller_server]: Passing new path to controller.
+[controller_server-1] [INFO] [1796403142.384191543] [controller_server]: Passing new path to controller.
+[controller_server-1] [INFO] [1796403143.383986969] [controller_server]: Passing new path to controller.
+[controller_server-1] [INFO] [1796403144.383871173] [controller_server]: Passing new path to controller.
+[controller_server-1] [INFO] [1796403145.433861994] [controller_server]: Passing new path to controller.
+[controller_server-1] [INFO] [1796403146.433860091] [controller_server]: Passing new path to controller.
+[controller_server-1] [INFO] [1796403147.483879868] [controller_server]: Passing new path to controller.
+[controller_server-1] [ERROR] [1796403147.983994941] [controller_server]: Failed to make progress
+[controller_server-1] [INFO] [1796403147.985160422] [controller_server]: Optimizer reset
+[controller_server-1] [WARN] [1796403147.985212681] [controller_server]: [follow_path] [ActionServer] Aborting handle.
+[controller_server-1] [INFO] [1796403148.002357303] [local_costmap.local_costmap]: Received request to clear entirely the local_costmap
+[controller_server-1] [INFO] [1796403148.003485358] [controller_server]: Received a goal, begin computing control effort.
+[controller_server-1] [WARN] [1796403148.208981658] [controller_server]: Control loop missed its desired rate of 20.0000 Hz. Current loop rate is 5.2083 Hz.
+[controller_server-1] [INFO] [1796403148.509538629] [controller_server]: Passing new path to controller.
+[controller_server-1] [INFO] [1796403149.509153040] [controller_server]: Passing new path to controller.
+[controller_server-1] [INFO] [1796403150.559165544] [controller_server]: Passing new path to controller.
+[controller_server-1] [INFO] [1796403151.559169615] [controller_server]: Passing new path to controller.
+[controller_server-1] [INFO] [1796403152.609170138] [controller_server]: Passing new path to controller.
+[controller_server-1] [INFO] [1796403153.610207568] [controller_server]: Passing new path to controller.
+[controller_server-1] [INFO] [1796403154.659153771] [controller_server]: Passing new path to controller.
+[controller_server-1] [INFO] [1796403155.659173243] [controller_server]: Passing new path to controller.
+[controller_server-1] [INFO] [1796403156.709347653] [controller_server]: Passing new path to controller.
+[controller_server-1] [INFO] [1796403157.709169324] [controller_server]: Passing new path to controller.
+[controller_server-1] [INFO] [1796403158.709216434] [controller_server]: Passing new path to controller.
+[controller_server-1] [INFO] [1796403159.759172419] [controller_server]: Passing new path to controller.
+[controller_server-1] [INFO] [1796403160.759149626] [controller_server]: Passing new path to controller.
+[controller_server-1] [INFO] [1796403161.809152657] [controller_server]: Passing new path to controller.
+[controller_server-1] [INFO] [1796403162.809175112] [controller_server]: Passing new path to controller.
+[controller_server-1] [INFO] [1796403163.859158647] [controller_server]: Passing new path to controller.
+[controller_server-1] [INFO] [1796403164.859177884] [controller_server]: Passing new path to controller.
+[controller_server-1] [INFO] [1796403165.909186972] [controller_server]: Passing new path to controller.
+[controller_server-1] [ERROR] [1796403166.459381183] [controller_server]: Failed to make progress
+[controller_server-1] [INFO] [1796403166.461289833] [controller_server]: Optimizer reset
+[controller_server-1] [WARN] [1796403166.462169582] [controller_server]: [follow_path] [ActionServer] Aborting handle.
+[controller_server-1] [INFO] [1796403166.482001853] [local_costmap.local_costmap]: Received request to clear entirely the local_costmap
+[planner_server-3] [INFO] [1796403166.482649637] [global_costmap.global_costmap]: Received request to clear entirely the global_costmap
+[planner_server-3] [WARN] [1796403167.094023350] [planner_server]: Planner loop missed its desired rate of 20.0000 Hz. Current loop rate is 1.7422 Hz
+[controller_server-1] [INFO] [1796403167.112350019] [controller_server]: Received a goal, begin computing control effort.
+[controller_server-1] [INFO] [1796403168.163001611] [controller_server]: Passing new path to controller.
+[controller_server-1] [INFO] [1796403169.162569484] [controller_server]: Passing new path to controller.
+[controller_server-1] [INFO] [1796403170.212597881] [controller_server]: Passing new path to controller.
+[controller_server-1] [INFO] [1796403171.212616581] [controller_server]: Passing new path to controller.
+[controller_server-1] [INFO] [1796403172.262630134] [controller_server]: Passing new path to controller.
+[controller_server-1] [INFO] [1796403173.262558418] [controller_server]: Passing new path to controller.
+[controller_server-1] [INFO] [1796403174.312582500] [controller_server]: Passing new path to controller.
+[controller_server-1] [INFO] [1796403175.312596660] [controller_server]: Passing new path to controller.
+[controller_server-1] [INFO] [1796403176.312573096] [controller_server]: Passing new path to controller.
+[controller_server-1] [INFO] [1796403177.362663037] [controller_server]: Passing new path to controller.
+[controller_server-1] [ERROR] [1796403177.812640361] [controller_server]: Failed to make progress
+[controller_server-1] [INFO] [1796403177.814009999] [controller_server]: Optimizer reset
+[controller_server-1] [WARN] [1796403177.814082938] [controller_server]: [follow_path] [ActionServer] Aborting handle.
+[controller_server-1] [INFO] [1796403177.831994314] [local_costmap.local_costmap]: Received request to clear entirely the local_costmap
+[controller_server-1] [INFO] [1796403177.832728712] [controller_server]: Received a goal, begin computing control effort.
+[controller_server-1] [WARN] [1796403178.007190564] [controller_server]: Control loop missed its desired rate of 20.0000 Hz. Current loop rate is 6.1728 Hz.
+[controller_server-1] [INFO] [1796403178.408153088] [controller_server]: Passing new path to controller.
+[controller_server-1] [INFO] [1796403179.407377136] [controller_server]: Passing new path to controller.
+[controller_server-1] [INFO] [1796403180.407369249] [controller_server]: Passing new path to controller.
+[controller_server-1] [INFO] [1796403181.457515029] [controller_server]: Passing new path to controller.
+[controller_server-1] [INFO] [1796403182.457403546] [controller_server]: Passing new path to controller.
+[controller_server-1] [INFO] [1796403183.507357374] [controller_server]: Passing new path to controller.
+[controller_server-1] [INFO] [1796403184.508064926] [controller_server]: Passing new path to controller.
+[controller_server-1] [INFO] [1796403185.507365978] [controller_server]: Passing new path to controller.
+[controller_server-1] [INFO] [1796403186.557623123] [controller_server]: Passing new path to controller.
+[controller_server-1] [INFO] [1796403187.557355312] [controller_server]: Passing new path to controller.
+[controller_server-1] [INFO] [1796403188.557432789] [controller_server]: Passing new path to controller.
+[controller_server-1] [ERROR] [1796403188.707467534] [controller_server]: Failed to make progress
+[controller_server-1] [INFO] [1796403188.708750388] [controller_server]: Optimizer reset
+[controller_server-1] [WARN] [1796403188.708823657] [controller_server]: [follow_path] [ActionServer] Aborting handle.
+[behavior_server-5] [INFO] [1796403188.722330382] [behavior_server]: Running spin
+[behavior_server-5] [INFO] [1796403188.722500675] [behavior_server]: Turning 1.57 for spin behavior.
+[behavior_server-5] [INFO] [1796403190.622803680] [behavior_server]: spin completed successfully
+[controller_server-1] [INFO] [1796403190.652370180] [controller_server]: Received a goal, begin computing control effort.
+[controller_server-1] [INFO] [1796403191.702611691] [controller_server]: Passing new path to controller.
+[controller_server-1] [INFO] [1796403192.703438184] [controller_server]: Passing new path to controller.
+[controller_server-1] [INFO] [1796403193.752589688] [controller_server]: Passing new path to controller.
+[controller_server-1] [INFO] [1796403194.252638753] [controller_server]: Reached the goal!
+[controller_server-1] [INFO] [1796403194.253747697] [controller_server]: Optimizer reset
+[bt_navigator-6] [INFO] [1796403194.281645727] [bt_navigator]: Goal succeeded
+[behavior_server-5] [INFO] [1796403194.283446774] [behavior_server]: Running spin
+[behavior_server-5] [INFO] [1796403194.283565048] [behavior_server]: Turning 6.28 for spin behavior.
+[behavior_server-5] [INFO] [1796403201.284623518] [behavior_server]: spin completed successfully
+[planner_server-3] [INFO] [1796403204.086524628] [global_costmap.global_costmap]: StaticLayer: Resizing costmap to 202 X 164 at 0.050000 m/pix
+[bt_navigator-6] [INFO] [1796403208.068171271] [bt_navigator]: Begin navigating from current location (2.54, 2.89) to (2.53, 5.11)
+[controller_server-1] [INFO] [1796403208.089567052] [controller_server]: Received a goal, begin computing control effort.
+[controller_server-1] [INFO] [1796403209.139783689] [controller_server]: Passing new path to controller.
+[controller_server-1] [INFO] [1796403210.139783025] [controller_server]: Passing new path to controller.
+[controller_server-1] [INFO] [1796403211.189761882] [controller_server]: Passing new path to controller.
+[controller_server-1] [INFO] [1796403212.189807939] [controller_server]: Passing new path to controller.
+[controller_server-1] [INFO] [1796403213.241413550] [controller_server]: Passing new path to controller.
+[controller_server-1] [INFO] [1796403214.239954565] [controller_server]: Passing new path to controller.
+[controller_server-1] [INFO] [1796403215.289839269] [controller_server]: Passing new path to controller.
+[controller_server-1] [INFO] [1796403216.289743866] [controller_server]: Passing new path to controller.
+[controller_server-1] [INFO] [1796403217.289749061] [controller_server]: Passing new path to controller.
+[controller_server-1] [INFO] [1796403218.339783681] [controller_server]: Passing new path to controller.
+[planner_server-3] [INFO] [1796403219.086501626] [global_costmap.global_costmap]: StaticLayer: Resizing costmap to 203 X 164 at 0.050000 m/pix
+[controller_server-1] [INFO] [1796403219.389752706] [controller_server]: Passing new path to controller.
+[controller_server-1] [INFO] [1796403219.589794478] [controller_server]: Reached the goal!
+[controller_server-1] [INFO] [1796403219.591299828] [controller_server]: Optimizer reset
+[bt_navigator-6] [INFO] [1796403219.618838314] [bt_navigator]: Goal succeeded
+[behavior_server-5] [INFO] [1796403219.619851926] [behavior_server]: Running spin
+[behavior_server-5] [INFO] [1796403219.619963257] [behavior_server]: Turning 6.28 for spin behavior.
+[behavior_server-5] [INFO] [1796403226.620468948] [behavior_server]: spin completed successfully
+[bt_navigator-6] [INFO] [1796403233.442883538] [bt_navigator]: Begin navigating from current location (2.74, 5.00) to (2.03, 5.81)
+[controller_server-1] [INFO] [1796403233.465243186] [controller_server]: Received a goal, begin computing control effort.
+[controller_server-1] [INFO] [1796403234.515476461] [controller_server]: Passing new path to controller.
+[controller_server-1] [INFO] [1796403235.565520357] [controller_server]: Passing new path to controller.
+[controller_server-1] [INFO] [1796403236.565464035] [controller_server]: Passing new path to controller.
+[controller_server-1] [INFO] [1796403237.615470644] [controller_server]: Passing new path to controller.
+[controller_server-1] [INFO] [1796403238.615465904] [controller_server]: Passing new path to controller.
+[controller_server-1] [INFO] [1796403239.615510612] [controller_server]: Passing new path to controller.
+[controller_server-1] [INFO] [1796403240.665473642] [controller_server]: Passing new path to controller.
+[controller_server-1] [INFO] [1796403241.665475757] [controller_server]: Passing new path to controller.
+[collision_monitor-9] [INFO] [1796403241.963399661] [collision_monitor]: Robot to approach for 1.200000 seconds away from collision
+[controller_server-1] [INFO] [1796403242.715460835] [controller_server]: Passing new path to controller.
+[collision_monitor-9] [INFO] [1796403243.203107974] [collision_monitor]: Robot to continue normal operation
+[controller_server-1] [INFO] [1796403243.715504835] [controller_server]: Passing new path to controller.
+[controller_server-1] [INFO] [1796403244.765471755] [controller_server]: Passing new path to controller.
+[controller_server-1] [INFO] [1796403245.765451827] [controller_server]: Passing new path to controller.
+[controller_server-1] [INFO] [1796403246.465544670] [controller_server]: Reached the goal!
+[controller_server-1] [INFO] [1796403246.466481267] [controller_server]: Optimizer reset
+[bt_navigator-6] [INFO] [1796403246.493529871] [bt_navigator]: Goal succeeded
+[behavior_server-5] [INFO] [1796403246.495171396] [behavior_server]: Running spin
+[behavior_server-5] [INFO] [1796403246.495351969] [behavior_server]: Turning 6.28 for spin behavior.
+[behavior_server-5] [INFO] [1796403253.396209967] [behavior_server]: spin completed successfully
+[bt_navigator-6] [INFO] [1796403258.853547458] [bt_navigator]: Begin navigating from current location (2.04, 5.82) to (6.13, 5.66)
+[controller_server-1] [INFO] [1796403258.865072573] [controller_server]: Received a goal, begin computing control effort.
+[controller_server-1] [INFO] [1796403259.915305951] [controller_server]: Passing new path to controller.
+[controller_server-1] [INFO] [1796403260.965644198] [controller_server]: Passing new path to controller.
+[controller_server-1] [INFO] [1796403261.965422056] [controller_server]: Passing new path to controller.
+[controller_server-1] [INFO] [1796403263.015695267] [controller_server]: Passing new path to controller.
+[controller_server-1] [INFO] [1796403264.015311143] [controller_server]: Passing new path to controller.
+[controller_server-1] [INFO] [1796403265.015298260] [controller_server]: Passing new path to controller.
+[controller_server-1] [INFO] [1796403266.065297316] [controller_server]: Passing new path to controller.
+[controller_server-1] [INFO] [1796403267.065290096] [controller_server]: Passing new path to controller.
+[controller_server-1] [INFO] [1796403268.115288495] [controller_server]: Passing new path to controller.
+[controller_server-1] [INFO] [1796403268.765873754] [controller_server]: Reached the goal!
+[controller_server-1] [INFO] [1796403268.767337030] [controller_server]: Optimizer reset
+[bt_navigator-6] [INFO] [1796403268.794044307] [bt_navigator]: Goal succeeded
+[behavior_server-5] [INFO] [1796403268.796360387] [behavior_server]: Running spin
+[behavior_server-5] [INFO] [1796403268.796476507] [behavior_server]: Turning 6.28 for spin behavior.
+[planner_server-3] [INFO] [1796403269.086536284] [global_costmap.global_costmap]: StaticLayer: Resizing costmap to 204 X 164 at 0.050000 m/pix
+[behavior_server-5] [INFO] [1796403275.797030704] [behavior_server]: spin completed successfully
+[bt_navigator-6] [INFO] [1796403283.682028678] [bt_navigator]: Begin navigating from current location (5.94, 5.79) to (6.48, 5.66)
+[controller_server-1] [INFO] [1796403283.693609363] [controller_server]: Received a goal, begin computing control effort.
+[controller_server-1] [INFO] [1796403284.743927931] [controller_server]: Passing new path to controller.
+[controller_server-1] [INFO] [1796403285.744125141] [controller_server]: Passing new path to controller.
+[controller_server-1] [INFO] [1796403285.793923336] [controller_server]: Reached the goal!
+[controller_server-1] [INFO] [1796403285.794990471] [controller_server]: Optimizer reset
+[bt_navigator-6] [INFO] [1796403285.823559931] [bt_navigator]: Goal succeeded
+[behavior_server-5] [INFO] [1796403285.825200821] [behavior_server]: Running spin
+[behavior_server-5] [INFO] [1796403285.825336508] [behavior_server]: Turning 6.28 for spin behavior.
+[behavior_server-5] [INFO] [1796403292.825975231] [behavior_server]: spin completed successfully
+[bt_navigator-6] [INFO] [1796403299.157952705] [bt_navigator]: Begin navigating from current location (6.31, 5.82) to (5.58, 2.06)
+[controller_server-1] [INFO] [1796403299.179734126] [controller_server]: Received a goal, begin computing control effort.
+[controller_server-1] [INFO] [1796403300.230114190] [controller_server]: Passing new path to controller.
+[controller_server-1] [INFO] [1796403301.230165054] [controller_server]: Passing new path to controller.
+[controller_server-1] [INFO] [1796403302.280271112] [controller_server]: Passing new path to controller.
+[controller_server-1] [INFO] [1796403303.280123176] [controller_server]: Passing new path to controller.
+[controller_server-1] [INFO] [1796403304.330099440] [controller_server]: Passing new path to controller.
+[controller_server-1] [INFO] [1796403305.330146253] [controller_server]: Passing new path to controller.
+[controller_server-1] [INFO] [1796403306.380113902] [controller_server]: Passing new path to controller.
+[controller_server-1] [INFO] [1796403307.380117292] [controller_server]: Passing new path to controller.
+[controller_server-1] [INFO] [1796403308.430166095] [controller_server]: Passing new path to controller.
+[controller_server-1] [INFO] [1796403309.430101617] [controller_server]: Passing new path to controller.
+[controller_server-1] [INFO] [1796403310.480156239] [controller_server]: Passing new path to controller.
+[controller_server-1] [INFO] [1796403311.480129770] [controller_server]: Passing new path to controller.
+[controller_server-1] [INFO] [1796403312.530120617] [controller_server]: Passing new path to controller.
+[controller_server-1] [INFO] [1796403313.530121765] [controller_server]: Passing new path to controller.
+[controller_server-1] [INFO] [1796403314.530120237] [controller_server]: Passing new path to controller.
+[controller_server-1] [INFO] [1796403315.580124659] [controller_server]: Passing new path to controller.
+[controller_server-1] [INFO] [1796403316.580105306] [controller_server]: Passing new path to controller.
+[controller_server-1] [INFO] [1796403317.630114237] [controller_server]: Passing new path to controller.
+[controller_server-1] [INFO] [1796403318.680127139] [controller_server]: Passing new path to controller.
+[controller_server-1] [INFO] [1796403318.980689507] [controller_server]: Reached the goal!
+[controller_server-1] [INFO] [1796403318.982375651] [controller_server]: Optimizer reset
+[bt_navigator-6] [INFO] [1796403319.009495126] [bt_navigator]: Goal succeeded
+[behavior_server-5] [INFO] [1796403319.012891027] [behavior_server]: Running spin
+[behavior_server-5] [INFO] [1796403319.013055899] [behavior_server]: Turning 6.28 for spin behavior.
+[planner_server-3] [INFO] [1796403319.086483368] [global_costmap.global_costmap]: StaticLayer: Resizing costmap to 204 X 164 at 0.050000 m/pix
+[behavior_server-5] [INFO] [1796403325.913362936] [behavior_server]: spin completed successfully
+[bt_navigator-6] [INFO] [1796403333.999395292] [bt_navigator]: Begin navigating from current location (5.76, 2.22) to (5.98, 0.96)
+[controller_server-1] [INFO] [1796403334.020908477] [controller_server]: Received a goal, begin computing control effort.
+[controller_server-1] [INFO] [1796403335.072217447] [controller_server]: Passing new path to controller.
+[controller_server-1] [INFO] [1796403336.121114723] [controller_server]: Passing new path to controller.
+[controller_server-1] [INFO] [1796403337.121134842] [controller_server]: Passing new path to controller.
+[controller_server-1] [INFO] [1796403338.121095529] [controller_server]: Passing new path to controller.
+[controller_server-1] [INFO] [1796403339.171138787] [controller_server]: Passing new path to controller.
+[controller_server-1] [INFO] [1796403340.171113378] [controller_server]: Passing new path to controller.
+[controller_server-1] [INFO] [1796403341.171137555] [controller_server]: Passing new path to controller.
+[controller_server-1] [INFO] [1796403342.221187718] [controller_server]: Passing new path to controller.
+[collision_monitor-9] [INFO] [1796403342.474694217] [collision_monitor]: Robot to approach for 1.200000 seconds away from collision
+[collision_monitor-9] [INFO] [1796403342.653872601] [collision_monitor]: Robot to continue normal operation
+[controller_server-1] [INFO] [1796403343.221121221] [controller_server]: Passing new path to controller.
+[controller_server-1] [INFO] [1796403343.571223984] [controller_server]: Reached the goal!
+[controller_server-1] [INFO] [1796403343.572645861] [controller_server]: Optimizer reset
+[bt_navigator-6] [INFO] [1796403343.600241999] [bt_navigator]: Goal succeeded
+[behavior_server-5] [INFO] [1796403343.601923837] [behavior_server]: Running spin
+[behavior_server-5] [INFO] [1796403343.602093629] [behavior_server]: Turning 6.28 for spin behavior.
+[behavior_server-5] [INFO] [1796403350.502484292] [behavior_server]: spin completed successfully
+[bt_navigator-6] [INFO] [1796403359.249808702] [bt_navigator]: Begin navigating from current location (5.92, 0.96) to (6.93, 0.71)
+[controller_server-1] [INFO] [1796403359.271051919] [controller_server]: Received a goal, begin computing control effort.
+[controller_server-1] [INFO] [1796403360.321607151] [controller_server]: Passing new path to controller.
+[controller_server-1] [INFO] [1796403361.321555933] [controller_server]: Passing new path to controller.
+[controller_server-1] [INFO] [1796403362.371554640] [controller_server]: Passing new path to controller.
+[controller_server-1] [INFO] [1796403363.371536917] [controller_server]: Passing new path to controller.
+[controller_server-1] [INFO] [1796403364.421594218] [controller_server]: Passing new path to controller.
+[controller_server-1] [INFO] [1796403365.471543701] [controller_server]: Passing new path to controller.
+[controller_server-1] [INFO] [1796403366.471549331] [controller_server]: Passing new path to controller.
+[controller_server-1] [INFO] [1796403367.471565143] [controller_server]: Passing new path to controller.
+[controller_server-1] [INFO] [1796403368.521549763] [controller_server]: Passing new path to controller.
+[controller_server-1] [INFO] [1796403369.571568152] [controller_server]: Passing new path to controller.
+[controller_server-1] [INFO] [1796403370.571547510] [controller_server]: Passing new path to controller.
+[controller_server-1] [INFO] [1796403371.621572344] [controller_server]: Passing new path to controller.
+[controller_server-1] [INFO] [1796403372.621600094] [controller_server]: Passing new path to controller.
+[controller_server-1] [INFO] [1796403373.671644079] [controller_server]: Passing new path to controller.
+[controller_server-1] [INFO] [1796403374.671540193] [controller_server]: Passing new path to controller.
+[controller_server-1] [INFO] [1796403375.721555106] [controller_server]: Passing new path to controller.
+[controller_server-1] [INFO] [1796403376.721616303] [controller_server]: Passing new path to controller.
+[controller_server-1] [INFO] [1796403377.771562737] [controller_server]: Passing new path to controller.
+[controller_server-1] [INFO] [1796403378.771540045] [controller_server]: Passing new path to controller.
+[controller_server-1] [INFO] [1796403379.821556551] [controller_server]: Passing new path to controller.
+[controller_server-1] [INFO] [1796403380.821564039] [controller_server]: Passing new path to controller.
+[controller_server-1] [INFO] [1796403381.821545838] [controller_server]: Passing new path to controller.
+[controller_server-1] [ERROR] [1796403382.821654590] [controller_server]: Failed to make progress
+[controller_server-1] [INFO] [1796403382.822836301] [controller_server]: Optimizer reset
+[controller_server-1] [WARN] [1796403382.822891877] [controller_server]: [follow_path] [ActionServer] Aborting handle.
+[controller_server-1] [INFO] [1796403382.840792564] [local_costmap.local_costmap]: Received request to clear entirely the local_costmap
+[controller_server-1] [INFO] [1796403382.842071695] [controller_server]: Received a goal, begin computing control effort.
+[controller_server-1] [INFO] [1796403383.002382431] [controller_server]: Passing new path to controller.
+[controller_server-1] [WARN] [1796403383.012939484] [controller_server]: Control loop missed its desired rate of 20.0000 Hz. Current loop rate is 6.6667 Hz.
+[controller_server-1] [INFO] [1796403383.863247873] [controller_server]: Passing new path to controller.
+[controller_server-1] [INFO] [1796403384.913171590] [controller_server]: Passing new path to controller.
+[controller_server-1] [INFO] [1796403385.963132427] [controller_server]: Passing new path to controller.
+[controller_server-1] [INFO] [1796403386.963146015] [controller_server]: Passing new path to controller.
+[controller_server-1] [INFO] [1796403387.963146516] [controller_server]: Passing new path to controller.
+[controller_server-1] [INFO] [1796403389.013130419] [controller_server]: Passing new path to controller.
+[controller_server-1] [INFO] [1796403390.013179217] [controller_server]: Passing new path to controller.
+[controller_server-1] [INFO] [1796403391.063143250] [controller_server]: Passing new path to controller.
+[controller_server-1] [INFO] [1796403392.063165667] [controller_server]: Passing new path to controller.
+[controller_server-1] [INFO] [1796403393.063173911] [controller_server]: Passing new path to controller.
+[controller_server-1] [ERROR] [1796403393.663406938] [controller_server]: Failed to make progress
+[controller_server-1] [INFO] [1796403393.664636621] [controller_server]: Optimizer reset
+[controller_server-1] [WARN] [1796403393.664697606] [controller_server]: [follow_path] [ActionServer] Aborting handle.
+[controller_server-1] [INFO] [1796403393.680634310] [local_costmap.local_costmap]: Received request to clear entirely the local_costmap
+[planner_server-3] [INFO] [1796403393.681190776] [global_costmap.global_costmap]: Received request to clear entirely the global_costmap
+[planner_server-3] [WARN] [1796403394.093746039] [planner_server]: Planner loop missed its desired rate of 20.0000 Hz. Current loop rate is 2.6247 Hz
+[controller_server-1] [INFO] [1796403394.110977929] [controller_server]: Received a goal, begin computing control effort.
+[controller_server-1] [INFO] [1796403395.161171619] [controller_server]: Passing new path to controller.
+[controller_server-1] [INFO] [1796403396.161141544] [controller_server]: Passing new path to controller.
+[controller_server-1] [INFO] [1796403397.211162874] [controller_server]: Passing new path to controller.
+[controller_server-1] [INFO] [1796403398.261159639] [controller_server]: Passing new path to controller.
+[controller_server-1] [INFO] [1796403399.262622616] [controller_server]: Passing new path to controller.
+[controller_server-1] [INFO] [1796403400.261607387] [controller_server]: Passing new path to controller.
+[controller_server-1] [INFO] [1796403401.311201036] [controller_server]: Passing new path to controller.
+[controller_server-1] [INFO] [1796403402.311144132] [controller_server]: Passing new path to controller.
+[controller_server-1] [INFO] [1796403403.361161815] [controller_server]: Passing new path to controller.
+[controller_server-1] [INFO] [1796403404.361187464] [controller_server]: Passing new path to controller.
+[controller_server-1] [ERROR] [1796403404.861298156] [controller_server]: Failed to make progress
+[controller_server-1] [INFO] [1796403404.863426418] [controller_server]: Optimizer reset
+[controller_server-1] [WARN] [1796403404.863553850] [controller_server]: [follow_path] [ActionServer] Aborting handle.
+[controller_server-1] [INFO] [1796403404.880742393] [local_costmap.local_costmap]: Received request to clear entirely the local_costmap
+[controller_server-1] [INFO] [1796403404.882211441] [controller_server]: Received a goal, begin computing control effort.
+[controller_server-1] [WARN] [1796403405.008487673] [controller_server]: Control loop missed its desired rate of 20.0000 Hz. Current loop rate is 8.0645 Hz.
+[controller_server-1] [INFO] [1796403405.408737743] [controller_server]: Passing new path to controller.
+[controller_server-1] [INFO] [1796403406.408717849] [controller_server]: Passing new path to controller.
+[controller_server-1] [INFO] [1796403407.458714719] [controller_server]: Passing new path to controller.
+[controller_server-1] [INFO] [1796403408.459612100] [controller_server]: Passing new path to controller.
+[controller_server-1] [INFO] [1796403409.508717124] [controller_server]: Passing new path to controller.
+[controller_server-1] [INFO] [1796403410.508714063] [controller_server]: Passing new path to controller.
+[controller_server-1] [INFO] [1796403411.558709494] [controller_server]: Passing new path to controller.
+[controller_server-1] [INFO] [1796403412.558720310] [controller_server]: Passing new path to controller.
+[controller_server-1] [INFO] [1796403413.608745851] [controller_server]: Passing new path to controller.
+[controller_server-1] [INFO] [1796403414.608724809] [controller_server]: Passing new path to controller.
+[controller_server-1] [INFO] [1796403415.658740340] [controller_server]: Passing new path to controller.
+[controller_server-1] [ERROR] [1796403415.759083103] [controller_server]: Failed to make progress
+[controller_server-1] [INFO] [1796403415.759939959] [controller_server]: Optimizer reset
+[controller_server-1] [WARN] [1796403415.759987790] [controller_server]: [follow_path] [ActionServer] Aborting handle.
+[behavior_server-5] [INFO] [1796403415.774380355] [behavior_server]: Running spin
+[behavior_server-5] [INFO] [1796403415.774519849] [behavior_server]: Turning 1.57 for spin behavior.
+[behavior_server-5] [INFO] [1796403417.674885083] [behavior_server]: spin completed successfully
+[controller_server-1] [INFO] [1796403417.711753987] [controller_server]: Received a goal, begin computing control effort.
+[controller_server-1] [INFO] [1796403418.761984937] [controller_server]: Passing new path to controller.
+[controller_server-1] [INFO] [1796403419.812022529] [controller_server]: Passing new path to controller.
+[controller_server-1] [INFO] [1796403420.811972544] [controller_server]: Passing new path to controller.
+[controller_server-1] [INFO] [1796403421.311987726] [controller_server]: Reached the goal!
+[controller_server-1] [INFO] [1796403421.312827830] [controller_server]: Optimizer reset
+[bt_navigator-6] [INFO] [1796403421.340622468] [bt_navigator]: Goal succeeded
+[behavior_server-5] [INFO] [1796403421.342890079] [behavior_server]: Running spin
+[behavior_server-5] [INFO] [1796403421.343010818] [behavior_server]: Turning 6.28 for spin behavior.
+[behavior_server-5] [INFO] [1796403428.443433661] [behavior_server]: spin completed successfully
+[bt_navigator-6] [INFO] [1796403434.609771647] [bt_navigator]: Begin navigating from current location (6.96, 0.64) to (7.53, 1.16)
+[controller_server-1] [INFO] [1796403434.630934329] [controller_server]: Received a goal, begin computing control effort.
+[controller_server-1] [INFO] [1796403435.682916250] [controller_server]: Passing new path to controller.
+[controller_server-1] [INFO] [1796403436.681166917] [controller_server]: Passing new path to controller.
+[controller_server-1] [INFO] [1796403437.731179222] [controller_server]: Passing new path to controller.
+[controller_server-1] [INFO] [1796403438.731146919] [controller_server]: Passing new path to controller.
+[controller_server-1] [INFO] [1796403439.781184336] [controller_server]: Passing new path to controller.
+[controller_server-1] [INFO] [1796403440.781152589] [controller_server]: Passing new path to controller.
+[controller_server-1] [INFO] [1796403441.831173049] [controller_server]: Passing new path to controller.
+[controller_server-1] [INFO] [1796403442.831166649] [controller_server]: Passing new path to controller.
+[controller_server-1] [INFO] [1796403443.881151908] [controller_server]: Passing new path to controller.
+[controller_server-1] [INFO] [1796403444.881233511] [controller_server]: Passing new path to controller.
+[controller_server-1] [ERROR] [1796403445.382430038] [controller_server]: Failed to make progress
+[controller_server-1] [INFO] [1796403445.383500669] [controller_server]: Optimizer reset
+[controller_server-1] [WARN] [1796403445.383555003] [controller_server]: [follow_path] [ActionServer] Aborting handle.
+[controller_server-1] [INFO] [1796403445.401069140] [local_costmap.local_costmap]: Received request to clear entirely the local_costmap
+[controller_server-1] [INFO] [1796403445.401894684] [controller_server]: Received a goal, begin computing control effort.
+[controller_server-1] [WARN] [1796403445.612154966] [controller_server]: Control loop missed its desired rate of 20.0000 Hz. Current loop rate is 5.1282 Hz.
+[controller_server-1] [INFO] [1796403445.912392166] [controller_server]: Passing new path to controller.
+[controller_server-1] [INFO] [1796403446.912362814] [controller_server]: Passing new path to controller.
+[controller_server-1] [INFO] [1796403447.962392888] [controller_server]: Passing new path to controller.
+[controller_server-1] [INFO] [1796403448.962379915] [controller_server]: Passing new path to controller.
+[controller_server-1] [INFO] [1796403450.012362230] [controller_server]: Passing new path to controller.
+[controller_server-1] [INFO] [1796403451.012496857] [controller_server]: Passing new path to controller.
+[controller_server-1] [INFO] [1796403452.062373680] [controller_server]: Passing new path to controller.
+[controller_server-1] [INFO] [1796403453.062385175] [controller_server]: Passing new path to controller.
+[controller_server-1] [INFO] [1796403454.062403695] [controller_server]: Passing new path to controller.
+[controller_server-1] [INFO] [1796403455.112373254] [controller_server]: Passing new path to controller.
+[controller_server-1] [INFO] [1796403456.112379941] [controller_server]: Passing new path to controller.
+[controller_server-1] [ERROR] [1796403456.412487628] [controller_server]: Failed to make progress
+[controller_server-1] [INFO] [1796403456.413946305] [controller_server]: Optimizer reset
+[controller_server-1] [WARN] [1796403456.414021378] [controller_server]: [follow_path] [ActionServer] Aborting handle.
+[controller_server-1] [INFO] [1796403456.430968592] [local_costmap.local_costmap]: Received request to clear entirely the local_costmap
+[planner_server-3] [INFO] [1796403456.432411618] [global_costmap.global_costmap]: Received request to clear entirely the global_costmap
+[planner_server-3] [WARN] [1796403457.094515790] [planner_server]: Planner loop missed its desired rate of 20.0000 Hz. Current loop rate is 1.6026 Hz
+[controller_server-1] [INFO] [1796403457.112031770] [controller_server]: Received a goal, begin computing control effort.
+[controller_server-1] [INFO] [1796403458.162276785] [controller_server]: Passing new path to controller.
+[controller_server-1] [INFO] [1796403459.162275944] [controller_server]: Passing new path to controller.
+[controller_server-1] [INFO] [1796403460.212316721] [controller_server]: Passing new path to controller.
+[controller_server-1] [INFO] [1796403461.212994728] [controller_server]: Passing new path to controller.
+[controller_server-1] [INFO] [1796403462.212270217] [controller_server]: Passing new path to controller.
+[controller_server-1] [INFO] [1796403463.262279567] [controller_server]: Passing new path to controller.
+[controller_server-1] [INFO] [1796403464.262281132] [controller_server]: Passing new path to controller.
+[controller_server-1] [INFO] [1796403465.312263843] [controller_server]: Passing new path to controller.
+[controller_server-1] [INFO] [1796403466.312293971] [controller_server]: Passing new path to controller.
+[controller_server-1] [INFO] [1796403467.312302619] [controller_server]: Passing new path to controller.
+[controller_server-1] [INFO] [1796403468.362279330] [controller_server]: Passing new path to controller.
+[controller_server-1] [INFO] [1796403469.362296162] [controller_server]: Passing new path to controller.
+[controller_server-1] [INFO] [1796403469.662727582] [controller_server]: Reached the goal!
+[controller_server-1] [INFO] [1796403469.663779758] [controller_server]: Optimizer reset
+[bt_navigator-6] [INFO] [1796403469.690449225] [bt_navigator]: Goal succeeded
+[behavior_server-5] [INFO] [1796403469.691937464] [behavior_server]: Running spin
+[behavior_server-5] [INFO] [1796403469.692051781] [behavior_server]: Turning 6.28 for spin behavior.
+[behavior_server-5] [INFO] [1796403476.692420187] [behavior_server]: spin completed successfully
+[bt_navigator-6] [INFO] [1796403484.398588843] [bt_navigator]: Begin navigating from current location (7.72, 1.02) to (5.08, -0.74)
+[controller_server-1] [INFO] [1796403484.409771808] [controller_server]: Received a goal, begin computing control effort.
+[controller_server-1] [INFO] [1796403485.460021292] [controller_server]: Passing new path to controller.
+[controller_server-1] [INFO] [1796403486.460013232] [controller_server]: Passing new path to controller.
+[controller_server-1] [INFO] [1796403487.509991780] [controller_server]: Passing new path to controller.
+[controller_server-1] [INFO] [1796403488.510033179] [controller_server]: Passing new path to controller.
+[controller_server-1] [INFO] [1796403489.560019070] [controller_server]: Passing new path to controller.
+[controller_server-1] [INFO] [1796403490.560034952] [controller_server]: Passing new path to controller.
+[controller_server-1] [INFO] [1796403491.560026417] [controller_server]: Passing new path to controller.
+[controller_server-1] [INFO] [1796403492.609996727] [controller_server]: Passing new path to controller.
+[controller_server-1] [INFO] [1796403493.610037697] [controller_server]: Passing new path to controller.
+[controller_server-1] [INFO] [1796403494.609987951] [controller_server]: Passing new path to controller.
+[controller_server-1] [INFO] [1796403495.660060625] [controller_server]: Passing new path to controller.
+[collision_monitor-9] [INFO] [1796403496.524690297] [collision_monitor]: Robot to approach for 1.200000 seconds away from collision
+[controller_server-1] [INFO] [1796403496.710000507] [controller_server]: Passing new path to controller.
+[collision_monitor-9] [INFO] [1796403497.105358846] [collision_monitor]: Robot to continue normal operation
+[controller_server-1] [INFO] [1796403497.710226426] [controller_server]: Passing new path to controller.
+[controller_server-1] [INFO] [1796403498.760002265] [controller_server]: Passing new path to controller.
+[controller_server-1] [INFO] [1796403499.760045097] [controller_server]: Passing new path to controller.
+[controller_server-1] [INFO] [1796403500.410067149] [controller_server]: Reached the goal!
+[controller_server-1] [INFO] [1796403500.411183076] [controller_server]: Optimizer reset
+[bt_navigator-6] [INFO] [1796403500.439530755] [bt_navigator]: Goal succeeded
+[behavior_server-5] [INFO] [1796403500.442015899] [behavior_server]: Running spin
+[behavior_server-5] [INFO] [1796403500.442228182] [behavior_server]: Turning 6.28 for spin behavior.
+[planner_server-3] [INFO] [1796403504.086493560] [global_costmap.global_costmap]: StaticLayer: Resizing costmap to 204 X 164 at 0.050000 m/pix
+[behavior_server-5] [INFO] [1796403507.542536545] [behavior_server]: spin completed successfully
+[planner_server-3] [INFO] [1796403509.086458278] [global_costmap.global_costmap]: StaticLayer: Resizing costmap to 204 X 164 at 0.050000 m/pix
+[bt_navigator-6] [INFO] [1796403514.462561694] [bt_navigator]: Begin navigating from current location (5.07, -0.80) to (-0.42, 3.33)
+[controller_server-1] [INFO] [1796403514.484994296] [controller_server]: Received a goal, begin computing control effort.
+[controller_server-1] [INFO] [1796403515.535343479] [controller_server]: Passing new path to controller.
+[controller_server-1] [INFO] [1796403516.585363972] [controller_server]: Passing new path to controller.
+[controller_server-1] [INFO] [1796403517.587531316] [controller_server]: Passing new path to controller.
+[controller_server-1] [INFO] [1796403518.635344878] [controller_server]: Passing new path to controller.
+[planner_server-3] [INFO] [1796403519.086457389] [global_costmap.global_costmap]: StaticLayer: Resizing costmap to 204 X 165 at 0.050000 m/pix
+[controller_server-1] [INFO] [1796403519.636597058] [controller_server]: Passing new path to controller.
+[controller_server-1] [INFO] [1796403520.635366552] [controller_server]: Passing new path to controller.
+[controller_server-1] [INFO] [1796403521.685531047] [controller_server]: Passing new path to controller.
+[controller_server-1] [INFO] [1796403522.735358296] [controller_server]: Passing new path to controller.
+[controller_server-1] [INFO] [1796403523.735336091] [controller_server]: Passing new path to controller.
+[controller_server-1] [ERROR] [1796403524.635590364] [controller_server]: Resulting plan has 0 poses in it.
+[controller_server-1] [INFO] [1796403524.636732231] [controller_server]: Optimizer reset
+[controller_server-1] [WARN] [1796403524.636774992] [controller_server]: [follow_path] [ActionServer] Aborting handle.
+[bt_navigator-6] [WARN] [1796403524.663170046] [bt_navigator]: [navigate_to_pose] [ActionServer] Aborting handle.
+[bt_navigator-6] [ERROR] [1796403524.663675304] [bt_navigator]: Goal failed
+[planner_server-3] [INFO] [1796403529.086516664] [global_costmap.global_costmap]: StaticLayer: Resizing costmap to 267 X 178 at 0.050000 m/pix
+[bt_navigator-6] [INFO] [1796403530.471019948] [bt_navigator]: Begin navigating from current location (7.51, 0.04) to (-0.42, 3.67)
+[controller_server-1] [INFO] [1796403530.492786290] [controller_server]: Received a goal, begin computing control effort.
+[controller_server-1] [INFO] [1796403531.543094057] [controller_server]: Passing new path to controller.
+[controller_server-1] [INFO] [1796403532.593106402] [controller_server]: Passing new path to controller.
+[controller_server-1] [INFO] [1796403533.593088944] [controller_server]: Passing new path to controller.
+[controller_server-1] [INFO] [1796403534.643048036] [controller_server]: Passing new path to controller.
+[controller_server-1] [INFO] [1796403535.643133528] [controller_server]: Passing new path to controller.
+[controller_server-1] [INFO] [1796403536.693048746] [controller_server]: Passing new path to controller.
+[controller_server-1] [INFO] [1796403537.693076770] [controller_server]: Passing new path to controller.
+[controller_server-1] [INFO] [1796403538.743053151] [controller_server]: Passing new path to controller.
+[planner_server-3] [INFO] [1796403539.086541563] [global_costmap.global_costmap]: StaticLayer: Resizing costmap to 273 X 178 at 0.050000 m/pix
+[controller_server-1] [INFO] [1796403539.743056119] [controller_server]: Passing new path to controller.
+[controller_server-1] [INFO] [1796403540.793140353] [controller_server]: Passing new path to controller.
+[controller_server-1] [INFO] [1796403541.793139855] [controller_server]: Passing new path to controller.
+[controller_server-1] [INFO] [1796403542.843063527] [controller_server]: Passing new path to controller.
+[controller_server-1] [INFO] [1796403543.843063755] [controller_server]: Passing new path to controller.
+[controller_server-1] [INFO] [1796403544.893066115] [controller_server]: Passing new path to controller.
+[controller_server-1] [INFO] [1796403545.893340644] [controller_server]: Passing new path to controller.
+[controller_server-1] [INFO] [1796403546.943105658] [controller_server]: Passing new path to controller.
+[controller_server-1] [INFO] [1796403547.943068894] [controller_server]: Passing new path to controller.
+[controller_server-1] [INFO] [1796403548.993751969] [controller_server]: Passing new path to controller.
+[controller_server-1] [INFO] [1796403549.993235093] [controller_server]: Passing new path to controller.
+[controller_server-1] [INFO] [1796403551.043080013] [controller_server]: Passing new path to controller.
+[controller_server-1] [INFO] [1796403552.093060581] [controller_server]: Passing new path to controller.
+[controller_server-1] [INFO] [1796403553.093072925] [controller_server]: Passing new path to controller.
+[planner_server-3] [INFO] [1796403554.086534832] [global_costmap.global_costmap]: StaticLayer: Resizing costmap to 274 X 180 at 0.050000 m/pix
+[controller_server-1] [INFO] [1796403554.143088234] [controller_server]: Passing new path to controller.
+[controller_server-1] [INFO] [1796403555.143063729] [controller_server]: Passing new path to controller.
+[controller_server-1] [INFO] [1796403556.193090508] [controller_server]: Passing new path to controller.
+[controller_server-1] [INFO] [1796403557.193071873] [controller_server]: Passing new path to controller.
+[controller_server-1] [INFO] [1796403558.243040301] [controller_server]: Passing new path to controller.
+[planner_server-3] [INFO] [1796403559.086510404] [global_costmap.global_costmap]: StaticLayer: Resizing costmap to 274 X 180 at 0.050000 m/pix
+[controller_server-1] [INFO] [1796403559.243098391] [controller_server]: Passing new path to controller.
+[controller_server-1] [ERROR] [1796403559.343230623] [controller_server]: Failed to make progress
+[controller_server-1] [INFO] [1796403559.345064357] [controller_server]: Optimizer reset
+[controller_server-1] [WARN] [1796403559.345113641] [controller_server]: [follow_path] [ActionServer] Aborting handle.
+[controller_server-1] [INFO] [1796403559.363339037] [local_costmap.local_costmap]: Received request to clear entirely the local_costmap
+[controller_server-1] [INFO] [1796403559.366658683] [controller_server]: Received a goal, begin computing control effort.
+[controller_server-1] [INFO] [1796403560.266925702] [controller_server]: Passing new path to controller.
+[controller_server-1] [INFO] [1796403561.316934700] [controller_server]: Passing new path to controller.
+[controller_server-1] [INFO] [1796403562.316934755] [controller_server]: Passing new path to controller.
+[controller_server-1] [INFO] [1796403563.366924586] [controller_server]: Passing new path to controller.
+[controller_server-1] [INFO] [1796403564.366946644] [controller_server]: Passing new path to controller.
+[controller_server-1] [INFO] [1796403565.416938137] [controller_server]: Passing new path to controller.
+[controller_server-1] [INFO] [1796403566.417507133] [controller_server]: Passing new path to controller.
+[controller_server-1] [INFO] [1796403567.467295003] [controller_server]: Passing new path to controller.
+[controller_server-1] [INFO] [1796403568.467396903] [controller_server]: Passing new path to controller.
+[planner_server-3] [INFO] [1796403569.086472117] [global_costmap.global_costmap]: StaticLayer: Resizing costmap to 274 X 180 at 0.050000 m/pix
+[controller_server-1] [INFO] [1796403569.516928447] [controller_server]: Passing new path to controller.
+[controller_server-1] [ERROR] [1796403570.217074933] [controller_server]: Failed to make progress
+[controller_server-1] [INFO] [1796403570.218443039] [controller_server]: Optimizer reset
+[controller_server-1] [WARN] [1796403570.218503173] [controller_server]: [follow_path] [ActionServer] Aborting handle.
+[controller_server-1] [INFO] [1796403570.233584660] [local_costmap.local_costmap]: Received request to clear entirely the local_costmap
+[planner_server-3] [INFO] [1796403570.234324778] [global_costmap.global_costmap]: Received request to clear entirely the global_costmap
+[planner_server-3] [WARN] [1796403571.097836445] [planner_server]: Planner loop missed its desired rate of 20.0000 Hz. Current loop rate is 1.2300 Hz
+[controller_server-1] [INFO] [1796403571.113582493] [controller_server]: Received a goal, begin computing control effort.
+[controller_server-1] [INFO] [1796403572.163870842] [controller_server]: Passing new path to controller.
+[controller_server-1] [INFO] [1796403573.213909890] [controller_server]: Passing new path to controller.
+[controller_server-1] [INFO] [1796403574.213869359] [controller_server]: Passing new path to controller.
+[controller_server-1] [INFO] [1796403575.263869722] [controller_server]: Passing new path to controller.
+[controller_server-1] [INFO] [1796403576.264590459] [controller_server]: Passing new path to controller.
+[controller_server-1] [INFO] [1796403577.314279199] [controller_server]: Passing new path to controller.
+[controller_server-1] [INFO] [1796403578.313863412] [controller_server]: Passing new path to controller.
+[controller_server-1] [INFO] [1796403579.364433558] [controller_server]: Passing new path to controller.
+[controller_server-1] [INFO] [1796403580.364064836] [controller_server]: Passing new path to controller.
+[controller_server-1] [INFO] [1796403581.413907423] [controller_server]: Passing new path to controller.
+[controller_server-1] [ERROR] [1796403581.814069471] [controller_server]: Failed to make progress
+[controller_server-1] [INFO] [1796403581.815128680] [controller_server]: Optimizer reset
+[controller_server-1] [WARN] [1796403581.815196599] [controller_server]: [follow_path] [ActionServer] Aborting handle.
+[controller_server-1] [INFO] [1796403581.831869589] [local_costmap.local_costmap]: Received request to clear entirely the local_costmap
+[controller_server-1] [INFO] [1796403581.834110376] [controller_server]: Received a goal, begin computing control effort.
+[controller_server-1] [WARN] [1796403582.013083656] [controller_server]: Control loop missed its desired rate of 20.0000 Hz. Current loop rate is 5.9880 Hz.
+[controller_server-1] [INFO] [1796403582.413272824] [controller_server]: Passing new path to controller.
+[controller_server-1] [INFO] [1796403583.463410558] [controller_server]: Passing new path to controller.
+[controller_server-1] [INFO] [1796403584.463275319] [controller_server]: Passing new path to controller.
+[controller_server-1] [INFO] [1796403585.513255040] [controller_server]: Passing new path to controller.
+[controller_server-1] [INFO] [1796403586.513418686] [controller_server]: Passing new path to controller.
+[controller_server-1] [INFO] [1796403587.564162182] [controller_server]: Passing new path to controller.
+[controller_server-1] [INFO] [1796403588.563267583] [controller_server]: Passing new path to controller.
+[controller_server-1] [INFO] [1796403589.613836011] [controller_server]: Passing new path to controller.
+[controller_server-1] [INFO] [1796403590.613311403] [controller_server]: Passing new path to controller.
+[controller_server-1] [INFO] [1796403591.663262642] [controller_server]: Passing new path to controller.
+[controller_server-1] [INFO] [1796403592.663256858] [controller_server]: Passing new path to controller.
+[controller_server-1] [INFO] [1796403593.713301935] [controller_server]: Passing new path to controller.
+[controller_server-1] [INFO] [1796403594.713284277] [controller_server]: Passing new path to controller.
+[controller_server-1] [INFO] [1796403595.763277883] [controller_server]: Passing new path to controller.
+[controller_server-1] [INFO] [1796403596.763256719] [controller_server]: Passing new path to controller.
+[controller_server-1] [ERROR] [1796403597.313354318] [controller_server]: Failed to make progress
+[controller_server-1] [INFO] [1796403597.314594921] [controller_server]: Optimizer reset
+[controller_server-1] [WARN] [1796403597.314679592] [controller_server]: [follow_path] [ActionServer] Aborting handle.
+[behavior_server-5] [INFO] [1796403597.332632000] [behavior_server]: Running spin
+[behavior_server-5] [INFO] [1796403597.332789458] [behavior_server]: Turning 1.57 for spin behavior.
+[behavior_server-5] [INFO] [1796403599.333098017] [behavior_server]: spin completed successfully
+[controller_server-1] [INFO] [1796403599.373500285] [controller_server]: Received a goal, begin computing control effort.
+[controller_server-1] [INFO] [1796403600.423756191] [controller_server]: Passing new path to controller.
+[controller_server-1] [INFO] [1796403601.473734859] [controller_server]: Passing new path to controller.
+[controller_server-1] [INFO] [1796403602.473760891] [controller_server]: Passing new path to controller.
+[controller_server-1] [INFO] [1796403603.474052037] [controller_server]: Passing new path to controller.
+[controller_server-1] [INFO] [1796403604.523755496] [controller_server]: Passing new path to controller.
+[controller_server-1] [INFO] [1796403605.574170272] [controller_server]: Passing new path to controller.
+[controller_server-1] [INFO] [1796403606.573751125] [controller_server]: Passing new path to controller.
+[controller_server-1] [INFO] [1796403607.623765084] [controller_server]: Passing new path to controller.
+[controller_server-1] [INFO] [1796403608.623753919] [controller_server]: Passing new path to controller.
+[controller_server-1] [INFO] [1796403609.674949684] [controller_server]: Passing new path to controller.
+[controller_server-1] [ERROR] [1796403610.123877869] [controller_server]: Failed to make progress
+[controller_server-1] [INFO] [1796403610.125076202] [controller_server]: Optimizer reset
+[controller_server-1] [WARN] [1796403610.125149842] [controller_server]: [follow_path] [ActionServer] Aborting handle.
+[controller_server-1] [INFO] [1796403610.142096995] [local_costmap.local_costmap]: Received request to clear entirely the local_costmap
+[controller_server-1] [INFO] [1796403610.144168361] [controller_server]: Received a goal, begin computing control effort.
+[controller_server-1] [WARN] [1796403610.212274660] [controller_server]: Control loop missed its desired rate of 20.0000 Hz. Current loop rate is 15.3846 Hz.
+[controller_server-1] [INFO] [1796403610.712505221] [controller_server]: Passing new path to controller.
+[controller_server-1] [INFO] [1796403611.712441151] [controller_server]: Passing new path to controller.
+[controller_server-1] [INFO] [1796403612.762436999] [controller_server]: Passing new path to controller.
+[controller_server-1] [INFO] [1796403613.762462489] [controller_server]: Passing new path to controller.
+[controller_server-1] [INFO] [1796403614.812578110] [controller_server]: Passing new path to controller.
+[controller_server-1] [INFO] [1796403615.812452226] [controller_server]: Passing new path to controller.
+[controller_server-1] [INFO] [1796403616.864200278] [controller_server]: Passing new path to controller.
+[controller_server-1] [INFO] [1796403617.862456199] [controller_server]: Passing new path to controller.
+[controller_server-1] [INFO] [1796403618.912456491] [controller_server]: Passing new path to controller.
+[controller_server-1] [INFO] [1796403619.912480992] [controller_server]: Passing new path to controller.
+[controller_server-1] [INFO] [1796403620.962453874] [controller_server]: Passing new path to controller.
+[controller_server-1] [ERROR] [1796403621.012581254] [controller_server]: Failed to make progress
+[controller_server-1] [INFO] [1796403621.013987422] [controller_server]: Optimizer reset
+[controller_server-1] [WARN] [1796403621.014045873] [controller_server]: [follow_path] [ActionServer] Aborting handle.
+[behavior_server-5] [INFO] [1796403621.032544830] [behavior_server]: Running wait
+[behavior_server-5] [INFO] [1796403626.333831736] [behavior_server]: wait completed successfully
+[controller_server-1] [INFO] [1796403626.372402453] [controller_server]: Received a goal, begin computing control effort.
+[bt_navigator-6] [ERROR] [1796403627.112305364] [bt_navigator_navigate_to_pose_rclcpp_node]: Failed to get result for follow_path in node halt!
+[bt_navigator-6] [INFO] [1796403627.112735109] [bt_navigator]: [navigate_to_pose] [ActionServer] Client requested to cancel the goal. Cancelling.
+[bt_navigator-6] [INFO] [1796403627.113251699] [bt_navigator]: Goal canceled
+[controller_server-1] [INFO] [1796403627.122658706] [controller_server]: Cancellation was successful. Stopping the robot.
+[controller_server-1] [INFO] [1796403627.122775768] [controller_server]: [follow_path] [ActionServer] Client requested to cancel the goal. Cancelling.
+[controller_server-1] [INFO] [1796403627.124653420] [controller_server]: Optimizer reset
+[bt_navigator-6] [INFO] [1796403633.208655287] [bt_navigator]: Begin navigating from current location (6.52, 2.74) to (10.13, -0.92)
+[controller_server-1] [INFO] [1796403633.229971877] [controller_server]: Received a goal, begin computing control effort.
+[controller_server-1] [INFO] [1796403634.280190424] [controller_server]: Passing new path to controller.
+[controller_server-1] [INFO] [1796403635.280159257] [controller_server]: Passing new path to controller.
+[controller_server-1] [INFO] [1796403636.330198223] [controller_server]: Passing new path to controller.
+[controller_server-1] [INFO] [1796403637.380189927] [controller_server]: Passing new path to controller.
+[controller_server-1] [INFO] [1796403638.380224025] [controller_server]: Passing new path to controller.
+[controller_server-1] [INFO] [1796403639.430176924] [controller_server]: Passing new path to controller.
+[controller_server-1] [INFO] [1796403640.430191939] [controller_server]: Passing new path to controller.
+[controller_server-1] [INFO] [1796403641.430176962] [controller_server]: Passing new path to controller.
+[controller_server-1] [INFO] [1796403642.480196965] [controller_server]: Passing new path to controller.
+[controller_server-1] [INFO] [1796403643.480204182] [controller_server]: Passing new path to controller.
+[controller_server-1] [INFO] [1796403644.530192200] [controller_server]: Passing new path to controller.
+[controller_server-1] [INFO] [1796403645.530183532] [controller_server]: Passing new path to controller.
+[controller_server-1] [INFO] [1796403646.580216039] [controller_server]: Passing new path to controller.
+[controller_server-1] [INFO] [1796403647.580184746] [controller_server]: Passing new path to controller.
+[controller_server-1] [INFO] [1796403648.630214155] [controller_server]: Passing new path to controller.
+[controller_server-1] [INFO] [1796403649.630209666] [controller_server]: Passing new path to controller.
+[controller_server-1] [INFO] [1796403650.680186980] [controller_server]: Passing new path to controller.
+[controller_server-1] [INFO] [1796403651.680184214] [controller_server]: Passing new path to controller.
+[controller_server-1] [INFO] [1796403652.730207155] [controller_server]: Passing new path to controller.
+[controller_server-1] [INFO] [1796403653.730910051] [controller_server]: Passing new path to controller.
+[controller_server-1] [INFO] [1796403654.780189321] [controller_server]: Passing new path to controller.
+[controller_server-1] [INFO] [1796403655.780281575] [controller_server]: Passing new path to controller.
+[controller_server-1] [INFO] [1796403656.780237324] [controller_server]: Passing new path to controller.
+[controller_server-1] [INFO] [1796403657.830182304] [controller_server]: Passing new path to controller.
+[controller_server-1] [INFO] [1796403657.830517510] [controller_server]: Reached the goal!
+[controller_server-1] [INFO] [1796403657.831554678] [controller_server]: Optimizer reset
+[bt_navigator-6] [INFO] [1796403657.869271501] [bt_navigator]: Goal succeeded
+[behavior_server-5] [INFO] [1796403657.870273523] [behavior_server]: Running spin
+[behavior_server-5] [INFO] [1796403657.870375116] [behavior_server]: Turning 6.28 for spin behavior.
+[behavior_server-5] [INFO] [1796403664.870787185] [behavior_server]: spin completed successfully
+[bt_navigator-6] [INFO] [1796403675.794571963] [bt_navigator]: Begin navigating from current location (9.95, -0.76) to (11.18, 4.98)
+[controller_server-1] [INFO] [1796403675.815767113] [controller_server]: Received a goal, begin computing control effort.
+[controller_server-1] [INFO] [1796403676.866039416] [controller_server]: Passing new path to controller.
+[controller_server-1] [INFO] [1796403677.866046158] [controller_server]: Passing new path to controller.
+[controller_server-1] [INFO] [1796403678.916120734] [controller_server]: Passing new path to controller.
+[controller_server-1] [INFO] [1796403679.916085097] [controller_server]: Passing new path to controller.
+[controller_server-1] [INFO] [1796403680.966080195] [controller_server]: Passing new path to controller.
+[controller_server-1] [INFO] [1796403681.966032565] [controller_server]: Passing new path to controller.
+[controller_server-1] [INFO] [1796403683.016595455] [controller_server]: Passing new path to controller.
+[controller_server-1] [INFO] [1796403684.016064090] [controller_server]: Passing new path to controller.
+[controller_server-1] [INFO] [1796403685.066085233] [controller_server]: Passing new path to controller.
+[controller_server-1] [INFO] [1796403686.066058056] [controller_server]: Passing new path to controller.
+[planner_server-3] [WARN] [1796403687.048800100] [planner_server]: GridBased plugin failed to plan from (9.70, 2.43) to (11.18, 4.98): "Failed to create plan with tolerance of: 0.500000"
+[planner_server-3] [WARN] [1796403687.048997054] [planner_server]: [compute_path_to_pose] [ActionServer] Aborting handle.
+[planner_server-3] [INFO] [1796403687.065677551] [global_costmap.global_costmap]: Received request to clear entirely the global_costmap
+[planner_server-3] [WARN] [1796403687.097903497] [planner_server]: GridBased plugin failed to plan from (9.70, 2.43) to (11.18, 4.98): "Failed to create plan with tolerance of: 0.500000"
+[planner_server-3] [WARN] [1796403687.098017744] [planner_server]: [compute_path_to_pose] [ActionServer] Aborting handle.
+[controller_server-1] [INFO] [1796403687.116050974] [controller_server]: Cancellation was successful. Stopping the robot.
+[controller_server-1] [INFO] [1796403687.116603472] [controller_server]: [follow_path] [ActionServer] Client requested to cancel the goal. Cancelling.
+[controller_server-1] [INFO] [1796403687.117162064] [local_costmap.local_costmap]: Received request to clear entirely the local_costmap
+[planner_server-3] [INFO] [1796403687.117594803] [global_costmap.global_costmap]: Received request to clear entirely the global_costmap
+[controller_server-1] [INFO] [1796403687.118485803] [controller_server]: Optimizer reset
+[planner_server-3] [WARN] [1796403688.089821408] [planner_server]: GridBased plugin failed to plan from (9.70, 2.44) to (11.18, 4.98): "Failed to create plan with tolerance of: 0.500000"
+[planner_server-3] [WARN] [1796403688.089943871] [planner_server]: [compute_path_to_pose] [ActionServer] Aborting handle.
+[planner_server-3] [INFO] [1796403688.106089086] [global_costmap.global_costmap]: Received request to clear entirely the global_costmap
+[planner_server-3] [INFO] [1796403689.086631143] [global_costmap.global_costmap]: StaticLayer: Resizing costmap to 274 X 174 at 0.050000 m/pix
+[planner_server-3] [WARN] [1796403689.099050754] [planner_server]: GridBased plugin failed to plan from (9.70, 2.44) to (11.18, 4.98): "Failed to create plan with tolerance of: 0.500000"
+[planner_server-3] [WARN] [1796403689.099696349] [planner_server]: [compute_path_to_pose] [ActionServer] Aborting handle.
+[behavior_server-5] [INFO] [1796403689.115809096] [behavior_server]: Running spin
+[behavior_server-5] [INFO] [1796403689.116059161] [behavior_server]: Turning 1.57 for spin behavior.
+[behavior_server-5] [INFO] [1796403691.116362081] [behavior_server]: spin completed successfully
+[planner_server-3] [WARN] [1796403691.136864572] [planner_server]: GridBased plugin failed to plan from (9.70, 2.44) to (11.18, 4.98): "Failed to create plan with tolerance of: 0.500000"
+[planner_server-3] [WARN] [1796403691.136960003] [planner_server]: [compute_path_to_pose] [ActionServer] Aborting handle.
+[planner_server-3] [INFO] [1796403691.155391721] [global_costmap.global_costmap]: Received request to clear entirely the global_costmap
+[planner_server-3] [WARN] [1796403692.097071172] [planner_server]: GridBased plugin failed to plan from (9.70, 2.44) to (11.18, 4.98): "Failed to create plan with tolerance of: 0.500000"
+[planner_server-3] [WARN] [1796403692.097198324] [planner_server]: [compute_path_to_pose] [ActionServer] Aborting handle.
+[behavior_server-5] [INFO] [1796403692.116093086] [behavior_server]: Running wait
+[behavior_server-5] [INFO] [1796403697.416352081] [behavior_server]: wait completed successfully
+[planner_server-3] [WARN] [1796403697.436811904] [planner_server]: GridBased plugin failed to plan from (9.70, 2.44) to (11.18, 4.98): "Failed to create plan with tolerance of: 0.500000"
+[planner_server-3] [WARN] [1796403697.436895062] [planner_server]: [compute_path_to_pose] [ActionServer] Aborting handle.
+[planner_server-3] [INFO] [1796403697.455444525] [global_costmap.global_costmap]: Received request to clear entirely the global_costmap
+[planner_server-3] [WARN] [1796403698.097231067] [planner_server]: GridBased plugin failed to plan from (9.70, 2.44) to (11.18, 4.98): "Failed to create plan with tolerance of: 0.500000"
+[planner_server-3] [WARN] [1796403698.097317611] [planner_server]: [compute_path_to_pose] [ActionServer] Aborting handle.
+[behavior_server-5] [INFO] [1796403698.116567322] [behavior_server]: Running backup
+[collision_monitor-9] [INFO] [1796403699.694283098] [collision_monitor]: Robot to approach for 1.200000 seconds away from collision
+[behavior_server-5] [INFO] [1796403700.617207768] [behavior_server]: backup completed successfully
+[planner_server-3] [WARN] [1796403700.636148637] [planner_server]: GridBased plugin failed to plan from (10.00, 2.52) to (11.18, 4.98): "Failed to create plan with tolerance of: 0.500000"
+[planner_server-3] [WARN] [1796403700.636242275] [planner_server]: [compute_path_to_pose] [ActionServer] Aborting handle.
+[planner_server-3] [INFO] [1796403700.655636860] [global_costmap.global_costmap]: Received request to clear entirely the global_costmap
+[collision_monitor-9] [INFO] [1796403700.665386586] [collision_monitor]: Robot to continue normal operation
+[planner_server-3] [WARN] [1796403701.097470602] [planner_server]: GridBased plugin failed to plan from (10.00, 2.52) to (11.18, 4.98): "Failed to create plan with tolerance of: 0.500000"
+[planner_server-3] [WARN] [1796403701.097563598] [planner_server]: [compute_path_to_pose] [ActionServer] Aborting handle.
+[controller_server-1] [INFO] [1796403701.116636740] [local_costmap.local_costmap]: Received request to clear entirely the local_costmap
+[planner_server-3] [INFO] [1796403701.117308007] [global_costmap.global_costmap]: Received request to clear entirely the global_costmap
+[planner_server-3] [WARN] [1796403702.089301894] [planner_server]: GridBased plugin failed to plan from (10.00, 2.52) to (11.18, 4.98): "Failed to create plan with tolerance of: 0.500000"
+[planner_server-3] [WARN] [1796403702.089401102] [planner_server]: [compute_path_to_pose] [ActionServer] Aborting handle.
+[planner_server-3] [INFO] [1796403702.105488874] [global_costmap.global_costmap]: Received request to clear entirely the global_costmap
+[planner_server-3] [WARN] [1796403703.097567825] [planner_server]: GridBased plugin failed to plan from (10.00, 2.52) to (11.18, 4.98): "Failed to create plan with tolerance of: 0.500000"
+[planner_server-3] [WARN] [1796403703.097650813] [planner_server]: [compute_path_to_pose] [ActionServer] Aborting handle.
+[behavior_server-5] [INFO] [1796403703.115869255] [behavior_server]: Running spin
+[behavior_server-5] [INFO] [1796403703.115970928] [behavior_server]: Turning 1.57 for spin behavior.
+[behavior_server-5] [INFO] [1796403705.016438513] [behavior_server]: spin completed successfully
+[planner_server-3] [WARN] [1796403705.037951346] [planner_server]: GridBased plugin failed to plan from (10.00, 2.51) to (11.18, 4.98): "Failed to create plan with tolerance of: 0.500000"
+[planner_server-3] [WARN] [1796403705.038051536] [planner_server]: [compute_path_to_pose] [ActionServer] Aborting handle.
+[planner_server-3] [INFO] [1796403705.055357230] [global_costmap.global_costmap]: Received request to clear entirely the global_costmap
+[planner_server-3] [WARN] [1796403705.098156880] [planner_server]: GridBased plugin failed to plan from (10.00, 2.51) to (11.18, 4.98): "Failed to create plan with tolerance of: 0.500000"
+[planner_server-3] [WARN] [1796403705.098286345] [planner_server]: [compute_path_to_pose] [ActionServer] Aborting handle.
+[bt_navigator-6] [WARN] [1796403705.124899905] [bt_navigator]: [navigate_to_pose] [ActionServer] Aborting handle.
+[bt_navigator-6] [ERROR] [1796403705.125388802] [bt_navigator]: Goal failed
+[planner_server-3] [WARN] [1796403707.795231304] [planner_server]: GridBased plugin failed to plan from (10.00, 2.51) to (10.67, 4.11): "Failed to create plan with tolerance of: 0.500000"
+[planner_server-3] [WARN] [1796403707.795360879] [planner_server]: [compute_path_to_pose] [ActionServer] Aborting handle.
+[planner_server-3] [WARN] [1796403707.800360726] [planner_server]: GridBased plugin failed to plan from (10.00, 2.51) to (11.12, 4.26): "Failed to create plan with tolerance of: 0.500000"
+[planner_server-3] [WARN] [1796403707.800459484] [planner_server]: [compute_path_to_pose] [ActionServer] Aborting handle.
+[planner_server-3] [WARN] [1796403707.804843656] [planner_server]: GridBased plugin failed to plan from (10.00, 2.51) to (10.62, 4.76): "Failed to create plan with tolerance of: 0.500000"
+[planner_server-3] [WARN] [1796403707.804934599] [planner_server]: [compute_path_to_pose] [ActionServer] Aborting handle.
+[planner_server-3] [WARN] [1796403707.809261581] [planner_server]: GridBased plugin failed to plan from (10.00, 2.51) to (11.02, 4.71): "Failed to create plan with tolerance of: 0.500000"
+[planner_server-3] [WARN] [1796403707.809348647] [planner_server]: [compute_path_to_pose] [ActionServer] Aborting handle.
+[bt_navigator-6] [INFO] [1796403707.815813933] [bt_navigator]: Begin navigating from current location (10.00, 2.51) to (9.62, 2.51)
+[controller_server-1] [INFO] [1796403707.837154416] [controller_server]: Received a goal, begin computing control effort.
+[controller_server-1] [INFO] [1796403708.887522808] [controller_server]: Passing new path to controller.
+[controller_server-1] [INFO] [1796403709.887489433] [controller_server]: Passing new path to controller.
+[controller_server-1] [INFO] [1796403710.487507906] [controller_server]: Reached the goal!
+[controller_server-1] [INFO] [1796403710.488480121] [controller_server]: Optimizer reset
+[bt_navigator-6] [INFO] [1796403710.516417624] [bt_navigator]: Goal succeeded
+[behavior_server-5] [INFO] [1796403710.517993425] [behavior_server]: Running spin
+[behavior_server-5] [INFO] [1796403710.518113252] [behavior_server]: Turning 6.28 for spin behavior.
+[behavior_server-5] [INFO] [1796403717.418451222] [behavior_server]: spin completed successfully
+[bt_navigator-6] [INFO] [1796403721.187040054] [bt_navigator]: Begin navigating from current location (9.84, 2.61) to (9.87, 5.76)
+[controller_server-1] [INFO] [1796403721.208906959] [controller_server]: Received a goal, begin computing control effort.
+[controller_server-1] [INFO] [1796403722.259677801] [controller_server]: Passing new path to controller.
+[controller_server-1] [INFO] [1796403723.260876770] [controller_server]: Passing new path to controller.
+[controller_server-1] [INFO] [1796403724.309666331] [controller_server]: Passing new path to controller.
+[controller_server-1] [INFO] [1796403725.309745660] [controller_server]: Passing new path to controller.
+[controller_server-1] [INFO] [1796403726.360442533] [controller_server]: Passing new path to controller.
+[controller_server-1] [INFO] [1796403727.359692628] [controller_server]: Passing new path to controller.
+[controller_server-1] [INFO] [1796403728.409839209] [controller_server]: Passing new path to controller.
+[controller_server-1] [INFO] [1796403729.459673839] [controller_server]: Passing new path to controller.
+[controller_server-1] [INFO] [1796403730.459676288] [controller_server]: Passing new path to controller.
+[controller_server-1] [INFO] [1796403731.459683618] [controller_server]: Passing new path to controller.
+[controller_server-1] [INFO] [1796403732.459691278] [controller_server]: Passing new path to controller.
+[controller_server-1] [INFO] [1796403733.509675723] [controller_server]: Passing new path to controller.
+[controller_server-1] [INFO] [1796403734.559687163] [controller_server]: Passing new path to controller.
+[controller_server-1] [INFO] [1796403735.559725648] [controller_server]: Passing new path to controller.
+[controller_server-1] [INFO] [1796403736.610454327] [controller_server]: Passing new path to controller.
+[controller_server-1] [INFO] [1796403737.609738667] [controller_server]: Passing new path to controller.
+[planner_server-3] [WARN] [1796403738.578934403] [planner_server]: GridBased plugin failed to plan from (8.18, 5.84) to (9.87, 5.76): "Failed to create plan with tolerance of: 0.500000"
+[planner_server-3] [WARN] [1796403738.579045795] [planner_server]: [compute_path_to_pose] [ActionServer] Aborting handle.
+[planner_server-3] [INFO] [1796403738.588025482] [global_costmap.global_costmap]: Received request to clear entirely the global_costmap
+[planner_server-3] [INFO] [1796403739.086558934] [global_costmap.global_costmap]: StaticLayer: Resizing costmap to 273 X 182 at 0.050000 m/pix
+[planner_server-3] [WARN] [1796403739.101945759] [planner_server]: GridBased plugin failed to plan from (8.18, 5.84) to (9.87, 5.76): "Failed to create plan with tolerance of: 0.500000"
+[planner_server-3] [WARN] [1796403739.102034918] [planner_server]: [compute_path_to_pose] [ActionServer] Aborting handle.
+[bt_navigator-6] [ERROR] [1796403739.138975611] [bt_navigator_navigate_to_pose_rclcpp_node]: Failed to get result for follow_path in node halt!
+[controller_server-1] [INFO] [1796403739.139460630] [local_costmap.local_costmap]: Received request to clear entirely the local_costmap
+[planner_server-3] [INFO] [1796403739.141641007] [global_costmap.global_costmap]: Received request to clear entirely the global_costmap
+[controller_server-1] [INFO] [1796403739.160865657] [controller_server]: Cancellation was successful. Stopping the robot.
+[controller_server-1] [INFO] [1796403739.160947603] [controller_server]: [follow_path] [ActionServer] Client requested to cancel the goal. Cancelling.
+[controller_server-1] [INFO] [1796403739.163222009] [controller_server]: Optimizer reset
+[planner_server-3] [WARN] [1796403740.095040878] [planner_server]: GridBased plugin failed to plan from (8.18, 5.84) to (9.87, 5.76): "Failed to create plan with tolerance of: 0.500000"
+[planner_server-3] [WARN] [1796403740.095131560] [planner_server]: [compute_path_to_pose] [ActionServer] Aborting handle.
+[planner_server-3] [INFO] [1796403740.114922956] [global_costmap.global_costmap]: Received request to clear entirely the global_costmap
+[planner_server-3] [WARN] [1796403741.097427824] [planner_server]: GridBased plugin failed to plan from (8.18, 5.84) to (9.87, 5.76): "Failed to create plan with tolerance of: 0.500000"
+[planner_server-3] [WARN] [1796403741.097605231] [planner_server]: [compute_path_to_pose] [ActionServer] Aborting handle.
+[behavior_server-5] [INFO] [1796403741.114891126] [behavior_server]: Running spin
+[behavior_server-5] [INFO] [1796403741.115033205] [behavior_server]: Turning 1.57 for spin behavior.
+[behavior_server-5] [INFO] [1796403743.015303980] [behavior_server]: spin completed successfully
+[planner_server-3] [WARN] [1796403743.038866710] [planner_server]: GridBased plugin failed to plan from (8.14, 5.84) to (9.87, 5.76): "Failed to create plan with tolerance of: 0.500000"
+[planner_server-3] [WARN] [1796403743.038960728] [planner_server]: [compute_path_to_pose] [ActionServer] Aborting handle.
+[planner_server-3] [INFO] [1796403743.054617142] [global_costmap.global_costmap]: Received request to clear entirely the global_costmap
+[planner_server-3] [WARN] [1796403743.098452882] [planner_server]: GridBased plugin failed to plan from (8.14, 5.84) to (9.87, 5.76): "Failed to create plan with tolerance of: 0.500000"
+[planner_server-3] [WARN] [1796403743.098553443] [planner_server]: [compute_path_to_pose] [ActionServer] Aborting handle.
+[behavior_server-5] [INFO] [1796403743.114950097] [behavior_server]: Running wait
+[planner_server-3] [INFO] [1796403744.086513511] [global_costmap.global_costmap]: StaticLayer: Resizing costmap to 272 X 182 at 0.050000 m/pix
+[behavior_server-5] [INFO] [1796403748.415248349] [behavior_server]: wait completed successfully
+[planner_server-3] [WARN] [1796403748.436461163] [planner_server]: GridBased plugin failed to plan from (8.10, 5.85) to (9.87, 5.76): "Failed to create plan with tolerance of: 0.500000"
+[planner_server-3] [WARN] [1796403748.436564860] [planner_server]: [compute_path_to_pose] [ActionServer] Aborting handle.
+[planner_server-3] [INFO] [1796403748.454692981] [global_costmap.global_costmap]: Received request to clear entirely the global_costmap
+[planner_server-3] [WARN] [1796403749.098419397] [planner_server]: GridBased plugin failed to plan from (8.10, 5.85) to (9.87, 5.76): "Failed to create plan with tolerance of: 0.500000"
+[planner_server-3] [WARN] [1796403749.098537411] [planner_server]: [compute_path_to_pose] [ActionServer] Aborting handle.
+[behavior_server-5] [INFO] [1796403749.116257474] [behavior_server]: Running backup
+[behavior_server-5] [INFO] [1796403751.316971123] [behavior_server]: backup completed successfully
+[planner_server-3] [WARN] [1796403751.339734219] [planner_server]: GridBased plugin failed to plan from (8.12, 5.55) to (9.87, 5.76): "Failed to create plan with tolerance of: 0.500000"
+[planner_server-3] [WARN] [1796403751.339880146] [planner_server]: [compute_path_to_pose] [ActionServer] Aborting handle.
+[planner_server-3] [INFO] [1796403751.354585931] [global_costmap.global_costmap]: Received request to clear entirely the global_costmap
+[planner_server-3] [WARN] [1796403752.098003789] [planner_server]: GridBased plugin failed to plan from (8.12, 5.54) to (9.87, 5.76): "Failed to create plan with tolerance of: 0.500000"
+[planner_server-3] [WARN] [1796403752.098090133] [planner_server]: [compute_path_to_pose] [ActionServer] Aborting handle.
+[controller_server-1] [INFO] [1796403752.114556042] [local_costmap.local_costmap]: Received request to clear entirely the local_costmap
+[planner_server-3] [INFO] [1796403752.115172311] [global_costmap.global_costmap]: Received request to clear entirely the global_costmap
+[planner_server-3] [WARN] [1796403753.097638452] [planner_server]: GridBased plugin failed to plan from (8.12, 5.54) to (9.87, 5.76): "Failed to create plan with tolerance of: 0.500000"
+[planner_server-3] [WARN] [1796403753.097724656] [planner_server]: [compute_path_to_pose] [ActionServer] Aborting handle.
+[planner_server-3] [INFO] [1796403753.114529185] [global_costmap.global_costmap]: Received request to clear entirely the global_costmap
+[planner_server-3] [WARN] [1796403754.097913617] [planner_server]: GridBased plugin failed to plan from (8.12, 5.54) to (9.87, 5.76): "Failed to create plan with tolerance of: 0.500000"
+[planner_server-3] [WARN] [1796403754.098049575] [planner_server]: [compute_path_to_pose] [ActionServer] Aborting handle.
+[behavior_server-5] [INFO] [1796403754.115053445] [behavior_server]: Running spin
+[behavior_server-5] [INFO] [1796403754.115182069] [behavior_server]: Turning 1.57 for spin behavior.
+[behavior_server-5] [INFO] [1796403756.016709199] [behavior_server]: spin completed successfully
+[planner_server-3] [WARN] [1796403756.038082215] [planner_server]: GridBased plugin failed to plan from (8.11, 5.54) to (9.87, 5.76): "Failed to create plan with tolerance of: 0.500000"
+[planner_server-3] [WARN] [1796403756.038175953] [planner_server]: [compute_path_to_pose] [ActionServer] Aborting handle.
+[planner_server-3] [INFO] [1796403756.054771640] [global_costmap.global_costmap]: Received request to clear entirely the global_costmap
+[planner_server-3] [WARN] [1796403756.097762750] [planner_server]: GridBased plugin failed to plan from (8.11, 5.54) to (9.87, 5.76): "Failed to create plan with tolerance of: 0.500000"
+[planner_server-3] [WARN] [1796403756.097844595] [planner_server]: [compute_path_to_pose] [ActionServer] Aborting handle.
+[bt_navigator-6] [WARN] [1796403756.124214804] [bt_navigator]: [navigate_to_pose] [ActionServer] Aborting handle.
+[bt_navigator-6] [ERROR] [1796403756.124769877] [bt_navigator]: Goal failed
+[planner_server-3] [INFO] [1796403759.086551422] [global_costmap.global_costmap]: StaticLayer: Resizing costmap to 272 X 182 at 0.050000 m/pix
+[bt_navigator-6] [INFO] [1796403762.501584840] [bt_navigator]: Begin navigating from current location (8.11, 5.54) to (0.09, 4.35)
+[controller_server-1] [INFO] [1796403762.523778616] [controller_server]: Received a goal, begin computing control effort.
+[controller_server-1] [INFO] [1796403763.574114421] [controller_server]: Passing new path to controller.
+[controller_server-1] [INFO] [1796403764.624113251] [controller_server]: Passing new path to controller.
+[controller_server-1] [INFO] [1796403765.624086032] [controller_server]: Passing new path to controller.
+[controller_server-1] [INFO] [1796403766.674111495] [controller_server]: Passing new path to controller.
+[controller_server-1] [INFO] [1796403767.674179553] [controller_server]: Passing new path to controller.
+[controller_server-1] [INFO] [1796403768.724217553] [controller_server]: Passing new path to controller.
+[planner_server-3] [INFO] [1796403769.086499702] [global_costmap.global_costmap]: StaticLayer: Resizing costmap to 272 X 182 at 0.050000 m/pix
+[controller_server-1] [INFO] [1796403769.724101135] [controller_server]: Passing new path to controller.
+[controller_server-1] [INFO] [1796403770.774113956] [controller_server]: Passing new path to controller.
+[controller_server-1] [INFO] [1796403771.774184230] [controller_server]: Passing new path to controller.
+[controller_server-1] [INFO] [1796403772.824183007] [controller_server]: Passing new path to controller.
+[controller_server-1] [INFO] [1796403773.824099169] [controller_server]: Passing new path to controller.
+[planner_server-3] [INFO] [1796403774.086490471] [global_costmap.global_costmap]: StaticLayer: Resizing costmap to 272 X 182 at 0.050000 m/pix
+[controller_server-1] [INFO] [1796403774.874277983] [controller_server]: Passing new path to controller.
+[controller_server-1] [INFO] [1796403775.874118446] [controller_server]: Passing new path to controller.
+[controller_server-1] [INFO] [1796403776.924132529] [controller_server]: Passing new path to controller.
+[controller_server-1] [INFO] [1796403777.924095905] [controller_server]: Passing new path to controller.
+[controller_server-1] [INFO] [1796403778.974127949] [controller_server]: Passing new path to controller.
+[controller_server-1] [INFO] [1796403779.974104040] [controller_server]: Passing new path to controller.
+[controller_server-1] [INFO] [1796403781.024103492] [controller_server]: Passing new path to controller.
+[controller_server-1] [INFO] [1796403782.024099538] [controller_server]: Passing new path to controller.
+[controller_server-1] [INFO] [1796403783.074122242] [controller_server]: Passing new path to controller.
+[controller_server-1] [INFO] [1796403784.074128517] [controller_server]: Passing new path to controller.
+[controller_server-1] [INFO] [1796403785.124118726] [controller_server]: Passing new path to controller.
+[controller_server-1] [INFO] [1796403786.124105504] [controller_server]: Passing new path to controller.
+[controller_server-1] [INFO] [1796403787.124383054] [controller_server]: Passing new path to controller.
+[controller_server-1] [INFO] [1796403788.174130074] [controller_server]: Passing new path to controller.
+[planner_server-3] [INFO] [1796403789.086469872] [global_costmap.global_costmap]: StaticLayer: Resizing costmap to 272 X 182 at 0.050000 m/pix
+[controller_server-1] [INFO] [1796403789.224125886] [controller_server]: Passing new path to controller.
+[controller_server-1] [INFO] [1796403790.224096982] [controller_server]: Passing new path to controller.
+[controller_server-1] [INFO] [1796403791.224449566] [controller_server]: Passing new path to controller.
+[controller_server-1] [INFO] [1796403792.274133676] [controller_server]: Passing new path to controller.
+[controller_server-1] [INFO] [1796403793.274257881] [controller_server]: Passing new path to controller.
+[controller_server-1] [INFO] [1796403794.274927218] [controller_server]: Passing new path to controller.
+[controller_server-1] [INFO] [1796403795.324082729] [controller_server]: Passing new path to controller.
+[controller_server-1] [INFO] [1796403796.324178306] [controller_server]: Passing new path to controller.
+[collision_monitor-9] [INFO] [1796403797.113181228] [collision_monitor]: Robot to approach for 1.200000 seconds away from collision
+[controller_server-1] [INFO] [1796403797.374131239] [controller_server]: Passing new path to controller.
+[collision_monitor-9] [INFO] [1796403797.863271709] [collision_monitor]: Robot to continue normal operation
+[controller_server-1] [INFO] [1796403798.374119087] [controller_server]: Passing new path to controller.
+[controller_server-1] [INFO] [1796403799.424111059] [controller_server]: Passing new path to controller.
+[controller_server-1] [INFO] [1796403800.424115620] [controller_server]: Passing new path to controller.
+[controller_server-1] [INFO] [1796403800.574162965] [controller_server]: Reached the goal!
+[controller_server-1] [INFO] [1796403800.575475435] [controller_server]: Optimizer reset
+[bt_navigator-6] [INFO] [1796403800.602072442] [bt_navigator]: Goal succeeded
+[behavior_server-5] [INFO] [1796403800.603060657] [behavior_server]: Running spin
+[behavior_server-5] [INFO] [1796403800.603191476] [behavior_server]: Turning 6.28 for spin behavior.
+[behavior_server-5] [INFO] [1796403807.503705579] [behavior_server]: spin completed successfully
+[bt_navigator-6] [INFO] [1796403815.180570003] [bt_navigator]: Begin navigating from current location (0.11, 4.36) to (-0.22, 3.82)
+[controller_server-1] [INFO] [1796403815.202206008] [controller_server]: Received a goal, begin computing control effort.
+[controller_server-1] [INFO] [1796403816.252465066] [controller_server]: Passing new path to controller.
+[controller_server-1] [INFO] [1796403817.302455292] [controller_server]: Passing new path to controller.
+[controller_server-1] [INFO] [1796403818.302626365] [controller_server]: Passing new path to controller.
+[controller_server-1] [INFO] [1796403819.352451850] [controller_server]: Passing new path to controller.
+[controller_server-1] [INFO] [1796403820.352468633] [controller_server]: Passing new path to controller.
+[controller_server-1] [INFO] [1796403821.402428548] [controller_server]: Passing new path to controller.
+[controller_server-1] [INFO] [1796403822.402464581] [controller_server]: Passing new path to controller.
+[controller_server-1] [INFO] [1796403823.452457367] [controller_server]: Passing new path to controller.
+[controller_server-1] [INFO] [1796403824.452451679] [controller_server]: Passing new path to controller.
+[controller_server-1] [INFO] [1796403825.502464229] [controller_server]: Passing new path to controller.
+[controller_server-1] [ERROR] [1796403826.002587810] [controller_server]: Failed to make progress
+[controller_server-1] [INFO] [1796403826.005465951] [controller_server]: Optimizer reset
+[controller_server-1] [WARN] [1796403826.006302037] [controller_server]: [follow_path] [ActionServer] Aborting handle.
+[controller_server-1] [INFO] [1796403826.021413433] [local_costmap.local_costmap]: Received request to clear entirely the local_costmap
+[controller_server-1] [INFO] [1796403826.022798482] [controller_server]: Received a goal, begin computing control effort.
+[controller_server-1] [WARN] [1796403826.212993431] [controller_server]: Control loop missed its desired rate of 20.0000 Hz. Current loop rate is 5.5556 Hz.
+[controller_server-1] [INFO] [1796403826.513205014] [controller_server]: Passing new path to controller.
+[controller_server-1] [INFO] [1796403827.513758071] [controller_server]: Passing new path to controller.
+[controller_server-1] [INFO] [1796403828.563192323] [controller_server]: Passing new path to controller.
+[controller_server-1] [INFO] [1796403829.563190914] [controller_server]: Passing new path to controller.
+[controller_server-1] [INFO] [1796403830.613173548] [controller_server]: Passing new path to controller.
+[controller_server-1] [INFO] [1796403831.613214932] [controller_server]: Passing new path to controller.
+[controller_server-1] [INFO] [1796403832.663175619] [controller_server]: Passing new path to controller.
+[controller_server-1] [INFO] [1796403833.663215663] [controller_server]: Passing new path to controller.
+[controller_server-1] [INFO] [1796403834.713179089] [controller_server]: Passing new path to controller.
+[controller_server-1] [INFO] [1796403835.713214697] [controller_server]: Passing new path to controller.
+[collision_monitor-9] [INFO] [1796403836.363344525] [collision_monitor]: Robot to approach for 1.200000 seconds away from collision
+[controller_server-1] [INFO] [1796403836.763200415] [controller_server]: Passing new path to controller.
+[controller_server-1] [ERROR] [1796403837.213349390] [controller_server]: Failed to make progress
+[controller_server-1] [INFO] [1796403837.214813724] [controller_server]: Optimizer reset
+[controller_server-1] [WARN] [1796403837.214883637] [controller_server]: [follow_path] [ActionServer] Aborting handle.
+[controller_server-1] [INFO] [1796403837.232140471] [local_costmap.local_costmap]: Received request to clear entirely the local_costmap
+[planner_server-3] [INFO] [1796403837.232577485] [global_costmap.global_costmap]: Received request to clear entirely the global_costmap
+[collision_monitor-9] [INFO] [1796403837.283852126] [collision_monitor]: Robot to continue normal operation
+[planner_server-3] [WARN] [1796403838.095669811] [planner_server]: Planner loop missed its desired rate of 20.0000 Hz. Current loop rate is 1.3021 Hz
+[controller_server-1] [INFO] [1796403838.112898230] [controller_server]: Received a goal, begin computing control effort.
+[controller_server-1] [INFO] [1796403839.163204812] [controller_server]: Passing new path to controller.
+[controller_server-1] [INFO] [1796403840.213205585] [controller_server]: Passing new path to controller.
+[controller_server-1] [INFO] [1796403840.263236927] [controller_server]: Reached the goal!
+[controller_server-1] [INFO] [1796403840.264283137] [controller_server]: Optimizer reset
+[bt_navigator-6] [INFO] [1796403840.291523240] [bt_navigator]: Goal succeeded
+[behavior_server-5] [INFO] [1796403840.293606096] [behavior_server]: Running spin
+[behavior_server-5] [INFO] [1796403840.293755920] [behavior_server]: Turning 6.28 for spin behavior.
+[behavior_server-5] [INFO] [1796403847.294090941] [behavior_server]: spin completed successfully
+[bt_navigator-6] [INFO] [1796403855.176429046] [bt_navigator]: Begin navigating from current location (-0.27, 3.84) to (-0.47, 2.37)
+[controller_server-1] [INFO] [1796403855.188657188] [controller_server]: Received a goal, begin computing control effort.
+[controller_server-1] [INFO] [1796403856.238915873] [controller_server]: Passing new path to controller.
+[controller_server-1] [INFO] [1796403857.288926634] [controller_server]: Passing new path to controller.
+[controller_server-1] [INFO] [1796403858.288964510] [controller_server]: Passing new path to controller.
+[controller_server-1] [INFO] [1796403859.338915067] [controller_server]: Passing new path to controller.
+[controller_server-1] [INFO] [1796403860.341194973] [controller_server]: Passing new path to controller.
+[controller_server-1] [INFO] [1796403861.388975171] [controller_server]: Passing new path to controller.
+[controller_server-1] [INFO] [1796403862.388912910] [controller_server]: Passing new path to controller.
+[controller_server-1] [INFO] [1796403863.438949897] [controller_server]: Passing new path to controller.
+[controller_server-1] [INFO] [1796403864.438969100] [controller_server]: Passing new path to controller.
+[controller_server-1] [INFO] [1796403865.139175303] [controller_server]: Reached the goal!
+[controller_server-1] [INFO] [1796403865.140109626] [controller_server]: Optimizer reset
+[bt_navigator-6] [INFO] [1796403865.168112456] [bt_navigator]: Goal succeeded
+[behavior_server-5] [INFO] [1796403865.169876191] [behavior_server]: Running spin
+[behavior_server-5] [INFO] [1796403865.170010676] [behavior_server]: Turning 6.28 for spin behavior.
+[planner_server-3] [INFO] [1796403869.086488051] [global_costmap.global_costmap]: StaticLayer: Resizing costmap to 272 X 182 at 0.050000 m/pix
+[behavior_server-5] [INFO] [1796403872.070412026] [behavior_server]: spin completed successfully
+[bt_navigator-6] [INFO] [1796403880.165812470] [bt_navigator]: Begin navigating from current location (-0.49, 2.51) to (-0.84, 1.17)
+[controller_server-1] [INFO] [1796403880.187325525] [controller_server]: Received a goal, begin computing control effort.
+[controller_server-1] [INFO] [1796403881.238789504] [controller_server]: Passing new path to controller.
+[controller_server-1] [INFO] [1796403882.238810848] [controller_server]: Passing new path to controller.
+[controller_server-1] [INFO] [1796403883.288797165] [controller_server]: Passing new path to controller.
+[controller_server-1] [INFO] [1796403884.288793783] [controller_server]: Passing new path to controller.
+[controller_server-1] [INFO] [1796403885.338824330] [controller_server]: Passing new path to controller.
+[controller_server-1] [INFO] [1796403886.338800362] [controller_server]: Passing new path to controller.
+[controller_server-1] [INFO] [1796403887.338797294] [controller_server]: Passing new path to controller.
+[controller_server-1] [INFO] [1796403888.388795678] [controller_server]: Passing new path to controller.
+[controller_server-1] [INFO] [1796403889.388846664] [controller_server]: Passing new path to controller.
+[controller_server-1] [INFO] [1796403890.238892724] [controller_server]: Reached the goal!
+[controller_server-1] [INFO] [1796403890.239889274] [controller_server]: Optimizer reset
+[bt_navigator-6] [INFO] [1796403890.266333166] [bt_navigator]: Goal succeeded
+[behavior_server-5] [INFO] [1796403890.270024400] [behavior_server]: Running spin
+[behavior_server-5] [INFO] [1796403890.270301145] [behavior_server]: Turning 6.28 for spin behavior.
+[behavior_server-5] [INFO] [1796403897.170598981] [behavior_server]: spin completed successfully
+[bt_navigator-6] [INFO] [1796403905.256626153] [bt_navigator]: Begin navigating from current location (-0.77, 1.19) to (-0.79, -0.43)
+[controller_server-1] [INFO] [1796403905.278305124] [controller_server]: Received a goal, begin computing control effort.
+[controller_server-1] [INFO] [1796403906.328576836] [controller_server]: Passing new path to controller.
+[controller_server-1] [INFO] [1796403907.328564317] [controller_server]: Passing new path to controller.
+[controller_server-1] [INFO] [1796403908.378629108] [controller_server]: Passing new path to controller.
+[controller_server-1] [INFO] [1796403909.378642948] [controller_server]: Passing new path to controller.
+[controller_server-1] [INFO] [1796403910.429752727] [controller_server]: Passing new path to controller.
+[controller_server-1] [INFO] [1796403911.428605529] [controller_server]: Passing new path to controller.
+[controller_server-1] [INFO] [1796403912.478592727] [controller_server]: Passing new path to controller.
+[controller_server-1] [INFO] [1796403913.478576804] [controller_server]: Passing new path to controller.
+[controller_server-1] [INFO] [1796403913.928653867] [controller_server]: Reached the goal!
+[controller_server-1] [INFO] [1796403913.929849235] [controller_server]: Optimizer reset
+[bt_navigator-6] [INFO] [1796403913.958404683] [bt_navigator]: Goal succeeded
+[behavior_server-5] [INFO] [1796403913.960557786] [behavior_server]: Running spin
+[behavior_server-5] [INFO] [1796403913.960672464] [behavior_server]: Turning 6.28 for spin behavior.
+[behavior_server-5] [INFO] [1796403920.861097596] [behavior_server]: spin completed successfully
+[bt_navigator-6] [INFO] [1796403930.333476606] [bt_navigator]: Begin navigating from current location (-0.67, -0.38) to (2.01, -0.53)
+[controller_server-1] [INFO] [1796403930.354798993] [controller_server]: Received a goal, begin computing control effort.
+[controller_server-1] [INFO] [1796403931.405528821] [controller_server]: Passing new path to controller.
+[controller_server-1] [INFO] [1796403932.455531305] [controller_server]: Passing new path to controller.
+[controller_server-1] [INFO] [1796403933.455611822] [controller_server]: Passing new path to controller.
+[controller_server-1] [INFO] [1796403934.505542450] [controller_server]: Passing new path to controller.
+[controller_server-1] [INFO] [1796403935.505541697] [controller_server]: Passing new path to controller.
+[controller_server-1] [INFO] [1796403936.505516197] [controller_server]: Passing new path to controller.
+[controller_server-1] [INFO] [1796403937.355773440] [controller_server]: Reached the goal!
+[controller_server-1] [INFO] [1796403937.357088525] [controller_server]: Optimizer reset
+[bt_navigator-6] [INFO] [1796403937.384200425] [bt_navigator]: Goal succeeded
+[behavior_server-5] [INFO] [1796403937.386912069] [behavior_server]: Running spin
+[behavior_server-5] [INFO] [1796403937.387027909] [behavior_server]: Turning 6.28 for spin behavior.
+[behavior_server-5] [INFO] [1796403944.387406992] [behavior_server]: spin completed successfully
+[bt_navigator-6] [INFO] [1796403955.285103963] [bt_navigator]: Begin navigating from current location (1.87, -0.69) to (3.21, -0.78)
+[controller_server-1] [INFO] [1796403955.306182527] [controller_server]: Received a goal, begin computing control effort.
+[controller_server-1] [INFO] [1796403956.356415643] [controller_server]: Passing new path to controller.
+[controller_server-1] [INFO] [1796403957.356400918] [controller_server]: Passing new path to controller.
+[controller_server-1] [INFO] [1796403958.407058623] [controller_server]: Passing new path to controller.
+[controller_server-1] [INFO] [1796403959.456369269] [controller_server]: Passing new path to controller.
+[controller_server-1] [INFO] [1796403960.456372929] [controller_server]: Passing new path to controller.
+[controller_server-1] [INFO] [1796403961.106408443] [controller_server]: Reached the goal!
+[controller_server-1] [INFO] [1796403961.107423749] [controller_server]: Optimizer reset
+[bt_navigator-6] [INFO] [1796403961.135764395] [bt_navigator]: Goal succeeded
+[behavior_server-5] [INFO] [1796403961.137030819] [behavior_server]: Running spin
+[behavior_server-5] [INFO] [1796403961.137131761] [behavior_server]: Turning 6.28 for spin behavior.
+[behavior_server-5] [INFO] [1796403967.937506511] [behavior_server]: spin completed successfully
+[bt_navigator-6] [INFO] [1796403975.141165323] [bt_navigator]: Begin navigating from current location (3.00, -0.97) to (2.71, 0.82)
+[controller_server-1] [INFO] [1796403975.152720699] [controller_server]: Received a goal, begin computing control effort.
+[controller_server-1] [INFO] [1796403976.202960466] [controller_server]: Passing new path to controller.
+[controller_server-1] [INFO] [1796403977.202983703] [controller_server]: Passing new path to controller.
+[controller_server-1] [INFO] [1796403978.252962712] [controller_server]: Passing new path to controller.
+[controller_server-1] [INFO] [1796403979.252995915] [controller_server]: Passing new path to controller.
+[controller_server-1] [INFO] [1796403980.254611116] [controller_server]: Passing new path to controller.
+[controller_server-1] [INFO] [1796403981.303033676] [controller_server]: Passing new path to controller.
+[controller_server-1] [INFO] [1796403982.302983141] [controller_server]: Passing new path to controller.
+[controller_server-1] [INFO] [1796403983.353040811] [controller_server]: Passing new path to controller.
+[controller_server-1] [INFO] [1796403984.353567592] [controller_server]: Passing new path to controller.
+[controller_server-1] [INFO] [1796403985.403207508] [controller_server]: Passing new path to controller.
+[controller_server-1] [INFO] [1796403986.402976867] [controller_server]: Passing new path to controller.
+[controller_server-1] [INFO] [1796403987.457731269] [controller_server]: Passing new path to controller.
+[controller_server-1] [INFO] [1796403988.453047782] [controller_server]: Passing new path to controller.
+[controller_server-1] [INFO] [1796403989.453133506] [controller_server]: Passing new path to controller.
+[controller_server-1] [INFO] [1796403990.503230713] [controller_server]: Passing new path to controller.
+[controller_server-1] [INFO] [1796403991.103252940] [controller_server]: Reached the goal!
+[controller_server-1] [INFO] [1796403991.104603622] [controller_server]: Optimizer reset
+[bt_navigator-6] [INFO] [1796403991.132047499] [bt_navigator]: Goal succeeded
+[behavior_server-5] [INFO] [1796403991.133753664] [behavior_server]: Running spin
+[behavior_server-5] [INFO] [1796403991.133944405] [behavior_server]: Turning 6.28 for spin behavior.
+[behavior_server-5] [INFO] [1796403998.134264988] [behavior_server]: spin completed successfully
+[bt_navigator-6] [INFO] [1796404005.292448402] [bt_navigator]: Begin navigating from current location (2.75, 0.77) to (4.01, 0.77)
+[controller_server-1] [INFO] [1796404005.294889194] [controller_server]: Received a goal, begin computing control effort.
+[controller_server-1] [INFO] [1796404006.345136970] [controller_server]: Passing new path to controller.
+[controller_server-1] [INFO] [1796404007.395284315] [controller_server]: Passing new path to controller.
+[controller_server-1] [INFO] [1796404008.395161458] [controller_server]: Passing new path to controller.
+[controller_server-1] [INFO] [1796404008.745178963] [controller_server]: Reached the goal!
+[controller_server-1] [INFO] [1796404008.746173670] [controller_server]: Optimizer reset
+[bt_navigator-6] [INFO] [1796404008.772980683] [bt_navigator]: Goal succeeded
+[behavior_server-5] [INFO] [1796404008.773822920] [behavior_server]: Running spin
+[behavior_server-5] [INFO] [1796404008.773920596] [behavior_server]: Turning 6.28 for spin behavior.
+[planner_server-3] [INFO] [1796404014.086465623] [global_costmap.global_costmap]: StaticLayer: Resizing costmap to 272 X 181 at 0.050000 m/pix
+[behavior_server-5] [INFO] [1796404015.774247236] [behavior_server]: spin completed successfully
+[bt_navigator-6] [INFO] [1796404025.113514969] [bt_navigator]: Begin navigating from current location (3.77, 0.88) to (3.76, 2.03)
+[controller_server-1] [INFO] [1796404025.115468042] [controller_server]: Received a goal, begin computing control effort.
+[controller_server-1] [INFO] [1796404026.165763311] [controller_server]: Passing new path to controller.
+[controller_server-1] [INFO] [1796404027.215800530] [controller_server]: Passing new path to controller.
+[controller_server-1] [INFO] [1796404028.215775952] [controller_server]: Passing new path to controller.
+[controller_server-1] [INFO] [1796404029.265725493] [controller_server]: Passing new path to controller.
+[controller_server-1] [INFO] [1796404030.265751703] [controller_server]: Passing new path to controller.
+[controller_server-1] [INFO] [1796404031.265742612] [controller_server]: Passing new path to controller.
+[controller_server-1] [INFO] [1796404032.315742907] [controller_server]: Passing new path to controller.
+[controller_server-1] [INFO] [1796404033.315736969] [controller_server]: Passing new path to controller.
+[controller_server-1] [INFO] [1796404033.316132761] [controller_server]: Reached the goal!
+[controller_server-1] [INFO] [1796404033.317513239] [controller_server]: Optimizer reset
+[bt_navigator-6] [INFO] [1796404033.354120489] [bt_navigator]: Goal succeeded
+[behavior_server-5] [INFO] [1796404033.355441109] [behavior_server]: Running spin
+[behavior_server-5] [INFO] [1796404033.355608116] [behavior_server]: Turning 6.28 for spin behavior.
+[behavior_server-5] [INFO] [1796404040.456250153] [behavior_server]: spin completed successfully
+[bt_navigator-6] [INFO] [1796404050.063265022] [bt_navigator]: Begin navigating from current location (3.89, 1.99) to (3.91, 3.63)
+[controller_server-1] [INFO] [1796404050.074652416] [controller_server]: Received a goal, begin computing control effort.
+[controller_server-1] [INFO] [1796404051.124863668] [controller_server]: Passing new path to controller.
+[controller_server-1] [INFO] [1796404052.174898717] [controller_server]: Passing new path to controller.
+[controller_server-1] [INFO] [1796404053.174859586] [controller_server]: Passing new path to controller.
+[controller_server-1] [INFO] [1796404054.174869765] [controller_server]: Passing new path to controller.
+[controller_server-1] [INFO] [1796404055.227276252] [controller_server]: Passing new path to controller.
+[controller_server-1] [INFO] [1796404056.224885249] [controller_server]: Passing new path to controller.
+[controller_server-1] [INFO] [1796404057.224884111] [controller_server]: Passing new path to controller.
+[controller_server-1] [INFO] [1796404058.274884833] [controller_server]: Passing new path to controller.
+[controller_server-1] [INFO] [1796404058.275286364] [controller_server]: Reached the goal!
+[controller_server-1] [INFO] [1796404058.276692853] [controller_server]: Optimizer reset
+[bt_navigator-6] [INFO] [1796404058.317336479] [bt_navigator]: Goal succeeded
+[behavior_server-5] [INFO] [1796404058.321363731] [behavior_server]: Running spin
+[behavior_server-5] [INFO] [1796404058.321601592] [behavior_server]: Turning 6.28 for spin behavior.
+[behavior_server-5] [INFO] [1796404065.322508422] [behavior_server]: spin completed successfully
+[bt_navigator-6] [INFO] [1796404075.115480296] [bt_navigator]: Begin navigating from current location (4.04, 3.58) to (4.01, 5.23)
+[controller_server-1] [INFO] [1796404075.136551073] [controller_server]: Received a goal, begin computing control effort.
+[controller_server-1] [INFO] [1796404076.186775675] [controller_server]: Passing new path to controller.
+[controller_server-1] [INFO] [1796404077.186931384] [controller_server]: Passing new path to controller.
+[controller_server-1] [INFO] [1796404078.236981240] [controller_server]: Passing new path to controller.
+[controller_server-1] [INFO] [1796404079.286786345] [controller_server]: Passing new path to controller.
+[controller_server-1] [INFO] [1796404080.286794550] [controller_server]: Passing new path to controller.
+[controller_server-1] [INFO] [1796404081.336780378] [controller_server]: Passing new path to controller.
+[controller_server-1] [INFO] [1796404082.336789709] [controller_server]: Passing new path to controller.
+[controller_server-1] [INFO] [1796404083.386807162] [controller_server]: Passing new path to controller.
+[controller_server-1] [INFO] [1796404083.586848338] [controller_server]: Reached the goal!
+[controller_server-1] [INFO] [1796404083.588127144] [controller_server]: Optimizer reset
+[bt_navigator-6] [INFO] [1796404083.615923247] [bt_navigator]: Goal succeeded
+[behavior_server-5] [INFO] [1796404083.617318524] [behavior_server]: Running spin
+[behavior_server-5] [INFO] [1796404083.617398195] [behavior_server]: Turning 6.28 for spin behavior.
+[behavior_server-5] [INFO] [1796404090.617678786] [behavior_server]: spin completed successfully
+[bt_navigator-6] [INFO] [1796404100.013814573] [bt_navigator]: Begin navigating from current location (4.16, 5.19) to (5.61, 4.38)
+[controller_server-1] [INFO] [1796404100.035690936] [controller_server]: Received a goal, begin computing control effort.
+[controller_server-1] [INFO] [1796404101.085923560] [controller_server]: Passing new path to controller.
+[controller_server-1] [INFO] [1796404102.085923789] [controller_server]: Passing new path to controller.
+[controller_server-1] [INFO] [1796404103.135913708] [controller_server]: Passing new path to controller.
+[controller_server-1] [INFO] [1796404104.185902750] [controller_server]: Passing new path to controller.
+[controller_server-1] [INFO] [1796404105.185937250] [controller_server]: Passing new path to controller.
+[controller_server-1] [INFO] [1796404106.185940918] [controller_server]: Passing new path to controller.
+[controller_server-1] [INFO] [1796404106.636001902] [controller_server]: Reached the goal!
+[controller_server-1] [INFO] [1796404106.636949460] [controller_server]: Optimizer reset
+[bt_navigator-6] [INFO] [1796404106.664765589] [bt_navigator]: Goal succeeded
+[behavior_server-5] [INFO] [1796404106.666487929] [behavior_server]: Running spin
+[behavior_server-5] [INFO] [1796404106.666579162] [behavior_server]: Turning 6.28 for spin behavior.
+[behavior_server-5] [INFO] [1796404113.566933949] [behavior_server]: spin completed successfully
+[bt_navigator-6] [INFO] [1796404120.433173435] [bt_navigator]: Begin navigating from current location (5.54, 4.46) to (6.81, 4.28)
+[controller_server-1] [INFO] [1796404120.454549708] [controller_server]: Received a goal, begin computing control effort.
+[controller_server-1] [INFO] [1796404121.504871133] [controller_server]: Passing new path to controller.
+[controller_server-1] [INFO] [1796404122.504815766] [controller_server]: Passing new path to controller.
+[controller_server-1] [INFO] [1796404123.554839585] [controller_server]: Passing new path to controller.
+[controller_server-1] [INFO] [1796404124.555149101] [controller_server]: Passing new path to controller.
+[bt_navigator-6] [ERROR] [1796404125.145097880] [bt_navigator_navigate_to_pose_rclcpp_node]: Failed to get result for follow_path in node halt!
+[bt_navigator-6] [INFO] [1796404125.145333868] [bt_navigator]: [navigate_to_pose] [ActionServer] Client requested to cancel the goal. Cancelling.
+[bt_navigator-6] [INFO] [1796404125.145699511] [bt_navigator]: Goal canceled
+[controller_server-1] [INFO] [1796404125.154817792] [controller_server]: Cancellation was successful. Stopping the robot.
+[controller_server-1] [INFO] [1796404125.154875241] [controller_server]: [follow_path] [ActionServer] Client requested to cancel the goal. Cancelling.
+[controller_server-1] [INFO] [1796404125.157547340] [controller_server]: Optimizer reset
+[WARNING] [launch]: user interrupted with ctrl-c (SIGINT)
+[smoother_server-2] [INFO] [1796404126.464959231] [rclcpp]: signal_handler(SIGINT/SIGTERM)
+[smoother_server-2] [INFO] [1796404126.465104296] [smoother_server]: Running Nav2 LifecycleNode rcl preshutdown (smoother_server)
+[smoother_server-2] [INFO] [1796404126.465301901] [smoother_server]: Deactivating
+[smoother_server-2] [INFO] [1796404126.465354521] [smoother_server]: Destroying bond (smoother_server) to lifecycle manager.
+[waypoint_follower-7] [INFO] [1796404126.465003185] [rclcpp]: signal_handler(SIGINT/SIGTERM)
+[controller_server-1] [INFO] [1796404126.465004128] [rclcpp]: signal_handler(SIGINT/SIGTERM)
+[controller_server-1] [INFO] [1796404126.465110379] [controller_server]: Running Nav2 LifecycleNode rcl preshutdown (controller_server)
+[controller_server-1] [INFO] [1796404126.465312994] [controller_server]: Deactivating
+[controller_server-1] [INFO] [1796404126.465422391] [MPPIController]: Deactivated MPPI Controller: FollowPath
+[controller_server-1] [INFO] [1796404126.465502734] [local_costmap.local_costmap]: Deactivating
+[lifecycle_manager-11] [INFO] [1796404126.465036289] [rclcpp]: signal_handler(SIGINT/SIGTERM)
+[lifecycle_manager-11] [INFO] [1796404126.465839999] [lifecycle_manager_navigation]: Running Nav2 LifecycleManager rcl preshutdown (lifecycle_manager_navigation)
+[lifecycle_manager-11] [INFO] [1796404126.465942503] [lifecycle_manager_navigation]: [34m[1mTerminating bond timer...[0m[0m
+[opennav_docking-10] [INFO] [1796404126.465053100] [rclcpp]: signal_handler(SIGINT/SIGTERM)
+[opennav_docking-10] [INFO] [1796404126.465160083] [docking_server]: Running Nav2 LifecycleNode rcl preshutdown (docking_server)
+[opennav_docking-10] [INFO] [1796404126.465231368] [docking_server]: Deactivating docking_server
+[behavior_server-5] [INFO] [1796404126.465050646] [rclcpp]: signal_handler(SIGINT/SIGTERM)
+[behavior_server-5] [INFO] [1796404126.465120077] [behavior_server]: Running Nav2 LifecycleNode rcl preshutdown (behavior_server)
+[behavior_server-5] [INFO] [1796404126.465213334] [behavior_server]: Deactivating
+[behavior_server-5] [INFO] [1796404126.465349042] [behavior_server]: Destroying bond (behavior_server) to lifecycle manager.
+[bt_navigator-6] [INFO] [1796404126.465079070] [rclcpp]: signal_handler(SIGINT/SIGTERM)
+[bt_navigator-6] [INFO] [1796404126.465146438] [bt_navigator]: Running Nav2 LifecycleNode rcl preshutdown (bt_navigator)
+[bt_navigator-6] [INFO] [1796404126.465215319] [bt_navigator]: Deactivating
+[bt_navigator-6] [INFO] [1796404126.465293668] [bt_navigator]: Destroying bond (bt_navigator) to lifecycle manager.
+[planner_server-3] [INFO] [1796404126.465103574] [rclcpp]: signal_handler(SIGINT/SIGTERM)
+[planner_server-3] [INFO] [1796404126.465221257] [planner_server]: Running Nav2 LifecycleNode rcl preshutdown (planner_server)
+[planner_server-3] [INFO] [1796404126.465321107] [planner_server]: Deactivating
+[planner_server-3] [INFO] [1796404126.465386070] [global_costmap.global_costmap]: Deactivating
+[velocity_smoother-8] [INFO] [1796404126.465513051] [rclcpp]: signal_handler(SIGINT/SIGTERM)
+[velocity_smoother-8] [INFO] [1796404126.465676120] [velocity_smoother]: Running Nav2 LifecycleNode rcl preshutdown (velocity_smoother)
+[velocity_smoother-8] [INFO] [1796404126.465767935] [velocity_smoother]: Deactivating
+[velocity_smoother-8] [INFO] [1796404126.465809874] [velocity_smoother]: Destroying bond (velocity_smoother) to lifecycle manager.
+[waypoint_follower-7] [INFO] [1796404126.468607764] [waypoint_follower]: Running Nav2 LifecycleNode rcl preshutdown (waypoint_follower)
+[waypoint_follower-7] [INFO] [1796404126.468718123] [waypoint_follower]: Deactivating
+[waypoint_follower-7] [INFO] [1796404126.468758700] [waypoint_follower]: Destroying bond (waypoint_follower) to lifecycle manager.
+[route_server-4] [INFO] [1796404126.469905452] [rclcpp]: signal_handler(SIGINT/SIGTERM)
+[route_server-4] [INFO] [1796404126.470068932] [route_server]: Running Nav2 LifecycleNode rcl preshutdown (route_server)
+[route_server-4] [INFO] [1796404126.470137892] [route_server]: Deactivating
+[route_server-4] [INFO] [1796404126.470163341] [route_server]: Destroying bond (route_server) to lifecycle manager.
+[collision_monitor-9] [INFO] [1796404126.469992102] [rclcpp]: signal_handler(SIGINT/SIGTERM)
+[collision_monitor-9] [INFO] [1796404126.470148959] [collision_monitor]: Running Nav2 LifecycleNode rcl preshutdown (collision_monitor)
+[collision_monitor-9] [INFO] [1796404126.470231366] [collision_monitor]: Deactivating
+[collision_monitor-9] [INFO] [1796404126.470264659] [collision_monitor]: Destroying bond (collision_monitor) to lifecycle manager.
+[bt_navigator-6] [INFO] [1796404126.475738918] [bt_navigator]: Cleaning up
+[behavior_server-5] [INFO] [1796404126.475735502] [behavior_server]: Cleaning up
+[velocity_smoother-8] [INFO] [1796404126.476774162] [velocity_smoother]: Cleaning up
+[velocity_smoother-8] [INFO] [1796404126.476846359] [velocity_smoother]: Destroying bond (velocity_smoother) to lifecycle manager.
+[smoother_server-2] [INFO] [1796404126.477518565] [smoother_server]: Cleaning up
+[collision_monitor-9] [INFO] [1796404126.480621084] [collision_monitor]: Cleaning up
+[collision_monitor-9] [INFO] [1796404126.480689294] [collision_monitor]: [FootprintApproach]: Destroying Polygon
+[collision_monitor-9] [INFO] [1796404126.480776970] [collision_monitor]: [scan]: Destroying Scan
+[waypoint_follower-7] [INFO] [1796404126.480751573] [waypoint_follower]: Cleaning up
+[route_server-4] [INFO] [1796404126.480881799] [route_server]: Cleaning up
+[velocity_smoother-8] [INFO] [1796404126.487404464] [velocity_smoother]: Destroying
+[behavior_server-5] [INFO] [1796404126.489106213] [behavior_server]: Destroying bond (behavior_server) to lifecycle manager.
+[collision_monitor-9] [INFO] [1796404126.489799860] [collision_monitor]: Destroying bond (collision_monitor) to lifecycle manager.
+[opennav_docking-10] [INFO] [1796404126.494518682] [docking_server]: Destroying bond (docking_server) to lifecycle manager.
+[opennav_docking-10] [INFO] [1796404126.505126986] [docking_server]: Cleaning up docking_server
+[smoother_server-2] [INFO] [1796404126.506060889] [smoother_server]: Destroying bond (smoother_server) to lifecycle manager.
+[smoother_server-2] [INFO] [1796404126.519519141] [smoother_server]: Destroying
+[waypoint_follower-7] [INFO] [1796404126.524879911] [waypoint_follower]: Destroying bond (waypoint_follower) to lifecycle manager.
+[collision_monitor-9] [INFO] [1796404126.532747466] [collision_monitor]: Destroying
+[route_server-4] [INFO] [1796404126.534092489] [route_server]: Destroying bond (route_server) to lifecycle manager.
+[opennav_docking-10] [INFO] [1796404126.538359909] [docking_server]: Destroying bond (docking_server) to lifecycle manager.
+[waypoint_follower-7] [INFO] [1796404126.553906187] [waypoint_follower]: Destroying
+[opennav_docking-10] [INFO] [1796404126.564850991] [docking_server]: Destroying
+[route_server-4] [INFO] [1796404126.569883805] [route_server]: Destroying
+[controller_server-1] [INFO] [1796404126.601026422] [controller_server]: Destroying bond (controller_server) to lifecycle manager.
+[behavior_server-5] [INFO] [1796404126.616429072] [behavior_server]: Destroying
+[controller_server-1] [INFO] [1796404126.621484334] [controller_server]: Cleaning up
+[controller_server-1] [INFO] [1796404126.624650790] [MPPIController]: Cleaned up MPPI Controller: FollowPath
+[controller_server-1] [INFO] [1796404126.625175656] [local_costmap.local_costmap]: Cleaning up
+[INFO] [velocity_smoother-8]: process has finished cleanly [pid 5747]
+[controller_server-1] [INFO] [1796404126.686716378] [controller_server]: Destroying bond (controller_server) to lifecycle manager.
+[controller_server-1] [INFO] [1796404126.693770520] [local_costmap.local_costmap]: Destroying
+[lifecycle_manager-11] [INFO] [1796404126.695527014] [lifecycle_manager_navigation]: Destroying lifecycle_manager_navigation
+[INFO] [smoother_server-2]: process has finished cleanly [pid 5741]
+[INFO] [collision_monitor-9]: process has finished cleanly [pid 5748]
+[controller_server-1] [INFO] [1796404126.726938094] [controller_server]: Destroying
+[INFO] [waypoint_follower-7]: process has finished cleanly [pid 5746]
+[INFO] [opennav_docking-10]: process has finished cleanly [pid 5749]
+[INFO] [route_server-4]: process has finished cleanly [pid 5743]
+[INFO] [behavior_server-5]: process has finished cleanly [pid 5744]
+[bt_navigator-6] [INFO] [1796404126.769709077] [bt_navigator]: Completed Cleaning up
+[bt_navigator-6] [INFO] [1796404126.769779791] [bt_navigator]: Destroying bond (bt_navigator) to lifecycle manager.
+[bt_navigator-6] [INFO] [1796404126.774560773] [bt_navigator]: Destroying
+[INFO] [lifecycle_manager-11]: process has finished cleanly [pid 5750]
+[INFO] [controller_server-1]: process has finished cleanly [pid 5740]
+[INFO] [bt_navigator-6]: process has finished cleanly [pid 5745]
+[planner_server-3] [INFO] [1796404127.086565382] [planner_server]: Deactivating plugin GridBased of type NavfnPlanner
+[planner_server-3] [INFO] [1796404127.086623062] [planner_server]: Destroying bond (planner_server) to lifecycle manager.
+[planner_server-3] [INFO] [1796404127.096824986] [planner_server]: Cleaning up
+[planner_server-3] [INFO] [1796404127.108531243] [global_costmap.global_costmap]: Cleaning up
+[planner_server-3] [INFO] [1796404127.115435701] [planner_server]: Cleaning up plugin GridBased of type NavfnPlanner
+[planner_server-3] [INFO] [1796404127.115951850] [planner_server]: Destroying plugin GridBased of type NavfnPlanner
+[planner_server-3] [INFO] [1796404127.138506767] [planner_server]: Destroying bond (planner_server) to lifecycle manager.
+[planner_server-3] [INFO] [1796404127.145048391] [global_costmap.global_costmap]: Destroying
+[planner_server-3] [INFO] [1796404127.163500534] [planner_server]: Destroying
+[INFO] [planner_server-3]: process has finished cleanly [pid 5742]

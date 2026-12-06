@@ -1,0 +1,40 @@
+[INFO] [1796517025.593450957] [trial_logger]: t = 46.6 s, distance = 0.00 m, markers = 0
+[INFO] [1796517026.274767582] [trial_logger]: t = 47.0 s, distance = 0.00 m, markers = 0
+[INFO] [1796517027.692769333] [trial_logger]: t = 48.0 s, distance = 0.00 m, markers = 0
+[INFO] [1796517029.214917209] [trial_logger]: t = 49.0 s, distance = 0.00 m, markers = 0
+[INFO] [1796517030.610577126] [trial_logger]: t = 50.0 s, distance = 0.00 m, markers = 0
+[INFO] [1796517032.125848960] [trial_logger]: t = 51.0 s, distance = 0.00 m, markers = 0
+[INFO] [1796517033.461239211] [trial_logger]: t = 52.0 s, distance = 0.00 m, markers = 0
+[INFO] [1796517034.983679503] [trial_logger]: t = 53.0 s, distance = 0.00 m, markers = 0
+[INFO] [1796517036.347565545] [trial_logger]: t = 54.0 s, distance = 0.00 m, markers = 0
+[INFO] [1796517037.747854088] [trial_logger]: t = 55.0 s, distance = 0.00 m, markers = 0
+[INFO] [1796517039.258105005] [trial_logger]: t = 56.0 s, distance = 0.00 m, markers = 0
+[INFO] [1796517040.688022589] [trial_logger]: t = 57.0 s, distance = 0.00 m, markers = 0
+[INFO] [1796517042.046344298] [trial_logger]: t = 58.0 s, distance = 0.00 m, markers = 0
+[INFO] [1796517043.313791132] [trial_logger]: t = 59.0 s, distance = 0.00 m, markers = 0
+[INFO] [1796517044.690265799] [trial_logger]: t = 60.0 s, distance = 0.00 m, markers = 0
+[INFO] [1796517045.970931717] [trial_logger]: t = 61.0 s, distance = 0.00 m, markers = 0
+[INFO] [1796517047.232153134] [trial_logger]: t = 62.0 s, distance = 0.00 m, markers = 0
+[INFO] [1796517048.563521385] [trial_logger]: t = 63.0 s, distance = 0.00 m, markers = 0
+[INFO] [1796517049.828473218] [trial_logger]: t = 64.0 s, distance = 0.00 m, markers = 0
+Traceback (most recent call last):
+  File "/home/parallels/Downloads/robotics-mcl-layout2-fixed/robotics-assignment-main/evaluation/trial_logger.py", line 129, in <module>
+    main()
+  File "/home/parallels/Downloads/robotics-mcl-layout2-fixed/robotics-assignment-main/evaluation/trial_logger.py", line 123, in main
+    rclpy.spin_once(node, timeout_sec=0.5)
+  File "/opt/ros/jazzy/lib/python3.12/site-packages/rclpy/__init__.py", line 226, in spin_once
+    executor.spin_once(timeout_sec=timeout_sec)
+  File "/opt/ros/jazzy/lib/python3.12/site-packages/rclpy/executors.py", line 926, in spin_once
+    self._spin_once_impl(timeout_sec)
+  File "/opt/ros/jazzy/lib/python3.12/site-packages/rclpy/executors.py", line 907, in _spin_once_impl
+    handler, entity, node = self.wait_for_ready_callbacks(
+                            ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/opt/ros/jazzy/lib/python3.12/site-packages/rclpy/executors.py", line 877, in wait_for_ready_callbacks
+    return next(self._cb_iter)
+           ^^^^^^^^^^^^^^^^^^^
+  File "/opt/ros/jazzy/lib/python3.12/site-packages/rclpy/executors.py", line 740, in _wait_for_ready_callbacks
+    context_stack.enter_context(gc.handle)
+  File "/usr/lib/python3.12/contextlib.py", line 526, in enter_context
+    result = _enter(cm)
+             ^^^^^^^^^^
+KeyboardInterrupt

@@ -1,0 +1,1383 @@
+[INFO] [launch]: All log files can be found below /home/armand/.ros/log/2026-12-06-00-09-10-258935-DESKTOP-2VBNKEQ-44220
+[INFO] [launch]: Default logging verbosity is set to INFO
+[INFO] [gz-1]: process started with pid [44227]
+[INFO] [create-2]: process started with pid [44228]
+[INFO] [parameter_bridge-3]: process started with pid [44229]
+[INFO] [python3-4]: process started with pid [44230]
+[INFO] [static_transform_publisher-5]: process started with pid [44231]
+[INFO] [static_transform_publisher-6]: process started with pid [44232]
+[INFO] [python3-7]: process started with pid [44233]
+[INFO] [python3-8]: process started with pid [44234]
+[INFO] [python3-9]: process started with pid [44235]
+[static_transform_publisher-5] [INFO] [1796515750.468723393] [lidar_static_tf]: Spinning until stopped - publishing transform
+[static_transform_publisher-5] translation: ('0.000000', '0.000000', '0.290000')
+[static_transform_publisher-5] rotation: ('0.000000', '0.000000', '0.000000', '1.000000')
+[static_transform_publisher-5] from 'base_link' to 'junhui_robot/base_link/lidar'
+[static_transform_publisher-6] [INFO] [1796515750.469126721] [camera_static_tf]: Spinning until stopped - publishing transform
+[static_transform_publisher-6] translation: ('0.180000', '0.000000', '0.240000')
+[static_transform_publisher-6] rotation: ('-0.500000', '0.500000', '-0.500000', '0.500000')
+[static_transform_publisher-6] from 'base_link' to 'junhui_robot/base_link/rgbd_camera'
+[parameter_bridge-3] [INFO] [1796515750.507206190] [ros_gz_bridge]: Creating ROS->GZ Bridge: [/cmd_vel (geometry_msgs/msg/Twist) -> /cmd_vel (gz.msgs.Twist)] (Lazy 0)
+[parameter_bridge-3] [INFO] [1796515750.511449640] [ros_gz_bridge]: Creating GZ->ROS Bridge: [/odom (gz.msgs.Odometry) -> /odom (nav_msgs/msg/Odometry)] (Lazy 0)
+[parameter_bridge-3] [INFO] [1796515750.515391144] [ros_gz_bridge]: Creating GZ->ROS Bridge: [/tf (gz.msgs.Pose_V) -> /tf (tf2_msgs/msg/TFMessage)] (Lazy 0)
+[parameter_bridge-3] [INFO] [1796515750.520175498] [ros_gz_bridge]: Creating GZ->ROS Bridge: [/clock (gz.msgs.Clock) -> /clock (rosgraph_msgs/msg/Clock)] (Lazy 0)
+[parameter_bridge-3] [INFO] [1796515750.522305421] [ros_gz_bridge]: Creating GZ->ROS Bridge: [/scan (gz.msgs.LaserScan) -> /scan (sensor_msgs/msg/LaserScan)] (Lazy 0)
+[parameter_bridge-3] [INFO] [1796515750.525986571] [ros_gz_bridge]: Creating GZ->ROS Bridge: [/camera/image (gz.msgs.Image) -> /camera/image (sensor_msgs/msg/Image)] (Lazy 0)
+[parameter_bridge-3] [INFO] [1796515750.527132368] [ros_gz_bridge]: Creating GZ->ROS Bridge: [/camera/depth_image (gz.msgs.Image) -> /camera/depth_image (sensor_msgs/msg/Image)] (Lazy 0)
+[parameter_bridge-3] [INFO] [1796515750.527934926] [ros_gz_bridge]: Creating GZ->ROS Bridge: [/camera/camera_info (gz.msgs.CameraInfo) -> /camera/camera_info (sensor_msgs/msg/CameraInfo)] (Lazy 0)
+[parameter_bridge-3] [INFO] [1796515750.529334079] [ros_gz_bridge]: Creating GZ->ROS Bridge: [/joint_states (gz.msgs.Model) -> /joint_states (sensor_msgs/msg/JointState)] (Lazy 0)
+[python3-7] [INFO] [1796515751.303881573] [ground_truth_publisher]: Waiting for junhui_robot ground truth.
+[INFO] [ros2-10]: process started with pid [44410]
+[create-2] [INFO] [1796515751.416168965] [ros_gz_sim]: Entity creation successful.
+[INFO] [create-2]: process has finished cleanly [pid 44228]
+[python3-4] [INFO] [1796515751.882115566] [marker_detector]: Detector started. Waiting for camera data.
+[python3-9] [INFO] [1796515751.964916559] [localisation]: Particle filter: n_particles=500, seed=0, alphas=(0.05, 0.05, 0.05, 0.05)
+[python3-9] [INFO] [1796515751.966337608] [localisation]: (sigma_hit, z_hit, z_rand, z_max) = (0.15, 0.9, 0.1, 8.0), transform_tolerance=0.2
+[python3-9] [INFO] [1796515751.967686470] [localisation]: Initial pose: (0.0, 0.0, 0.0), sigma_xy=0.05, sigma_theta=0.03
+[python3-9] [INFO] [1796515752.020404576] [localisation]: Localisation node started
+[ros2-10] [INFO] [launch]: All log files can be found below /home/armand/.ros/log/2026-12-06-00-09-12-051366-DESKTOP-2VBNKEQ-44410
+[ros2-10] [INFO] [launch]: Default logging verbosity is set to INFO
+[ros2-10] [INFO] [async_slam_toolbox_node-1]: process started with pid [44457]
+[ros2-10] [async_slam_toolbox_node-1] [INFO] [1796515752.451192131] [slam_toolbox]: Node using stack size 40000000
+[INFO] [ros2-11]: process started with pid [44522]
+[python3-9] [INFO] [1796515753.684406345] [localisation]: Waiting for '/map'
+[ros2-11] [INFO] [launch]: All log files can be found below /home/armand/.ros/log/2026-12-06-00-09-13-881851-DESKTOP-2VBNKEQ-44522
+[ros2-11] [INFO] [launch]: Default logging verbosity is set to INFO
+[python3-9] [INFO] [1796515753.985274478] [localisation]: Waiting for '/map'
+[python3-9] [INFO] [1796515753.995849220] [localisation]: Waiting for '/map'
+[python3-9] [INFO] [1796515754.096205518] [localisation]: Waiting for '/map'
+[python3-7] [INFO] [1796515754.169246209] [ground_truth_publisher]: Publishing /evaluation/ground_truth_pose in world frame.
+[python3-9] [INFO] [1796515754.194108849] [localisation]: Waiting for '/map'
+[ros2-11] [INFO] [controller_server-1]: process started with pid [44551]
+[ros2-11] [INFO] [smoother_server-2]: process started with pid [44552]
+[ros2-11] [INFO] [planner_server-3]: process started with pid [44553]
+[ros2-11] [INFO] [route_server-4]: process started with pid [44554]
+[ros2-11] [INFO] [behavior_server-5]: process started with pid [44555]
+[ros2-11] [INFO] [bt_navigator-6]: process started with pid [44556]
+[ros2-11] [INFO] [waypoint_follower-7]: process started with pid [44557]
+[ros2-11] [INFO] [velocity_smoother-8]: process started with pid [44558]
+[ros2-11] [INFO] [collision_monitor-9]: process started with pid [44559]
+[ros2-11] [INFO] [opennav_docking-10]: process started with pid [44560]
+[ros2-11] [INFO] [lifecycle_manager-11]: process started with pid [44561]
+[python3-9] [INFO] [1796515754.319858997] [localisation]: Waiting for '/map'
+[ros2-11] [behavior_server-5] [INFO] [1796515754.364742026] [behavior_server]: 
+[ros2-11] [behavior_server-5] 	behavior_server lifecycle node launched. 
+[ros2-11] [behavior_server-5] 	Waiting on external lifecycle transitions to activate
+[ros2-11] [behavior_server-5] 	See https://design.ros2.org/articles/node_lifecycle.html for more information.
+[ros2-11] [planner_server-3] [INFO] [1796515754.395911260] [planner_server]: 
+[ros2-11] [planner_server-3] 	planner_server lifecycle node launched. 
+[ros2-11] [planner_server-3] 	Waiting on external lifecycle transitions to activate
+[ros2-11] [planner_server-3] 	See https://design.ros2.org/articles/node_lifecycle.html for more information.
+[ros2-11] [planner_server-3] [INFO] [1796515754.399961750] [planner_server]: Creating
+[ros2-11] [route_server-4] [INFO] [1796515754.415090697] [route_server]: 
+[ros2-11] [route_server-4] 	route_server lifecycle node launched. 
+[ros2-11] [route_server-4] 	Waiting on external lifecycle transitions to activate
+[ros2-11] [route_server-4] 	See https://design.ros2.org/articles/node_lifecycle.html for more information.
+[ros2-11] [waypoint_follower-7] [INFO] [1796515754.416202202] [waypoint_follower]: 
+[ros2-11] [waypoint_follower-7] 	waypoint_follower lifecycle node launched. 
+[ros2-11] [waypoint_follower-7] 	Waiting on external lifecycle transitions to activate
+[ros2-11] [waypoint_follower-7] 	See https://design.ros2.org/articles/node_lifecycle.html for more information.
+[ros2-11] [waypoint_follower-7] [INFO] [1796515754.417001962] [waypoint_follower]: Creating
+[ros2-11] [smoother_server-2] [INFO] [1796515754.434257036] [smoother_server]: 
+[ros2-11] [smoother_server-2] 	smoother_server lifecycle node launched. 
+[ros2-11] [smoother_server-2] 	Waiting on external lifecycle transitions to activate
+[ros2-11] [smoother_server-2] 	See https://design.ros2.org/articles/node_lifecycle.html for more information.
+[ros2-11] [smoother_server-2] [INFO] [1796515754.436892673] [smoother_server]: Creating smoother server
+[python3-9] [INFO] [1796515754.455090382] [localisation]: Waiting for '/map'
+[python3-9] [INFO] [1796515754.550697216] [localisation]: Waiting for '/map'
+[python3-9] [INFO] [1796515754.663364158] [localisation]: Waiting for '/map'
+[python3-9] [INFO] [1796515754.760094095] [localisation]: Waiting for '/map'
+[python3-9] [INFO] [1796515754.882819333] [localisation]: Waiting for '/map'
+[ros2-10] [async_slam_toolbox_node-1] [INFO] [1796515754.907002126] [slam_toolbox]: Configuring
+[ros2-10] [async_slam_toolbox_node-1] [INFO] [1796515754.921018513] [slam_toolbox]: Using solver plugin solver_plugins::CeresSolver
+[ros2-10] [async_slam_toolbox_node-1] [INFO] [1796515754.921515689] [slam_toolbox]: CeresSolver: Using SCHUR_JACOBI preconditioner.
+[ros2-10] [INFO] [launch.user]: [LifecycleLaunch] Slamtoolbox node is activating.
+[ros2-10] [async_slam_toolbox_node-1] [INFO] [1796515754.982498097] [slam_toolbox]: Activating
+[python3-9] [INFO] [1796515755.000349038] [localisation]: Waiting for '/map'
+[ros2-10] [async_slam_toolbox_node-1] Info: clipped range threshold to be within minimum and maximum range!
+[python3-9] [INFO] [1796515755.104509132] [localisation]: Waiting for '/map'
+[ros2-10] [async_slam_toolbox_node-1] Registering sensor: [Custom Described Lidar]
+[python3-9] [INFO] [1796515755.473004392] [localisation]: Waiting for '/map'
+[ros2-11] [lifecycle_manager-11] [INFO] [1796515755.475902598] [lifecycle_manager_navigation]: Creating
+[ros2-11] [lifecycle_manager-11] [INFO] [1796515755.497408884] [lifecycle_manager_navigation]: [34m[1mCreating and initializing lifecycle service clients[0m[0m
+[ros2-11] [planner_server-3] [INFO] [1796515755.506728102] [global_costmap.global_costmap]: 
+[ros2-11] [planner_server-3] 	global_costmap lifecycle node launched. 
+[ros2-11] [planner_server-3] 	Waiting on external lifecycle transitions to activate
+[ros2-11] [planner_server-3] 	See https://design.ros2.org/articles/node_lifecycle.html for more information.
+[ros2-11] [planner_server-3] [INFO] [1796515755.508323312] [global_costmap.global_costmap]: Creating Costmap
+[ros2-11] [opennav_docking-10] [INFO] [1796515755.551713150] [docking_server]: 
+[ros2-11] [opennav_docking-10] 	docking_server lifecycle node launched. 
+[ros2-11] [opennav_docking-10] 	Waiting on external lifecycle transitions to activate
+[ros2-11] [opennav_docking-10] 	See https://design.ros2.org/articles/node_lifecycle.html for more information.
+[ros2-11] [opennav_docking-10] [INFO] [1796515755.551911098] [docking_server]: Creating docking_server
+[ros2-11] [controller_server-1] [INFO] [1796515755.553551789] [controller_server]: 
+[ros2-11] [controller_server-1] 	controller_server lifecycle node launched. 
+[ros2-11] [controller_server-1] 	Waiting on external lifecycle transitions to activate
+[ros2-11] [controller_server-1] 	See https://design.ros2.org/articles/node_lifecycle.html for more information.
+[ros2-11] [velocity_smoother-8] [INFO] [1796515755.560587583] [velocity_smoother]: 
+[ros2-11] [velocity_smoother-8] 	velocity_smoother lifecycle node launched. 
+[ros2-11] [velocity_smoother-8] 	Waiting on external lifecycle transitions to activate
+[ros2-11] [velocity_smoother-8] 	See https://design.ros2.org/articles/node_lifecycle.html for more information.
+[ros2-11] [controller_server-1] [INFO] [1796515755.565497733] [controller_server]: Creating controller server
+[python3-9] [INFO] [1796515755.575179489] [localisation]: Waiting for '/map'
+[ros2-11] [controller_server-1] [INFO] [1796515755.623876977] [local_costmap.local_costmap]: 
+[ros2-11] [controller_server-1] 	local_costmap lifecycle node launched. 
+[ros2-11] [controller_server-1] 	Waiting on external lifecycle transitions to activate
+[ros2-11] [controller_server-1] 	See https://design.ros2.org/articles/node_lifecycle.html for more information.
+[ros2-11] [controller_server-1] [INFO] [1796515755.625641285] [local_costmap.local_costmap]: Creating Costmap
+[python3-9] [INFO] [1796515755.686529750] [localisation]: Waiting for '/map'
+[python3-9] [INFO] [1796515755.795558143] [localisation]: Waiting for '/map'
+[ros2-11] [bt_navigator-6] [INFO] [1796515755.837110921] [bt_navigator]: 
+[ros2-11] [bt_navigator-6] 	bt_navigator lifecycle node launched. 
+[ros2-11] [bt_navigator-6] 	Waiting on external lifecycle transitions to activate
+[ros2-11] [bt_navigator-6] 	See https://design.ros2.org/articles/node_lifecycle.html for more information.
+[ros2-11] [bt_navigator-6] [INFO] [1796515755.839174790] [bt_navigator]: Creating
+[ros2-11] [collision_monitor-9] [INFO] [1796515755.845568087] [collision_monitor]: 
+[ros2-11] [collision_monitor-9] 	collision_monitor lifecycle node launched. 
+[ros2-11] [collision_monitor-9] 	Waiting on external lifecycle transitions to activate
+[ros2-11] [collision_monitor-9] 	See https://design.ros2.org/articles/node_lifecycle.html for more information.
+[python3-9] [INFO] [1796515755.951865578] [localisation]: Waiting for '/map'
+[python3-9] [INFO] [1796515756.053378588] [localisation]: Waiting for '/map'
+[python3-9] [INFO] [1796515756.169485400] [localisation]: Waiting for '/map'
+[python3-9] [INFO] [1796515756.271361205] [localisation]: Waiting for '/map'
+[python3-9] [INFO] [1796515756.377716729] [localisation]: Waiting for '/map'
+[python3-9] [INFO] [1796515756.493709748] [localisation]: Waiting for '/map'
+[python3-9] [INFO] [1796515756.606635760] [localisation]: Waiting for '/map'
+[python3-9] [INFO] [1796515756.708083092] [localisation]: Waiting for '/map'
+[python3-9] [INFO] [1796515756.821620365] [localisation]: Waiting for '/map'
+[python3-9] [INFO] [1796515756.924444411] [localisation]: Waiting for '/map'
+[ros2-11] [lifecycle_manager-11] [INFO] [1796515756.953650678] [lifecycle_manager_navigation]: [34m[1mStarting managed nodes bringup...[0m[0m
+[ros2-11] [lifecycle_manager-11] [INFO] [1796515756.953757071] [lifecycle_manager_navigation]: [34m[1mConfiguring controller_server[0m[0m
+[ros2-11] [controller_server-1] [INFO] [1796515756.954505124] [controller_server]: Configuring controller interface
+[ros2-11] [controller_server-1] [INFO] [1796515756.954601618] [controller_server]: getting progress checker plugins..
+[ros2-11] [controller_server-1] [INFO] [1796515756.955556658] [controller_server]: getting goal checker plugins..
+[ros2-11] [controller_server-1] [INFO] [1796515756.957069563] [controller_server]: Controller frequency set to 20.0000Hz
+[ros2-11] [controller_server-1] [INFO] [1796515756.957211754] [local_costmap.local_costmap]: Configuring
+[ros2-11] [controller_server-1] [INFO] [1796515756.999981169] [local_costmap.local_costmap]: Using plugin "voxel_layer"
+[ros2-11] [controller_server-1] [INFO] [1796515757.015317111] [local_costmap.local_costmap]: Subscribed to Topics: scan
+[python3-9] [INFO] [1796515757.033533074] [localisation]: Waiting for '/map'
+[ros2-11] [controller_server-1] [INFO] [1796515757.085626622] [local_costmap.local_costmap]: Initialized plugin "voxel_layer"
+[ros2-11] [controller_server-1] [INFO] [1796515757.085798912] [local_costmap.local_costmap]: Using plugin "inflation_layer"
+[ros2-11] [controller_server-1] [INFO] [1796515757.087114930] [local_costmap.local_costmap]: Initialized plugin "inflation_layer"
+[python3-9] [INFO] [1796515757.147831439] [localisation]: Waiting for '/map'
+[ros2-11] [controller_server-1] [INFO] [1796515757.162655514] [controller_server]: Created progress_checker : progress_checker of type nav2_controller::SimpleProgressChecker
+[ros2-11] [controller_server-1] [INFO] [1796515757.163494062] [controller_server]: Controller Server has progress_checker  progress checkers available.
+[ros2-11] [controller_server-1] [INFO] [1796515757.164512098] [controller_server]: Created goal checker : general_goal_checker of type nav2_controller::SimpleGoalChecker
+[ros2-11] [controller_server-1] [INFO] [1796515757.165771320] [controller_server]: Controller Server has general_goal_checker  goal checkers available.
+[ros2-11] [controller_server-1] [INFO] [1796515757.168463751] [controller_server]: Created controller : FollowPath of type nav2_mppi_controller::MPPIController
+[ros2-11] [controller_server-1] [INFO] [1796515757.176839529] [controller_server]: Controller period is equal to model dt. Control sequence shifting is ON
+[ros2-11] [controller_server-1] [INFO] [1796515757.180605894] [controller_server]: ConstraintCritic instantiated with 1 power and 4.000000 weight.
+[ros2-11] [controller_server-1] [INFO] [1796515757.180673489] [controller_server]: Critic loaded : mppi::critics::ConstraintCritic
+[ros2-11] [controller_server-1] [INFO] [1796515757.184624543] [controller_server]: InflationCostCritic instantiated with 1 power and 300.000000 / 0.015000 weights. Critic will collision check based on circular cost.
+[ros2-11] [controller_server-1] [INFO] [1796515757.184748335] [controller_server]: Critic loaded : mppi::critics::CostCritic
+[ros2-11] [controller_server-1] [INFO] [1796515757.187353172] [controller_server]: GoalCritic instantiated with 1 power and 5.000000 weight.
+[ros2-11] [controller_server-1] [INFO] [1796515757.187409569] [controller_server]: Critic loaded : mppi::critics::GoalCritic
+[ros2-11] [controller_server-1] [INFO] [1796515757.188083227] [controller_server]: GoalAngleCritic instantiated with 1 power, 3.000000 weight, 0.500000 angular threshold and symmetric_yaw_tolerance disabled
+[ros2-11] [controller_server-1] [INFO] [1796515757.188122924] [controller_server]: Critic loaded : mppi::critics::GoalAngleCritic
+[ros2-11] [controller_server-1] [INFO] [1796515757.189268653] [controller_server]: ReferenceTrajectoryCritic instantiated with 1 power and 14.000000 weight
+[ros2-11] [controller_server-1] [INFO] [1796515757.189305250] [controller_server]: Critic loaded : mppi::critics::PathAlignCritic
+[ros2-11] [controller_server-1] [INFO] [1796515757.191556710] [controller_server]: Critic loaded : mppi::critics::PathFollowCritic
+[ros2-11] [controller_server-1] [INFO] [1796515757.193260704] [controller_server]: PathAngleCritic instantiated with 1 power and 2.000000 weight. Mode set to: Forward Preference
+[ros2-11] [controller_server-1] [INFO] [1796515757.193743473] [controller_server]: Critic loaded : mppi::critics::PathAngleCritic
+[ros2-11] [controller_server-1] [INFO] [1796515757.194352835] [controller_server]: PreferForwardCritic instantiated with 1 power and 5.000000 weight.
+[ros2-11] [controller_server-1] [INFO] [1796515757.194381934] [controller_server]: Critic loaded : mppi::critics::PreferForwardCritic
+[ros2-11] [controller_server-1] [INFO] [1796515757.198675966] [controller_server]: Optimizer reset
+[ros2-11] [controller_server-1] [INFO] [1796515757.210627319] [MPPIController]: Configured MPPI Controller: FollowPath
+[ros2-11] [controller_server-1] [INFO] [1796515757.210738213] [controller_server]: Controller Server has FollowPath  controllers available.
+[ros2-11] [lifecycle_manager-11] [INFO] [1796515757.240095380] [lifecycle_manager_navigation]: [34m[1mConfiguring smoother_server[0m[0m
+[ros2-11] [smoother_server-2] [INFO] [1796515757.240533553] [smoother_server]: Configuring smoother server
+[python3-9] [INFO] [1796515757.262353391] [localisation]: Waiting for '/map'
+[ros2-11] [smoother_server-2] [INFO] [1796515757.279740705] [smoother_server]: Created smoother : simple_smoother of type nav2_smoother::SimpleSmoother
+[ros2-11] [smoother_server-2] [INFO] [1796515757.282872510] [smoother_server]: Smoother Server has simple_smoother  smoothers available.
+[ros2-11] [lifecycle_manager-11] [INFO] [1796515757.317694536] [lifecycle_manager_navigation]: [34m[1mConfiguring planner_server[0m[0m
+[ros2-11] [planner_server-3] [INFO] [1796515757.318317797] [planner_server]: Configuring
+[ros2-11] [planner_server-3] [INFO] [1796515757.318355395] [global_costmap.global_costmap]: Configuring
+[ros2-11] [planner_server-3] [INFO] [1796515757.356028843] [global_costmap.global_costmap]: Using plugin "static_layer"
+[ros2-11] [planner_server-3] [INFO] [1796515757.363104101] [global_costmap.global_costmap]: Subscribing to the map topic (/map) with transient local durability
+[ros2-11] [planner_server-3] [INFO] [1796515757.369559198] [global_costmap.global_costmap]: Initialized plugin "static_layer"
+[ros2-11] [planner_server-3] [INFO] [1796515757.369642493] [global_costmap.global_costmap]: Using plugin "obstacle_layer"
+[ros2-11] [planner_server-3] [INFO] [1796515757.373323063] [global_costmap.global_costmap]: Subscribed to Topics: scan
+[ros2-11] [planner_server-3] [INFO] [1796515757.385300216] [global_costmap.global_costmap]: Initialized plugin "obstacle_layer"
+[ros2-11] [planner_server-3] [INFO] [1796515757.385381711] [global_costmap.global_costmap]: Using plugin "inflation_layer"
+[ros2-11] [planner_server-3] [INFO] [1796515757.387922652] [global_costmap.global_costmap]: Initialized plugin "inflation_layer"
+[python3-9] [INFO] [1796515757.392780849] [localisation]: Waiting for '/map'
+[ros2-11] [planner_server-3] [INFO] [1796515757.489132034] [planner_server]: Created global planner plugin GridBased of type nav2_navfn_planner::NavfnPlanner
+[ros2-11] [planner_server-3] [INFO] [1796515757.489230928] [planner_server]: Configuring plugin GridBased of type NavfnPlanner
+[ros2-11] [planner_server-3] [INFO] [1796515757.490720735] [planner_server]: Planner Server has GridBased  planners available.
+[python3-9] [INFO] [1796515757.500819105] [localisation]: Waiting for '/map'
+[ros2-11] [lifecycle_manager-11] [INFO] [1796515757.528067604] [lifecycle_manager_navigation]: [34m[1mConfiguring route_server[0m[0m
+[ros2-11] [route_server-4] [INFO] [1796515757.528638668] [route_server]: Configuring
+[python3-9] [INFO] [1796515757.604210251] [localisation]: Waiting for '/map'
+[ros2-11] [route_server-4] [INFO] [1796515757.624333894] [route_server]: Created GraphFileLoader GeoJsonGraphFileLoader of type nav2_route::GeoJsonGraphFileLoader
+[ros2-11] [route_server-4] [INFO] [1796515757.624404390] [route_server]: Configuring geojson graph file loader
+[ros2-11] [route_server-4] [INFO] [1796515757.624415489] [route_server]: No graph file provided to load yet.
+[ros2-11] [route_server-4] [INFO] [1796515757.630931283] [route_server]: Created edge cost function plugin DistanceScorer of type nav2_route::DistanceScorer
+[ros2-11] [route_server-4] [INFO] [1796515757.630984179] [route_server]: Configuring distance scorer.
+[ros2-11] [route_server-4] [INFO] [1796515757.631805428] [route_server]: Created edge cost function plugin CostmapScorer of type nav2_route::CostmapScorer
+[ros2-11] [route_server-4] [INFO] [1796515757.631937820] [route_server]: Configuring costmap scorer.
+[ros2-11] [route_server-4] [INFO] [1796515757.637553169] [route_server]: Created route operation AdjustSpeedLimit of type nav2_route::AdjustSpeedLimit
+[ros2-11] [route_server-4] [INFO] [1796515757.637615565] [route_server]: Configuring Adjust speed limit operation.
+[ros2-11] [route_server-4] [INFO] [1796515757.642534058] [route_server]: Created route operation ReroutingService of type nav2_route::ReroutingService
+[ros2-11] [route_server-4] [INFO] [1796515757.642584455] [route_server]: Configuring Rerouting service operation.
+[ros2-11] [route_server-4] [INFO] [1796515757.647109573] [route_server]: Created route operation CollisionMonitor of type nav2_route::CollisionMonitor
+[ros2-11] [route_server-4] [INFO] [1796515757.647353257] [route_server]: Using costmap topic: local_costmap/costmap_raw instead of server costmap topic: global_costmap/costmap_raw for CollisionMonitor.
+[ros2-11] [lifecycle_manager-11] [INFO] [1796515757.670769296] [lifecycle_manager_navigation]: [34m[1mConfiguring behavior_server[0m[0m
+[ros2-11] [behavior_server-5] [INFO] [1796515757.673224542] [behavior_server]: Configuring
+[ros2-11] [behavior_server-5] [INFO] [1796515757.695370560] [behavior_server]: Creating behavior plugin spin of type nav2_behaviors::Spin
+[ros2-11] [behavior_server-5] [INFO] [1796515757.697002458] [behavior_server]: Creating behavior plugin backup of type nav2_behaviors::BackUp
+[ros2-11] [behavior_server-5] [INFO] [1796515757.698737450] [behavior_server]: Creating behavior plugin drive_on_heading of type nav2_behaviors::DriveOnHeading
+[ros2-11] [behavior_server-5] [INFO] [1796515757.700473841] [behavior_server]: Creating behavior plugin assisted_teleop of type nav2_behaviors::AssistedTeleop
+[ros2-11] [behavior_server-5] [INFO] [1796515757.705413333] [behavior_server]: Creating behavior plugin wait of type nav2_behaviors::Wait
+[python3-9] [INFO] [1796515757.713509428] [localisation]: Waiting for '/map'
+[ros2-11] [behavior_server-5] [INFO] [1796515757.735106380] [behavior_server]: Configuring spin
+[ros2-11] [behavior_server-5] [INFO] [1796515757.767383465] [behavior_server]: Configuring backup
+[ros2-11] [behavior_server-5] [INFO] [1796515757.791996928] [behavior_server]: Configuring drive_on_heading
+[ros2-11] [behavior_server-5] [INFO] [1796515757.819431116] [behavior_server]: Configuring assisted_teleop
+[python3-9] [INFO] [1796515757.828478451] [localisation]: Waiting for '/map'
+[ros2-11] [behavior_server-5] [INFO] [1796515757.844865228] [behavior_server]: Configuring wait
+[ros2-11] [lifecycle_manager-11] [INFO] [1796515757.862307039] [lifecycle_manager_navigation]: [34m[1mConfiguring velocity_smoother[0m[0m
+[ros2-11] [velocity_smoother-8] [INFO] [1796515757.862790509] [velocity_smoother]: Configuring velocity smoother
+[ros2-11] [lifecycle_manager-11] [INFO] [1796515757.880650294] [lifecycle_manager_navigation]: [34m[1mConfiguring collision_monitor[0m[0m
+[ros2-11] [collision_monitor-9] [INFO] [1796515757.881515840] [collision_monitor]: Configuring
+[ros2-11] [collision_monitor-9] [INFO] [1796515757.904895181] [collision_monitor]: [scan]: Creating Scan
+[ros2-11] [collision_monitor-9] [INFO] [1796515757.914234898] [collision_monitor]: [FootprintApproach]: Creating Polygon
+[ros2-11] [collision_monitor-9] [INFO] [1796515757.914522980] [collision_monitor]: [FootprintApproach]: Polygon points are not defined. Using dynamic subscription instead.
+[ros2-11] [collision_monitor-9] [INFO] [1796515757.916267871] [collision_monitor]: [FootprintApproach]: Making footprint subscriber on /local_costmap/published_footprint topic
+[python3-9] [INFO] [1796515757.947235738] [localisation]: Waiting for '/map'
+[ros2-11] [lifecycle_manager-11] [INFO] [1796515757.961563743] [lifecycle_manager_navigation]: [34m[1mConfiguring bt_navigator[0m[0m
+[ros2-11] [bt_navigator-6] [INFO] [1796515757.962213903] [bt_navigator]: Configuring
+[ros2-11] [bt_navigator-6] [INFO] [1796515757.993344959] [bt_navigator]: Creating navigator id navigate_to_pose of type nav2_bt_navigator::NavigateToPoseNavigator
+[python3-9] [INFO] [1796515758.060908662] [localisation]: Waiting for '/map'
+[python3-9] [INFO] [1796515758.163127817] [localisation]: Waiting for '/map'
+[ros2-11] [bt_navigator-6] [INFO] [1796515758.237385707] [bt_navigator]: Creating navigator id navigate_through_poses of type nav2_bt_navigator::NavigateThroughPosesNavigator
+[python3-9] [INFO] [1796515758.277810997] [localisation]: Waiting for '/map'
+[ros2-11] [lifecycle_manager-11] [INFO] [1796515758.320849226] [lifecycle_manager_navigation]: [34m[1mConfiguring waypoint_follower[0m[0m
+[ros2-11] [waypoint_follower-7] [INFO] [1796515758.321374893] [waypoint_follower]: Configuring
+[python3-9] [INFO] [1796515758.388992095] [localisation]: Waiting for '/map'
+[ros2-11] [waypoint_follower-7] [INFO] [1796515758.428385950] [waypoint_follower]: Created waypoint_task_executor : wait_at_waypoint of type nav2_waypoint_follower::WaitAtWaypoint
+[ros2-11] [lifecycle_manager-11] [INFO] [1796515758.430359427] [lifecycle_manager_navigation]: [34m[1mConfiguring docking_server[0m[0m
+[ros2-11] [opennav_docking-10] [INFO] [1796515758.430893194] [docking_server]: Configuring docking_server
+[ros2-11] [opennav_docking-10] [INFO] [1796515758.430943391] [docking_server]: Controller frequency set to 50.0000Hz
+[python3-9] [INFO] [1796515758.501157233] [localisation]: Waiting for '/map'
+[ros2-11] [opennav_docking-10] [INFO] [1796515758.541061455] [docking_server]: Created charging dock plugin simple_charging_dock of type opennav_docking::SimpleChargingDock
+[ros2-11] [opennav_docking-10] [WARN] [1796515758.555735844] [docking_server]: Dock database filepath nor dock parameters set. Docking actions can only be executed specifying the dock pose via the action request. Or update the dock database via the reload_database service.
+[ros2-11] [opennav_docking-10] [INFO] [1796515758.555788441] [docking_server]: Docking Server has 1 dock types and 0 dock instances available.
+[ros2-11] [lifecycle_manager-11] [INFO] [1796515758.563285476] [lifecycle_manager_navigation]: [34m[1mActivating controller_server[0m[0m
+[ros2-11] [controller_server-1] [INFO] [1796515758.565115662] [controller_server]: Activating
+[ros2-11] [controller_server-1] [INFO] [1796515758.565210556] [local_costmap.local_costmap]: Activating
+[ros2-11] [controller_server-1] [INFO] [1796515758.565259753] [local_costmap.local_costmap]: Checking transform
+[ros2-11] [controller_server-1] [INFO] [1796515758.565520137] [local_costmap.local_costmap]: start
+[python3-9] [INFO] [1796515758.603818560] [localisation]: Waiting for '/map'
+[python3-9] [INFO] [1796515758.707846402] [localisation]: Waiting for '/map'
+[ros2-11] [controller_server-1] [WARN] [1796515758.770315824] [controller_server]: Parameter controller_server.verbose not found
+[ros2-11] [controller_server-1] [INFO] [1796515758.773400032] [controller_server]: Optimizer reset
+[ros2-11] [controller_server-1] [INFO] [1796515758.774164485] [MPPIController]: Activated MPPI Controller: FollowPath
+[ros2-11] [controller_server-1] [INFO] [1796515758.774567660] [controller_server]: Creating bond (controller_server) to lifecycle manager.
+[python3-9] [INFO] [1796515758.817154416] [localisation]: Waiting for '/map'
+[ros2-11] [lifecycle_manager-11] [INFO] [1796515758.890545760] [lifecycle_manager_navigation]: Server controller_server connected with bond.
+[ros2-11] [lifecycle_manager-11] [INFO] [1796515758.890637154] [lifecycle_manager_navigation]: [34m[1mActivating smoother_server[0m[0m
+[ros2-11] [smoother_server-2] [INFO] [1796515758.891158922] [smoother_server]: Activating
+[ros2-11] [smoother_server-2] [INFO] [1796515758.891209419] [smoother_server]: Creating bond (smoother_server) to lifecycle manager.
+[python3-9] [INFO] [1796515758.930196599] [localisation]: Waiting for '/map'
+[ros2-11] [lifecycle_manager-11] [INFO] [1796515759.009847157] [lifecycle_manager_navigation]: Server smoother_server connected with bond.
+[ros2-11] [lifecycle_manager-11] [INFO] [1796515759.009928552] [lifecycle_manager_navigation]: [34m[1mActivating planner_server[0m[0m
+[ros2-11] [planner_server-3] [INFO] [1796515759.010466019] [planner_server]: Activating
+[ros2-11] [planner_server-3] [INFO] [1796515759.010522215] [global_costmap.global_costmap]: Activating
+[ros2-11] [planner_server-3] [INFO] [1796515759.010541714] [global_costmap.global_costmap]: Checking transform
+[ros2-11] [planner_server-3] [INFO] [1796515759.010602110] [global_costmap.global_costmap]: Timed out waiting for transform from base_link to map to become available, tf error: Invalid frame ID "map" passed to canTransform argument target_frame - frame does not exist
+[python3-9] [INFO] [1796515759.031438624] [localisation]: Waiting for '/map'
+[python3-9] [INFO] [1796515759.142525166] [localisation]: Waiting for '/map'
+[python3-9] [INFO] [1796515759.248793506] [localisation]: Waiting for '/map'
+[python3-9] [INFO] [1796515759.352091229] [localisation]: Waiting for '/map'
+[python3-9] [INFO] [1796515759.462084339] [localisation]: Waiting for '/map'
+[ros2-11] [planner_server-3] [INFO] [1796515759.510702038] [global_costmap.global_costmap]: Timed out waiting for transform from base_link to map to become available, tf error: Invalid frame ID "map" passed to canTransform argument target_frame - frame does not exist
+[python3-9] [INFO] [1796515759.566306005] [localisation]: Waiting for '/map'
+[python3-9] [INFO] [1796515759.678280093] [localisation]: Waiting for '/map'
+[python3-9] [INFO] [1796515759.789710414] [localisation]: Waiting for '/map'
+[python3-9] [INFO] [1796515759.916560783] [localisation]: Waiting for '/map'
+[ros2-11] [planner_server-3] [INFO] [1796515760.010762471] [global_costmap.global_costmap]: Timed out waiting for transform from base_link to map to become available, tf error: Invalid frame ID "map" passed to canTransform argument target_frame - frame does not exist
+[ros2-11] [planner_server-3] [INFO] [1796515760.011424130] [global_costmap.global_costmap]: StaticLayer: Resizing costmap to 173 X 161 at 0.050000 m/pix
+[python3-9] [INFO] [1796515760.016622211] [localisation]: Map updated: 173 x 161 cells, resolution 0.05000000074505806 m, origin (-1.5339964644923716, -1.523983690206254)
+[python3-9] [INFO] [1796515760.027945416] [localisation]: Particles initialised in unoccupied cells
+[ros2-11] [planner_server-3] [INFO] [1796515760.511299244] [global_costmap.global_costmap]: start
+[ros2-11] [planner_server-3] [INFO] [1796515761.518580686] [planner_server]: Activating plugin GridBased of type NavfnPlanner
+[ros2-11] [planner_server-3] [INFO] [1796515761.527332752] [planner_server]: Creating bond (planner_server) to lifecycle manager.
+[ros2-11] [lifecycle_manager-11] [INFO] [1796515761.646815258] [lifecycle_manager_navigation]: Server planner_server connected with bond.
+[ros2-11] [lifecycle_manager-11] [INFO] [1796515761.646922652] [lifecycle_manager_navigation]: [34m[1mActivating route_server[0m[0m
+[ros2-11] [route_server-4] [INFO] [1796515761.647857295] [route_server]: Activating
+[ros2-11] [route_server-4] [INFO] [1796515761.648136078] [route_server]: Creating bond (route_server) to lifecycle manager.
+[ros2-11] [lifecycle_manager-11] [INFO] [1796515761.768457633] [lifecycle_manager_navigation]: Server route_server connected with bond.
+[ros2-11] [lifecycle_manager-11] [INFO] [1796515761.768520529] [lifecycle_manager_navigation]: [34m[1mActivating behavior_server[0m[0m
+[ros2-11] [behavior_server-5] [INFO] [1796515761.769403175] [behavior_server]: Activating
+[ros2-11] [behavior_server-5] [INFO] [1796515761.769456672] [behavior_server]: Activating spin
+[ros2-11] [behavior_server-5] [INFO] [1796515761.769479170] [behavior_server]: Activating backup
+[ros2-11] [behavior_server-5] [INFO] [1796515761.769497369] [behavior_server]: Activating drive_on_heading
+[ros2-11] [behavior_server-5] [INFO] [1796515761.769513068] [behavior_server]: Activating assisted_teleop
+[ros2-11] [behavior_server-5] [INFO] [1796515761.769527767] [behavior_server]: Activating wait
+[ros2-11] [behavior_server-5] [INFO] [1796515761.769550666] [behavior_server]: Creating bond (behavior_server) to lifecycle manager.
+[ros2-11] [lifecycle_manager-11] [INFO] [1796515761.888572800] [lifecycle_manager_navigation]: Server behavior_server connected with bond.
+[ros2-11] [lifecycle_manager-11] [INFO] [1796515761.888656995] [lifecycle_manager_navigation]: [34m[1mActivating velocity_smoother[0m[0m
+[ros2-11] [velocity_smoother-8] [INFO] [1796515761.890253298] [velocity_smoother]: Activating
+[ros2-11] [velocity_smoother-8] [INFO] [1796515761.890364491] [velocity_smoother]: Creating bond (velocity_smoother) to lifecycle manager.
+[ros2-11] [lifecycle_manager-11] [INFO] [1796515762.009672411] [lifecycle_manager_navigation]: Server velocity_smoother connected with bond.
+[ros2-11] [lifecycle_manager-11] [INFO] [1796515762.009758305] [lifecycle_manager_navigation]: [34m[1mActivating collision_monitor[0m[0m
+[ros2-11] [collision_monitor-9] [INFO] [1796515762.010879537] [collision_monitor]: Activating
+[ros2-11] [collision_monitor-9] [INFO] [1796515762.010938534] [collision_monitor]: Creating bond (collision_monitor) to lifecycle manager.
+[ros2-11] [lifecycle_manager-11] [INFO] [1796515762.130550873] [lifecycle_manager_navigation]: Server collision_monitor connected with bond.
+[ros2-11] [lifecycle_manager-11] [INFO] [1796515762.130615369] [lifecycle_manager_navigation]: [34m[1mActivating bt_navigator[0m[0m
+[ros2-11] [bt_navigator-6] [INFO] [1796515762.131380723] [bt_navigator]: Activating
+[ros2-11] [bt_navigator-6] [INFO] [1796515762.396479031] [bt_navigator]: Creating bond (bt_navigator) to lifecycle manager.
+[ros2-11] [lifecycle_manager-11] [INFO] [1796515762.512929962] [lifecycle_manager_navigation]: Server bt_navigator connected with bond.
+[ros2-11] [lifecycle_manager-11] [INFO] [1796515762.512990058] [lifecycle_manager_navigation]: [34m[1mActivating waypoint_follower[0m[0m
+[ros2-11] [waypoint_follower-7] [INFO] [1796515762.514400573] [waypoint_follower]: Activating
+[ros2-11] [waypoint_follower-7] [INFO] [1796515762.514456369] [waypoint_follower]: Creating bond (waypoint_follower) to lifecycle manager.
+[ros2-11] [lifecycle_manager-11] [INFO] [1796515762.630301737] [lifecycle_manager_navigation]: Server waypoint_follower connected with bond.
+[ros2-11] [lifecycle_manager-11] [INFO] [1796515762.630360234] [lifecycle_manager_navigation]: [34m[1mActivating docking_server[0m[0m
+[ros2-11] [opennav_docking-10] [INFO] [1796515762.634065009] [docking_server]: Activating docking_server
+[ros2-11] [opennav_docking-10] [INFO] [1796515762.680111414] [docking_server]: Creating bond (docking_server) to lifecycle manager.
+[ros2-11] [lifecycle_manager-11] [INFO] [1796515762.797016512] [lifecycle_manager_navigation]: Server docking_server connected with bond.
+[ros2-11] [lifecycle_manager-11] [INFO] [1796515762.797081846] [lifecycle_manager_navigation]: [34m[1mManaged nodes are active[0m[0m
+[ros2-11] [lifecycle_manager-11] [INFO] [1796515762.797102457] [lifecycle_manager_navigation]: [34m[1mCreating bond timer...[0m[0m
+[python3-9] [INFO] [1796515765.016869527] [localisation]: Map updated: 173 x 161 cells, resolution 0.05000000074505806 m, origin (-1.5339964644923716, -1.523983690206254)
+[python3-9] [INFO] [1796515770.021061127] [localisation]: Map updated: 173 x 161 cells, resolution 0.05000000074505806 m, origin (-1.5339964644923716, -1.523983690206254)
+[python3-9] [INFO] [1796515775.017096477] [localisation]: Map updated: 173 x 161 cells, resolution 0.05000000074505806 m, origin (-1.5339964644923716, -1.523983690206254)
+[python3-9] [INFO] [1796515780.015587281] [localisation]: Map updated: 173 x 161 cells, resolution 0.05000000074505806 m, origin (-1.5339964644923716, -1.523983690206254)
+[python3-9] [INFO] [1796515785.015117647] [localisation]: Map updated: 173 x 161 cells, resolution 0.05000000074505806 m, origin (-1.5339964644923716, -1.523983690206254)
+[gz-1] NodeShared::Publish() Error: Interrupted system call
+[python3-9] [INFO] [1796515790.017092676] [localisation]: Map updated: 173 x 161 cells, resolution 0.05000000074505806 m, origin (-1.5339964644923716, -1.523983690206254)
+[python3-9] [INFO] [1796515795.020418495] [localisation]: Map updated: 173 x 161 cells, resolution 0.05000000074505806 m, origin (-1.5339964644923716, -1.523983690206254)
+[python3-9] [INFO] [1796515800.016217579] [localisation]: Map updated: 173 x 161 cells, resolution 0.05000000074505806 m, origin (-1.5339964644923716, -1.523983690206254)
+[ros2-11] [behavior_server-5] [INFO] [1796515802.220708784] [behavior_server]: Running spin
+[ros2-11] [behavior_server-5] [INFO] [1796515802.220946686] [behavior_server]: Turning 6.28 for spin behavior.
+[parameter_bridge-3] [INFO] [1796515802.258418152] [ros_gz_bridge]: Passing message from ROS geometry_msgs/msg/Twist to Gazebo gz.msgs.Twist (showing msg only once per type)
+[python3-9] [INFO] [1796515802.804426089] [localisation]: Estimate (0.2420193686798756, -0.02717753274344674, 0.8919457876581821 rad)
+[python3-9] [INFO] [1796515803.147550506] [localisation]: Estimate (0.05644978947984554, -0.030889594404285053, 0.7526454443259935 rad)
+[python3-9] [INFO] [1796515803.490586440] [localisation]: Estimate (0.03606717884671936, 0.027521594065178418, 1.0614726782339199 rad)
+[python3-9] [INFO] [1796515803.828302650] [localisation]: Estimate (0.020909524340344394, 0.014156148312097348, 1.3679110601848832 rad)
+[python3-9] [INFO] [1796515804.163774743] [localisation]: Estimate (0.02127325218108628, -0.010219997431910315, 1.7345994864102783 rad)
+[python3-9] [INFO] [1796515804.491981792] [localisation]: Estimate (0.023876362108699777, -0.01534322302049878, 2.0828333280227143 rad)
+[python3-9] [INFO] [1796515804.835663226] [localisation]: Estimate (0.021664589007894097, -0.01198823884405915, 2.388746307921399 rad)
+[python3-9] [INFO] [1796515805.015823731] [localisation]: Map updated: 173 x 161 cells, resolution 0.05000000074505806 m, origin (-1.5339964644923716, -1.523983690206254)
+[python3-9] [INFO] [1796515805.184217949] [localisation]: Estimate (0.04079946433425543, 0.0008518884669049387, 2.7579493229651724 rad)
+[python3-9] [INFO] [1796515805.505269998] [localisation]: Estimate (0.045922054342099575, 0.007393063765335585, 3.1325374848621563 rad)
+[python3-9] [INFO] [1796515805.854669763] [localisation]: Estimate (0.05227388419523002, 0.010670532171596213, -2.8158150182079775 rad)
+[python3-9] [INFO] [1796515806.217725420] [localisation]: Estimate (0.04111217997981413, 0.00502969676717412, -2.5360832570395813 rad)
+[python3-9] [INFO] [1796515806.517090812] [localisation]: Estimate (0.05078808266280547, 0.013521064161729747, -2.1505872885869435 rad)
+[python3-9] [INFO] [1796515806.884829696] [localisation]: Estimate (0.05485652433575346, 0.01889908571651136, -1.7868604777445394 rad)
+[python3-9] [INFO] [1796515807.227592235] [localisation]: Estimate (0.05612584019712068, 0.018641358674485468, -1.4547163058926458 rad)
+[python3-9] [INFO] [1796515807.597047450] [localisation]: Estimate (0.061669006086745214, 0.015564391046459597, -1.1091932178730766 rad)
+[python3-9] [INFO] [1796515807.934489778] [localisation]: Estimate (0.055653530422655806, 0.020524062403616646, -0.7680033869945582 rad)
+[python3-9] [INFO] [1796515808.279069057] [localisation]: Estimate (0.03933758427254734, 0.03452743276937953, -0.4176192880528974 rad)
+[ros2-11] [behavior_server-5] [INFO] [1796515808.621362135] [behavior_server]: spin completed successfully
+[python3-9] [INFO] [1796515808.634379856] [localisation]: Estimate (0.046720781554803595, 0.02350062905582026, -0.08160824936497524 rad)
+[ros2-11] [bt_navigator-6] [INFO] [1796515809.710273669] [bt_navigator]: Begin navigating from current location (0.05, 0.02) to (-0.46, -0.05)
+[ros2-11] [controller_server-1] [INFO] [1796515809.732451182] [controller_server]: Received a goal, begin computing control effort.
+[ros2-11] [controller_server-1] [WARN] [1796515809.733236689] [controller_server]: No goal checker was specified in parameter 'current_goal_checker'. Server will use only plugin loaded general_goal_checker . This warning will appear once.
+[ros2-11] [controller_server-1] [WARN] [1796515809.733288790] [controller_server]: No progress checker was specified in parameter 'current_progress_checker'. Server will use only plugin loaded progress_checker . This warning will appear once.
+[python3-9] [INFO] [1796515810.015383802] [localisation]: Map updated: 173 x 161 cells, resolution 0.05000000074505806 m, origin (-1.5339964644923716, -1.523983690206254)
+[ros2-11] [controller_server-1] [INFO] [1796515810.783523515] [controller_server]: Passing new path to controller.
+[ros2-11] [controller_server-1] [INFO] [1796515811.533559965] [controller_server]: Reached the goal!
+[ros2-11] [controller_server-1] [INFO] [1796515811.535416735] [controller_server]: Optimizer reset
+[ros2-11] [bt_navigator-6] [INFO] [1796515811.565409547] [bt_navigator]: Goal succeeded
+[ros2-11] [behavior_server-5] [INFO] [1796515811.565447046] [behavior_server]: Running spin
+[ros2-11] [behavior_server-5] [INFO] [1796515811.565532845] [behavior_server]: Turning 6.28 for spin behavior.
+[python3-9] [INFO] [1796515811.608553546] [localisation]: Estimate (-0.22163911805268702, -0.024056875168567766, 0.12954925023221514 rad)
+[python3-9] [INFO] [1796515812.157900464] [localisation]: Estimate (-0.2297546495686744, -0.02528257416422664, 0.4770415164421459 rad)
+[python3-9] [INFO] [1796515812.527298274] [localisation]: Estimate (-0.21586841195317058, -0.013142824246158397, 0.8204998650181682 rad)
+[python3-9] [INFO] [1796515812.884252183] [localisation]: Estimate (-0.2255164868063665, -0.026988666236461248, 1.1779359796376805 rad)
+[python3-9] [INFO] [1796515813.209135467] [localisation]: Estimate (-0.22531673936908903, -0.032111553343583746, 1.5262588679645903 rad)
+[python3-9] [INFO] [1796515813.555138458] [localisation]: Estimate (-0.22432575243228597, -0.03661017008144611, 1.8734245718830933 rad)
+[python3-9] [INFO] [1796515813.901821432] [localisation]: Estimate (-0.2419473485687248, 0.0004030104810355626, 2.184313585148321 rad)
+[python3-9] [INFO] [1796515814.273723909] [localisation]: Estimate (-0.23730237332434848, -0.020255112010049762, 2.543928135273771 rad)
+[python3-9] [INFO] [1796515814.639568265] [localisation]: Estimate (-0.22370808205819936, -0.02261907871412505, 2.899838043072466 rad)
+[python3-9] [INFO] [1796515814.980075402] [localisation]: Estimate (-0.22607577406897705, -0.02006557044505724, -3.056245182136413 rad)
+[python3-9] [INFO] [1796515815.016665322] [localisation]: Map updated: 173 x 161 cells, resolution 0.05000000074505806 m, origin (-1.5339964644923716, -1.523983690206254)
+[python3-9] [INFO] [1796515815.323131260] [localisation]: Estimate (-0.2368335744242311, -0.024124721915095397, -2.7079315716936336 rad)
+[python3-9] [INFO] [1796515815.671794175] [localisation]: Estimate (-0.22623337267469107, -0.018885149892348303, -2.362456883143743 rad)
+[python3-9] [INFO] [1796515815.986231284] [localisation]: Estimate (-0.24719742636099978, -0.03460871601152046, -2.034308312370376 rad)
+[python3-9] [INFO] [1796515816.333903193] [localisation]: Estimate (-0.24556979124557823, -0.030974267934795303, -1.681763175690209 rad)
+[python3-9] [INFO] [1796515816.678034774] [localisation]: Estimate (-0.2426042284689834, -0.050630327033561205, -1.3418964395320794 rad)
+[python3-9] [INFO] [1796515817.034457179] [localisation]: Estimate (-0.24410313319749602, -0.048007544697924294, -0.9919006434819938 rad)
+[python3-9] [INFO] [1796515817.359417283] [localisation]: Estimate (-0.23604802474162132, -0.05173040682960218, -0.6628450728755827 rad)
+[python3-9] [INFO] [1796515817.707655809] [localisation]: Estimate (-0.24254306395883257, -0.04839730254462336, -0.30692350871148744 rad)
+[python3-9] [INFO] [1796515818.063114022] [localisation]: Estimate (-0.23804220724257302, -0.048587564649647995, 0.040649966374002255 rad)
+[ros2-11] [behavior_server-5] [INFO] [1796515818.165906436] [behavior_server]: spin completed successfully
+[python3-9] [INFO] [1796515820.017142077] [localisation]: Map updated: 173 x 161 cells, resolution 0.05000000074505806 m, origin (-1.5339964644923716, -1.523983690206254)
+[ros2-11] [bt_navigator-6] [INFO] [1796515820.434356014] [bt_navigator]: Begin navigating from current location (-0.24, -0.05) to (0.29, -0.30)
+[ros2-11] [controller_server-1] [INFO] [1796515820.455955149] [controller_server]: Received a goal, begin computing control effort.
+[ros2-11] [controller_server-1] [INFO] [1796515821.506172024] [controller_server]: Passing new path to controller.
+[python3-9] [INFO] [1796515822.106648190] [localisation]: Estimate (-0.07332892966698151, -0.042054549085586784, -0.3297901540280262 rad)
+[ros2-11] [controller_server-1] [INFO] [1796515822.506538845] [controller_server]: Passing new path to controller.
+[python3-9] [INFO] [1796515823.308218865] [localisation]: Estimate (0.16687820403651585, -0.1686673049712124, -0.5490741117650101 rad)
+[ros2-11] [controller_server-1] [INFO] [1796515823.556166622] [controller_server]: Passing new path to controller.
+[ros2-11] [controller_server-1] [INFO] [1796515824.406183536] [controller_server]: Reached the goal!
+[ros2-11] [controller_server-1] [INFO] [1796515824.406960043] [controller_server]: Optimizer reset
+[ros2-11] [bt_navigator-6] [INFO] [1796515824.435016795] [bt_navigator]: Goal succeeded
+[ros2-11] [behavior_server-5] [INFO] [1796515824.437783720] [behavior_server]: Running spin
+[ros2-11] [behavior_server-5] [INFO] [1796515824.440595046] [behavior_server]: Turning 6.28 for spin behavior.
+[python3-9] [INFO] [1796515824.451861547] [localisation]: Estimate (0.2879127630578588, -0.22143908949743807, -0.2611636296891325 rad)
+[python3-9] [INFO] [1796515824.905436529] [localisation]: Estimate (0.3061506044163748, -0.22105389351211785, 0.036861271733239456 rad)
+[python3-9] [INFO] [1796515825.019309859] [localisation]: Map updated: 186 x 161 cells, resolution 0.05000000074505806 m, origin (-1.5339964644923716, -1.5614743762942545)
+[python3-9] [INFO] [1796515825.241326825] [localisation]: Estimate (0.3081901615696403, -0.22092043975057668, 0.40490815482392994 rad)
+[ros2-11] [planner_server-3] [INFO] [1796515825.511554938] [global_costmap.global_costmap]: StaticLayer: Resizing costmap to 186 X 161 at 0.050000 m/pix
+[python3-9] [INFO] [1796515825.606889525] [localisation]: Estimate (0.31466290689242493, -0.21937472368193253, 0.7454309773786147 rad)
+[python3-9] [INFO] [1796515825.960047111] [localisation]: Estimate (0.31780985294677677, -0.21229204494919768, 1.097355836344047 rad)
+[python3-9] [INFO] [1796515826.305367715] [localisation]: Estimate (0.316431321985649, -0.2160258458289041, 1.4316215926325484 rad)
+[python3-9] [INFO] [1796515826.662286144] [localisation]: Estimate (0.310059067036761, -0.2001164861239176, 1.7752533396165158 rad)
+[python3-9] [INFO] [1796515826.992547841] [localisation]: Estimate (0.29850361312210644, -0.1968864301143569, 2.1100558083938816 rad)
+[python3-9] [INFO] [1796515827.345976018] [localisation]: Estimate (0.30115058821476715, -0.19904017938942847, 2.4532283871985126 rad)
+[python3-9] [INFO] [1796515827.681766479] [localisation]: Estimate (0.31741549808846214, -0.20668839970013209, 2.8042815407248103 rad)
+[python3-9] [INFO] [1796515828.033455596] [localisation]: Estimate (0.3396720058130185, -0.16746360446625924, 3.1341418009260096 rad)
+[python3-9] [INFO] [1796515828.366406102] [localisation]: Estimate (0.301264654693809, -0.1793719422375636, -2.8011850601768846 rad)
+[python3-9] [INFO] [1796515828.701735071] [localisation]: Estimate (0.30822424888448513, -0.17850222315554085, -2.45718566330022 rad)
+[python3-9] [INFO] [1796515829.031780832] [localisation]: Estimate (0.29850922020903503, -0.18677471920052616, -2.119194688356403 rad)
+[python3-9] [INFO] [1796515829.350495756] [localisation]: Estimate (0.2949382538791578, -0.19553767847895828, -1.7668813280610545 rad)
+[python3-9] [INFO] [1796515829.698713329] [localisation]: Estimate (0.2947416384891238, -0.20661369895783308, -1.4295559605389005 rad)
+[python3-9] [INFO] [1796515830.016671552] [localisation]: Map updated: 186 x 161 cells, resolution 0.05000000074505806 m, origin (-1.5339964644923716, -1.5614743762942545)
+[python3-9] [INFO] [1796515830.048127807] [localisation]: Estimate (0.30152404241746966, -0.22232594695954633, -1.078151749457411 rad)
+[python3-9] [INFO] [1796515830.367267298] [localisation]: Estimate (0.2981115244177538, -0.2153524771220956, -0.7342978398675636 rad)
+[python3-9] [INFO] [1796515830.736709697] [localisation]: Estimate (0.3199173881955587, -0.22136423484729517, -0.39032259794410384 rad)
+[ros2-11] [behavior_server-5] [INFO] [1796515830.841678949] [behavior_server]: spin completed successfully
+[python3-9] [INFO] [1796515835.017651613] [localisation]: Map updated: 186 x 161 cells, resolution 0.05000000074505806 m, origin (-1.5339964644923716, -1.5614743762942545)
+[ros2-11] [bt_navigator-6] [INFO] [1796515836.377103981] [bt_navigator]: Begin navigating from current location (0.32, -0.22) to (0.19, 0.96)
+[ros2-11] [controller_server-1] [INFO] [1796515836.381867104] [controller_server]: Received a goal, begin computing control effort.
+[python3-9] [INFO] [1796515837.295655076] [localisation]: Estimate (0.23858595315527312, -0.21264509212244675, -0.07859330987938168 rad)
+[ros2-11] [controller_server-1] [INFO] [1796515837.432089405] [controller_server]: Passing new path to controller.
+[python3-9] [INFO] [1796515838.359651320] [localisation]: Estimate (0.1769576421934129, -0.212300568317133, 0.2810356785604428 rad)
+[ros2-11] [controller_server-1] [INFO] [1796515838.432088697] [controller_server]: Passing new path to controller.
+[python3-9] [INFO] [1796515838.875464726] [localisation]: Estimate (0.21069709797329, -0.19619519816393632, 0.6041812526790522 rad)
+[python3-9] [INFO] [1796515839.347355984] [localisation]: Estimate (0.1956450956023328, -0.1989201929324569, 1.011736547874412 rad)
+[ros2-11] [controller_server-1] [INFO] [1796515839.482144696] [controller_server]: Passing new path to controller.
+[python3-9] [INFO] [1796515839.708511665] [localisation]: Estimate (0.21988518952888497, -0.13758864722128805, 1.3503202868140138 rad)
+[python3-9] [INFO] [1796515840.018938132] [localisation]: Map updated: 186 x 161 cells, resolution 0.05000000074505806 m, origin (-1.5339964644923716, -1.5614743762942545)
+[python3-9] [INFO] [1796515840.154466591] [localisation]: Estimate (0.21901254056307623, -0.034472206358909595, 1.6872506147912012 rad)
+[ros2-11] [controller_server-1] [INFO] [1796515840.482477295] [controller_server]: Passing new path to controller.
+[python3-9] [INFO] [1796515841.472395897] [localisation]: Estimate (0.14808449168764606, 0.23174921399509002, 1.814196741471531 rad)
+[ros2-11] [controller_server-1] [INFO] [1796515841.532131025] [controller_server]: Passing new path to controller.
+[python3-9] [INFO] [1796515842.391837242] [localisation]: Estimate (0.12603095363837674, 0.4670511234075461, 1.4925842099180344 rad)
+[ros2-11] [controller_server-1] [INFO] [1796515842.532600928] [controller_server]: Passing new path to controller.
+[python3-9] [INFO] [1796515842.988179257] [localisation]: Estimate (0.16626094165574185, 0.6262548059598552, 1.154673642469768 rad)
+[python3-9] [INFO] [1796515843.315972221] [localisation]: Estimate (0.22122837017424302, 0.7088233155462152, 0.8072599169748753 rad)
+[ros2-11] [controller_server-1] [INFO] [1796515843.582267414] [controller_server]: Passing new path to controller.
+[python3-9] [INFO] [1796515843.675027118] [localisation]: Estimate (0.27253301976281985, 0.7475192076495254, 0.46480829947637053 rad)
+[ros2-11] [controller_server-1] [INFO] [1796515843.882224400] [controller_server]: Reached the goal!
+[ros2-11] [controller_server-1] [INFO] [1796515843.882982989] [controller_server]: Optimizer reset
+[ros2-11] [bt_navigator-6] [INFO] [1796515843.908990798] [bt_navigator]: Goal succeeded
+[ros2-11] [behavior_server-5] [INFO] [1796515843.911623158] [behavior_server]: Running spin
+[ros2-11] [behavior_server-5] [INFO] [1796515843.912294748] [behavior_server]: Turning 6.28 for spin behavior.
+[python3-9] [INFO] [1796515844.021418711] [localisation]: Estimate (0.32351520840678943, 0.7652548629871435, 0.1449862789889273 rad)
+[python3-9] [INFO] [1796515844.853036841] [localisation]: Estimate (0.3166891549773768, 0.7625453756517935, 0.47955020770297274 rad)
+[python3-9] [INFO] [1796515845.018123510] [localisation]: Map updated: 186 x 162 cells, resolution 0.05000000074505806 m, origin (-1.540428608783666, -1.5614743762942545)
+[python3-9] [INFO] [1796515845.174300351] [localisation]: Estimate (0.32114636558227383, 0.7458713832264756, 0.8148343769985128 rad)
+[python3-9] [INFO] [1796515845.511567173] [localisation]: Estimate (0.3305138397446844, 0.7651565332905297, 1.1578637709068267 rad)
+[ros2-11] [planner_server-3] [INFO] [1796515845.511559973] [global_costmap.global_costmap]: StaticLayer: Resizing costmap to 186 X 162 at 0.050000 m/pix
+[python3-9] [INFO] [1796515845.870936395] [localisation]: Estimate (0.3326656693263971, 0.7788120633017646, 1.503671883762772 rad)
+[python3-9] [INFO] [1796515846.236549538] [localisation]: Estimate (0.31545845503262376, 0.7743849678087263, 1.840927449121565 rad)
+[python3-4] [INFO] [1796515846.328630164] [marker_detector]: FOUND green: range=0.990 m; total=1/3
+[python3-9] [INFO] [1796515846.577584826] [localisation]: Estimate (0.31139429813603464, 0.7841801693381099, 2.1833239237542363 rad)
+[python3-9] [INFO] [1796515846.897199744] [localisation]: Estimate (0.3058625098258781, 0.7921699562490138, 2.5204646567362303 rad)
+[python3-9] [INFO] [1796515847.247094673] [localisation]: Estimate (0.316346915831177, 0.7867883514663316, 2.8673976453855636 rad)
+[python3-9] [INFO] [1796515847.591363586] [localisation]: Estimate (0.3161319891893889, 0.7831264468431005, -3.0725079115905443 rad)
+[python3-9] [INFO] [1796515847.908016973] [localisation]: Estimate (0.30125808040231655, 0.7861349310074425, -2.7336817117170664 rad)
+[python3-9] [INFO] [1796515848.254638878] [localisation]: Estimate (0.29922766423329333, 0.7760172131858671, -2.3812723645581806 rad)
+[python3-9] [INFO] [1796515848.590638421] [localisation]: Estimate (0.30304048507087294, 0.7848501757253052, -2.041600967522743 rad)
+[python3-9] [INFO] [1796515848.970573936] [localisation]: Estimate (0.34485698608986665, 0.7935461858509689, -1.6873943142696668 rad)
+[python3-9] [INFO] [1796515849.298613197] [localisation]: Estimate (0.34505316170516276, 0.7887334320772879, -1.3659206309208154 rad)
+[python3-9] [INFO] [1796515849.651963289] [localisation]: Estimate (0.3129309918420985, 0.8552947332694543, -1.0154349241579423 rad)
+[python3-9] [INFO] [1796515849.962573706] [localisation]: Estimate (0.31774590786444507, 0.8229926761521678, -0.6821007129774237 rad)
+[python3-9] [INFO] [1796515850.018822004] [localisation]: Map updated: 186 x 162 cells, resolution 0.05000000074505806 m, origin (-1.540428608783666, -1.5614743762942545)
+[python3-9] [INFO] [1796515850.292383976] [localisation]: Estimate (0.31276652088011814, 0.8169598977690431, -0.3281933011708344 rad)
+[python3-9] [INFO] [1796515850.634174366] [localisation]: Estimate (0.3165968188345727, 0.8164304349298666, 0.015581016319253953 rad)
+[ros2-11] [behavior_server-5] [INFO] [1796515850.812658579] [behavior_server]: spin completed successfully
+[python3-9] [INFO] [1796515855.017368741] [localisation]: Map updated: 186 x 162 cells, resolution 0.05000000074505806 m, origin (-1.540428608783666, -1.5614743762942545)
+[ros2-11] [bt_navigator-6] [INFO] [1796515859.903235611] [bt_navigator]: Begin navigating from current location (0.32, 0.82) to (2.53, 0.96)
+[ros2-11] [controller_server-1] [INFO] [1796515859.925179905] [controller_server]: Received a goal, begin computing control effort.
+[python3-9] [INFO] [1796515860.019607792] [localisation]: Map updated: 186 x 162 cells, resolution 0.05000000074505806 m, origin (-1.540428608783666, -1.5614743762942545)
+[ros2-11] [controller_server-1] [INFO] [1796515860.975404923] [controller_server]: Passing new path to controller.
+[gz-1] NodeShared::Publish() Error: Interrupted system call
+[python3-9] [INFO] [1796515861.127705776] [localisation]: Estimate (0.5639996614290707, 0.8579850055663112, 0.06214047391797944 rad)
+[python3-9] [INFO] [1796515861.701601990] [localisation]: Estimate (0.7982248763128185, 0.8498582931384753, -0.018750706834908384 rad)
+[ros2-11] [controller_server-1] [INFO] [1796515861.975385057] [controller_server]: Passing new path to controller.
+[python3-9] [INFO] [1796515862.310863851] [localisation]: Estimate (1.0568767840152462, 0.824459453187181, -0.029063552659742326 rad)
+[python3-9] [INFO] [1796515862.909778195] [localisation]: Estimate (1.2903206237502376, 0.8081521800406292, 0.014921172099079684 rad)
+[ros2-11] [controller_server-1] [INFO] [1796515863.025387498] [controller_server]: Passing new path to controller.
+[python3-9] [INFO] [1796515863.494930471] [localisation]: Estimate (1.5503387208423758, 0.8326275994063428, 0.1138897158272382 rad)
+[ros2-11] [controller_server-1] [INFO] [1796515864.025409740] [controller_server]: Passing new path to controller.
+[python3-9] [INFO] [1796515864.215753123] [localisation]: Estimate (1.8400112925946563, 0.8599115513579889, 0.0785059522594491 rad)
+[python3-9] [INFO] [1796515864.892995555] [localisation]: Estimate (2.0993061197351914, 0.8654316967149963, 0.0484542357270448 rad)
+[ros2-11] [controller_server-1] [INFO] [1796515865.025693165] [controller_server]: Passing new path to controller.
+[python3-9] [INFO] [1796515865.027059177] [localisation]: Map updated: 202 x 162 cells, resolution 0.05000000074505806 m, origin (-1.540428608783666, -1.5614743762942545)
+[ros2-11] [planner_server-3] [INFO] [1796515865.511552142] [global_costmap.global_costmap]: StaticLayer: Resizing costmap to 202 X 162 at 0.050000 m/pix
+[ros2-11] [controller_server-1] [INFO] [1796515865.525424262] [controller_server]: Reached the goal!
+[ros2-11] [controller_server-1] [INFO] [1796515865.526663572] [controller_server]: Optimizer reset
+[ros2-11] [bt_navigator-6] [INFO] [1796515865.557764540] [bt_navigator]: Goal succeeded
+[ros2-11] [behavior_server-5] [INFO] [1796515865.561363170] [behavior_server]: Running spin
+[ros2-11] [behavior_server-5] [INFO] [1796515865.561495372] [behavior_server]: Turning 6.28 for spin behavior.
+[python3-9] [INFO] [1796515866.124020042] [localisation]: Estimate (2.316649354858114, 0.8790667872695082, 0.38480912329291656 rad)
+[python3-9] [INFO] [1796515866.480043602] [localisation]: Estimate (2.3166005550002207, 0.8808238349207793, 0.7404746138511686 rad)
+[python3-9] [INFO] [1796515866.819170312] [localisation]: Estimate (2.3105969718853467, 0.8702811075066437, 1.0752609003516953 rad)
+[python3-9] [INFO] [1796515867.158493677] [localisation]: Estimate (2.3071483879131818, 0.866937836684831, 1.4227019143042117 rad)
+[python3-9] [INFO] [1796515867.524463978] [localisation]: Estimate (2.306206234944637, 0.8822743997392095, 1.7665444589536243 rad)
+[python3-9] [INFO] [1796515867.864311629] [localisation]: Estimate (2.3172373724012862, 0.8684092562293226, 2.106437679607609 rad)
+[python3-9] [INFO] [1796515868.201004254] [localisation]: Estimate (2.311860727674271, 0.8743831191886496, 2.4473342963988753 rad)
+[python3-9] [INFO] [1796515868.522201701] [localisation]: Estimate (2.309451157538108, 0.8748999735472287, 2.787932097409072 rad)
+[python3-9] [INFO] [1796515868.852646098] [localisation]: Estimate (2.305525359749212, 0.8751747813383264, 3.1372062102016987 rad)
+[python3-9] [INFO] [1796515869.193479492] [localisation]: Estimate (2.301583353874672, 0.9194974925829236, -2.8165571037772827 rad)
+[python3-9] [INFO] [1796515869.547147261] [localisation]: Estimate (2.2917637334236303, 0.9008053363025289, -2.461113802177408 rad)
+[python3-9] [INFO] [1796515869.885777507] [localisation]: Estimate (2.3005273233129047, 0.9151354409466145, -2.1327205571537315 rad)
+[python3-9] [INFO] [1796515870.018204426] [localisation]: Map updated: 202 x 162 cells, resolution 0.05000000074505806 m, origin (-1.540428608783666, -1.5614743762942545)
+[python3-9] [INFO] [1796515870.232077678] [localisation]: Estimate (2.2946555512775713, 0.9063506321488957, -1.7778610912982928 rad)
+[python3-9] [INFO] [1796515870.571569615] [localisation]: Estimate (2.2917254478956024, 0.8786940455930425, -1.434461328629122 rad)
+[python3-9] [INFO] [1796515870.909787158] [localisation]: Estimate (2.2919604584883357, 0.8744232136368024, -1.092224323432763 rad)
+[python3-9] [INFO] [1796515871.251064692] [localisation]: Estimate (2.2953290388923717, 0.8689907420666143, -0.7479327542227484 rad)
+[python3-9] [INFO] [1796515871.584649833] [localisation]: Estimate (2.2978992815628168, 0.8677773361378218, -0.403045370045692 rad)
+[python3-9] [INFO] [1796515871.948411523] [localisation]: Estimate (2.320807749240485, 0.8599414521470092, -0.06169653803548618 rad)
+[ros2-11] [behavior_server-5] [INFO] [1796515871.962098435] [behavior_server]: spin completed successfully
+[python3-9] [INFO] [1796515875.020575342] [localisation]: Map updated: 202 x 162 cells, resolution 0.05000000074505806 m, origin (-1.540428608783666, -1.5614743762942545)
+[python3-9] [INFO] [1796515880.020894887] [localisation]: Map updated: 202 x 162 cells, resolution 0.05000000074505806 m, origin (-1.540428608783666, -1.5614743762942545)
+[ros2-11] [bt_navigator-6] [INFO] [1796515880.988377938] [bt_navigator]: Begin navigating from current location (2.32, 0.86) to (3.53, 2.91)
+[ros2-11] [controller_server-1] [INFO] [1796515880.999489735] [controller_server]: Received a goal, begin computing control effort.
+[python3-9] [INFO] [1796515881.935366663] [localisation]: Estimate (2.311343732260821, 0.8589552424032508, 0.28325449640797584 rad)
+[ros2-11] [controller_server-1] [INFO] [1796515882.050438512] [controller_server]: Passing new path to controller.
+[python3-9] [INFO] [1796515882.512684601] [localisation]: Estimate (2.3190505950593736, 0.863566802049921, 0.6571599090279927 rad)
+[python3-9] [INFO] [1796515882.973659678] [localisation]: Estimate (2.362230288457411, 0.9232785957540821, 1.0092716488153617 rad)
+[ros2-11] [controller_server-1] [INFO] [1796515883.051564399] [controller_server]: Passing new path to controller.
+[python3-9] [INFO] [1796515883.544858077] [localisation]: Estimate (2.4262368707177546, 1.094587226451552, 1.3169730220979492 rad)
+[ros2-11] [controller_server-1] [INFO] [1796515884.103210019] [controller_server]: Passing new path to controller.
+[python3-9] [INFO] [1796515884.225688618] [localisation]: Estimate (2.460174049717561, 1.3529089375794097, 1.4254340361760416 rad)
+[python3-9] [INFO] [1796515884.929448502] [localisation]: Estimate (2.5155639385705006, 1.6127847223821383, 1.3083553241746664 rad)
+[python3-9] [INFO] [1796515885.023638123] [localisation]: Map updated: 202 x 162 cells, resolution 0.05000000074505806 m, origin (-1.540428608783666, -1.5614743762942545)
+[ros2-11] [controller_server-1] [INFO] [1796515885.100506598] [controller_server]: Passing new path to controller.
+[python3-9] [INFO] [1796515885.644838360] [localisation]: Estimate (2.6250448862523115, 1.896274536790708, 1.0961232565417671 rad)
+[ros2-11] [controller_server-1] [INFO] [1796515886.150452317] [controller_server]: Passing new path to controller.
+[python3-9] [INFO] [1796515886.252496794] [localisation]: Estimate (2.7664580046121836, 2.1277522612203157, 0.9311270508120536 rad)
+[python3-9] [INFO] [1796515886.859865823] [localisation]: Estimate (2.923543063822246, 2.3104633036202107, 0.8291805385676765 rad)
+[ros2-11] [controller_server-1] [INFO] [1796515887.150432377] [controller_server]: Passing new path to controller.
+[python3-9] [INFO] [1796515887.534412006] [localisation]: Estimate (3.113323393435653, 2.50098818959504, 0.7731913138253649 rad)
+[ros2-11] [controller_server-1] [INFO] [1796515888.200453713] [controller_server]: Passing new path to controller.
+[python3-9] [INFO] [1796515888.398546729] [localisation]: Estimate (3.3233753334715677, 2.70449229121031, 0.6513628935202841 rad)
+[python3-9] [INFO] [1796515889.093610123] [localisation]: Estimate (3.4547375319873277, 2.780552157129774, 0.3387245900328577 rad)
+[ros2-11] [controller_server-1] [INFO] [1796515889.200447623] [controller_server]: Passing new path to controller.
+[ros2-11] [controller_server-1] [INFO] [1796515889.200740025] [controller_server]: Reached the goal!
+[ros2-11] [controller_server-1] [INFO] [1796515889.201430231] [controller_server]: Optimizer reset
+[ros2-11] [bt_navigator-6] [INFO] [1796515889.238895047] [bt_navigator]: Goal succeeded
+[ros2-11] [behavior_server-5] [INFO] [1796515889.241778871] [behavior_server]: Running spin
+[ros2-11] [behavior_server-5] [INFO] [1796515889.242880680] [behavior_server]: Turning 6.28 for spin behavior.
+[python3-9] [INFO] [1796515890.026393688] [localisation]: Map updated: 202 x 162 cells, resolution 0.05000000074505806 m, origin (-1.540428608783666, -1.5614743762942545)
+[python3-9] [INFO] [1796515890.095022184] [localisation]: Estimate (3.5111332795910593, 2.7926069257837143, 0.6374693798265948 rad)
+[python3-9] [INFO] [1796515890.431548909] [localisation]: Estimate (3.5101260736531823, 2.791481145746137, 0.9864932714901418 rad)
+[python3-9] [INFO] [1796515890.776609008] [localisation]: Estimate (3.513951729365455, 2.8037669539953094, 1.3357681278244395 rad)
+[python3-9] [INFO] [1796515891.126730476] [localisation]: Estimate (3.5135584158038005, 2.80069572925345, 1.6711145587428204 rad)
+[python3-9] [INFO] [1796515891.451455777] [localisation]: Estimate (3.5158566223169156, 2.809420973858892, 2.0120116106806054 rad)
+[python3-9] [INFO] [1796515891.818117310] [localisation]: Estimate (3.515648772230038, 2.8079751448058605, 2.3600182479269702 rad)
+[python3-9] [INFO] [1796515892.164517661] [localisation]: Estimate (3.516412720488229, 2.8086000261915167, 2.7017362136614573 rad)
+[python3-9] [INFO] [1796515892.504332348] [localisation]: Estimate (3.4998531630791962, 2.809203642470463, 3.048498925718756 rad)
+[python3-9] [INFO] [1796515892.851653236] [localisation]: Estimate (3.510484535741454, 2.8081518917221637, -2.893574184639509 rad)
+[python3-9] [INFO] [1796515893.191396574] [localisation]: Estimate (3.5147428314776734, 2.8072158076410636, -2.5505099649053657 rad)
+[python3-9] [INFO] [1796515893.525181730] [localisation]: Estimate (3.510210342568084, 2.802663886173234, -2.2132267444412363 rad)
+[python3-9] [INFO] [1796515893.864407615] [localisation]: Estimate (3.51798787696409, 2.8089408837738983, -1.8606480489856547 rad)
+[python3-9] [INFO] [1796515894.208257018] [localisation]: Estimate (3.5178367895247367, 2.815707033767121, -1.5235787095744246 rad)
+[python3-4] [INFO] [1796515894.304155850] [marker_detector]: FOUND blue: range=0.998 m; total=2/3
+[python3-9] [INFO] [1796515894.551452439] [localisation]: Estimate (3.5206629000537357, 2.8092724878780517, -1.180812914306588 rad)
+[python3-9] [INFO] [1796515894.869713669] [localisation]: Estimate (3.519015608982413, 2.818936950730997, -0.8353273054943334 rad)
+[python3-9] [INFO] [1796515895.023348547] [localisation]: Map updated: 202 x 162 cells, resolution 0.05000000074505806 m, origin (-1.540428608783666, -1.5614743762942545)
+[python3-9] [INFO] [1796515895.227679062] [localisation]: Estimate (3.4977395956790582, 2.7977596744359037, -0.5092751174496752 rad)
+[python3-9] [INFO] [1796515895.587162501] [localisation]: Estimate (3.4926808532769864, 2.795965414969311, -0.15111206653675063 rad)
+[ros2-11] [behavior_server-5] [INFO] [1796515895.944307423] [behavior_server]: spin completed successfully
+[python3-9] [INFO] [1796515895.954255101] [localisation]: Estimate (3.5120841425385887, 2.795320954353622, 0.1908391128634036 rad)
+[python3-9] [INFO] [1796515900.023858045] [localisation]: Map updated: 202 x 162 cells, resolution 0.05000000074505806 m, origin (-1.540428608783666, -1.5614743762942545)
+[python3-9] [INFO] [1796515905.033626656] [localisation]: Map updated: 202 x 162 cells, resolution 0.05000000074505806 m, origin (-1.540428608783666, -1.5614743762942545)
+[ros2-11] [bt_navigator-6] [INFO] [1796515907.232753255] [bt_navigator]: Begin navigating from current location (3.51, 2.80) to (6.78, 3.06)
+[ros2-11] [controller_server-1] [INFO] [1796515907.254737040] [controller_server]: Received a goal, begin computing control effort.
+[ros2-11] [controller_server-1] [INFO] [1796515908.305396107] [controller_server]: Passing new path to controller.
+[python3-9] [INFO] [1796515908.745689108] [localisation]: Estimate (3.7738316299673436, 2.860649519204706, 0.034996748799852095 rad)
+[ros2-11] [controller_server-1] [INFO] [1796515909.305324121] [controller_server]: Passing new path to controller.
+[python3-9] [INFO] [1796515909.477156980] [localisation]: Estimate (4.059618257172776, 2.851099345292079, 0.0261444895532463 rad)
+[python3-9] [INFO] [1796515910.028348454] [localisation]: Map updated: 202 x 162 cells, resolution 0.05000000074505806 m, origin (-1.540428608783666, -1.5614743762942545)
+[python3-9] [INFO] [1796515910.191945473] [localisation]: Estimate (4.359471293619704, 2.884396296324166, 0.12032722081275161 rad)
+[ros2-11] [controller_server-1] [INFO] [1796515910.355439292] [controller_server]: Passing new path to controller.
+[python3-9] [INFO] [1796515910.811276190] [localisation]: Estimate (4.612230328021072, 2.911926086003427, 0.16407751976215681 rad)
+[ros2-11] [controller_server-1] [INFO] [1796515911.355340836] [controller_server]: Passing new path to controller.
+[python3-9] [INFO] [1796515911.383752055] [localisation]: Estimate (4.857201885111895, 2.9452898928431503, 0.12890986659849912 rad)
+[python3-9] [INFO] [1796515911.974687412] [localisation]: Estimate (5.105756186626336, 2.975619433280637, 0.07098612240829878 rad)
+[ros2-11] [controller_server-1] [INFO] [1796515912.405635238] [controller_server]: Passing new path to controller.
+[python3-9] [INFO] [1796515912.597423365] [localisation]: Estimate (5.348010738268625, 2.9740519202146953, -0.014607835401011146 rad)
+[python3-9] [INFO] [1796515913.173113895] [localisation]: Estimate (5.598329695675379, 2.975980342820646, 0.003080789110016782 rad)
+[ros2-11] [controller_server-1] [INFO] [1796515913.405321504] [controller_server]: Passing new path to controller.
+[python3-9] [INFO] [1796515913.745144598] [localisation]: Estimate (5.8675950649290085, 2.9763068690642998, 0.10941265330053958 rad)
+[python3-9] [INFO] [1796515914.336329144] [localisation]: Estimate (6.099002739319782, 3.0073425681908246, 0.09067593928849506 rad)
+[ros2-11] [controller_server-1] [INFO] [1796515914.455440954] [controller_server]: Passing new path to controller.
+[python3-9] [INFO] [1796515915.044682338] [localisation]: Estimate (6.383268943805505, 3.0197210203819846, 0.07105952647771643 rad)
+[python3-9] [INFO] [1796515915.053405785] [localisation]: Map updated: 202 x 162 cells, resolution 0.05000000074505806 m, origin (-1.540428608783666, -1.5614743762942545)
+[ros2-11] [controller_server-1] [INFO] [1796515915.455350510] [controller_server]: Passing new path to controller.
+[ros2-11] [controller_server-1] [INFO] [1796515915.556224834] [controller_server]: Reached the goal!
+[ros2-11] [controller_server-1] [INFO] [1796515915.557079419] [controller_server]: Optimizer reset
+[ros2-11] [bt_navigator-6] [INFO] [1796515915.584217542] [bt_navigator]: Goal succeeded
+[ros2-11] [behavior_server-5] [INFO] [1796515915.586786797] [behavior_server]: Running spin
+[ros2-11] [behavior_server-5] [INFO] [1796515915.586933094] [behavior_server]: Turning 6.28 for spin behavior.
+[python3-9] [INFO] [1796515916.212610235] [localisation]: Estimate (6.545408275728123, 3.0325907262393472, 0.426740065669204 rad)
+[python3-9] [INFO] [1796515916.549561190] [localisation]: Estimate (6.556295902956869, 3.050147324836975, 0.7639500356627914 rad)
+[python3-9] [INFO] [1796515916.884662477] [localisation]: Estimate (6.567451428874505, 3.0618836549735113, 1.1063521277121051 rad)
+[python3-9] [INFO] [1796515917.218482441] [localisation]: Estimate (6.544409122031188, 3.036783348969146, 1.4468193561296019 rad)
+[python3-9] [INFO] [1796515917.560124101] [localisation]: Estimate (6.546756633455865, 3.0559235136981453, 1.7928175241105084 rad)
+[python3-9] [INFO] [1796515917.910980278] [localisation]: Estimate (6.560779948242782, 3.0337703587164726, 2.132731570367589 rad)
+[python3-9] [INFO] [1796515918.260984599] [localisation]: Estimate (6.561508356153488, 3.0316370192951005, 2.4742990291297366 rad)
+[python3-9] [INFO] [1796515918.600308671] [localisation]: Estimate (6.563378076559069, 3.0315107838856923, 2.816015861153583 rad)
+[python3-9] [INFO] [1796515918.954043040] [localisation]: Estimate (6.558860643628258, 3.0323824937571597, -3.121431718122749 rad)
+[python3-9] [INFO] [1796515919.289286858] [localisation]: Estimate (6.567399965289276, 3.0332376052166135, -2.7767053887141007 rad)
+[python3-9] [INFO] [1796515919.644923330] [localisation]: Estimate (6.560099748925461, 3.0317014359204126, -2.4263230867759633 rad)
+[python3-9] [INFO] [1796515919.997545180] [localisation]: Estimate (6.558900134619281, 3.058480635634417, -2.086338185260494 rad)
+[python3-9] [INFO] [1796515920.034424945] [localisation]: Map updated: 202 x 162 cells, resolution 0.05000000074505806 m, origin (-1.540428608783666, -1.5614743762942545)
+[python3-9] [INFO] [1796515920.331223982] [localisation]: Estimate (6.561758031164944, 3.050885313573811, -1.7462016282192214 rad)
+[python3-9] [INFO] [1796515920.675882865] [localisation]: Estimate (6.560301981779932, 3.053853715484048, -1.4060763038097175 rad)
+[python3-9] [INFO] [1796515921.033738650] [localisation]: Estimate (6.561496368450429, 3.0396002010809866, -1.0637124200641763 rad)
+[python3-9] [INFO] [1796515921.377921015] [localisation]: Estimate (6.555002320651015, 3.049804187243005, -0.7200420681666776 rad)
+[python3-9] [INFO] [1796515921.725735807] [localisation]: Estimate (6.562774448239613, 3.0455942431546075, -0.37861340557414275 rad)
+[python3-9] [INFO] [1796515922.070556494] [localisation]: Estimate (6.558727256527094, 3.0464583705168855, -0.04190461020408916 rad)
+[ros2-11] [behavior_server-5] [INFO] [1796515922.087381124] [behavior_server]: spin completed successfully
+[python3-9] [INFO] [1796515925.034680356] [localisation]: Map updated: 202 x 162 cells, resolution 0.05000000074505806 m, origin (-1.540428608783666, -1.5614743762942545)
+[python3-9] [INFO] [1796515930.030777770] [localisation]: Map updated: 202 x 162 cells, resolution 0.05000000074505806 m, origin (-1.540428608783666, -1.5614743762942545)
+[ros2-11] [bt_navigator-6] [INFO] [1796515934.871418820] [bt_navigator]: Begin navigating from current location (6.56, 3.05) to (7.98, 1.76)
+[ros2-11] [controller_server-1] [INFO] [1796515934.893638671] [controller_server]: Received a goal, begin computing control effort.
+[python3-9] [INFO] [1796515935.038611266] [localisation]: Map updated: 202 x 162 cells, resolution 0.05000000074505806 m, origin (-1.540428608783666, -1.5614743762942545)
+[ros2-11] [controller_server-1] [INFO] [1796515935.943974647] [controller_server]: Passing new path to controller.
+[python3-9] [INFO] [1796515936.248658355] [localisation]: Estimate (6.692117810245715, 3.0261613586658638, -0.356159721413071 rad)
+[ros2-11] [controller_server-1] [INFO] [1796515936.943912225] [controller_server]: Passing new path to controller.
+[python3-9] [INFO] [1796515937.086051582] [localisation]: Estimate (6.928502500666583, 2.8912351126889444, -0.6136017096248981 rad)
+[python3-9] [INFO] [1796515937.812941860] [localisation]: Estimate (7.1603538071877955, 2.7126767271028234, -0.6532739759612571 rad)
+[ros2-11] [controller_server-1] [INFO] [1796515937.993936524] [controller_server]: Passing new path to controller.
+[python3-9] [INFO] [1796515938.499459655] [localisation]: Estimate (7.367244531480217, 2.5571470100679705, -0.597370762072648 rad)
+[ros2-11] [controller_server-1] [INFO] [1796515938.993899102] [controller_server]: Passing new path to controller.
+[python3-9] [INFO] [1796515939.431333230] [localisation]: Estimate (7.570815114146091, 2.4115280588912906, -0.7015574305465527 rad)
+[ros2-11] [controller_server-1] [INFO] [1796515939.994973365] [controller_server]: Passing new path to controller.
+[python3-9] [INFO] [1796515940.038285400] [localisation]: Estimate (7.680534694249124, 2.2890272195205332, -1.01513588658579 rad)
+[python3-9] [INFO] [1796515940.044600332] [localisation]: Map updated: 202 x 162 cells, resolution 0.05000000074505806 m, origin (-1.540428608783666, -1.5614743762942545)
+[python3-9] [INFO] [1796515940.966974366] [localisation]: Estimate (7.763985046423212, 2.0669695324439568, -1.2956358089062787 rad)
+[ros2-11] [controller_server-1] [INFO] [1796515941.044174650] [controller_server]: Passing new path to controller.
+[python3-9] [INFO] [1796515941.812222220] [localisation]: Estimate (7.83390626340971, 1.8966463579760984, -0.9710292505250689 rad)
+[ros2-11] [controller_server-1] [INFO] [1796515942.043911208] [controller_server]: Passing new path to controller.
+[python3-9] [INFO] [1796515942.267366426] [localisation]: Estimate (7.900735607257191, 1.8260897645064547, -0.6327166101321923 rad)
+[python3-9] [INFO] [1796515942.732834758] [localisation]: Estimate (7.968051885965198, 1.7955772330285618, -0.27752444897494005 rad)
+[ros2-11] [controller_server-1] [INFO] [1796515942.743960433] [controller_server]: Reached the goal!
+[ros2-11] [controller_server-1] [INFO] [1796515942.744899539] [controller_server]: Optimizer reset
+[ros2-11] [bt_navigator-6] [INFO] [1796515942.771921220] [bt_navigator]: Goal succeeded
+[ros2-11] [behavior_server-5] [INFO] [1796515942.773591131] [behavior_server]: Running spin
+[ros2-11] [behavior_server-5] [INFO] [1796515942.773902233] [behavior_server]: Turning 6.28 for spin behavior.
+[python3-9] [INFO] [1796515943.144810146] [localisation]: Estimate (7.971626468343999, 1.7953459807232441, 0.12834475508175242 rad)
+[python3-9] [INFO] [1796515943.491331745] [localisation]: Estimate (7.979496197237353, 1.8015345214980238, 0.47643635931260797 rad)
+[python3-9] [INFO] [1796515943.835404127] [localisation]: Estimate (7.968365508310578, 1.792826232496967, 0.81419238750288 rad)
+[python3-9] [INFO] [1796515944.181951170] [localisation]: Estimate (7.963455575222083, 1.7860830267886083, 1.1573953371375527 rad)
+[python3-9] [INFO] [1796515944.511551031] [localisation]: Estimate (7.960994756739049, 1.7772518323117594, 1.498647398801325 rad)
+[python3-9] [INFO] [1796515944.858623317] [localisation]: Estimate (7.961329043211451, 1.7819508419373278, 1.8417713794841324 rad)
+[python3-9] [INFO] [1796515945.035172390] [localisation]: Map updated: 202 x 162 cells, resolution 0.05000000074505806 m, origin (-1.540428608783666, -1.5614743762942545)
+[python3-9] [INFO] [1796515945.203319035] [localisation]: Estimate (7.963403984434015, 1.7810644738043555, 2.185312148307347 rad)
+[python3-9] [INFO] [1796515945.554362434] [localisation]: Estimate (7.967477367648993, 1.777036038131015, 2.525380986359456 rad)
+[python3-9] [INFO] [1796515945.927385496] [localisation]: Estimate (7.9743691388094735, 1.773036872058052, 2.8707707039719352 rad)
+[python3-9] [INFO] [1796515946.259855820] [localisation]: Estimate (7.9737585649260865, 1.7726260680022334, -3.0757291613315845 rad)
+[python3-9] [INFO] [1796515946.589414738] [localisation]: Estimate (7.973021153677138, 1.7880669290302673, -2.7261831336713738 rad)
+[python3-9] [INFO] [1796515946.946942971] [localisation]: Estimate (7.969531553536809, 1.7861365242887985, -2.383384977094223 rad)
+[python3-9] [INFO] [1796515947.284188156] [localisation]: Estimate (7.9824391229994625, 1.8004446550696516, -2.0350221274364744 rad)
+[python3-9] [INFO] [1796515947.648805132] [localisation]: Estimate (7.983633241011365, 1.7988502995528082, -1.6946432183487927 rad)
+[python3-9] [INFO] [1796515948.007309471] [localisation]: Estimate (7.981613353009772, 1.7833965585589817, -1.3572298540747394 rad)
+[python3-9] [INFO] [1796515948.322671925] [localisation]: Estimate (7.975172565636166, 1.799805206689974, -1.0052372242726828 rad)
+[python3-9] [INFO] [1796515948.646888690] [localisation]: Estimate (7.9860347331985535, 1.7991404621730973, -0.659730135449293 rad)
+[python3-9] [INFO] [1796515949.012037149] [localisation]: Estimate (7.974059758708133, 1.804708668592534, -0.32483456671267436 rad)
+[ros2-11] [behavior_server-5] [INFO] [1796515949.074247244] [behavior_server]: spin completed successfully
+[python3-9] [INFO] [1796515950.026213878] [localisation]: Map updated: 202 x 162 cells, resolution 0.05000000074505806 m, origin (-1.540428608783666, -1.5614743762942545)
+[python3-9] [INFO] [1796515955.035153695] [localisation]: Map updated: 202 x 162 cells, resolution 0.05000000074505806 m, origin (-1.540428608783666, -1.5614743762942545)
+[ros2-11] [bt_navigator-6] [INFO] [1796515959.636240710] [bt_navigator]: Begin navigating from current location (7.97, 1.80) to (1.98, 5.96)
+[ros2-11] [controller_server-1] [INFO] [1796515959.666000711] [controller_server]: Received a goal, begin computing control effort.
+[python3-9] [INFO] [1796515960.028542466] [localisation]: Map updated: 202 x 162 cells, resolution 0.05000000074505806 m, origin (-1.540428608783666, -1.5614743762942545)
+[python3-9] [INFO] [1796515960.685930959] [localisation]: Estimate (7.889481245520578, 1.8105502825521274, 0.026481710964538423 rad)
+[ros2-11] [controller_server-1] [INFO] [1796515960.716367272] [controller_server]: Passing new path to controller.
+[python3-9] [INFO] [1796515961.271195411] [localisation]: Estimate (7.845092641754681, 1.8029220026800177, 0.38167075311790677 rad)
+[python3-9] [INFO] [1796515961.652609765] [localisation]: Estimate (7.844953099715724, 1.7945658910042772, 0.7252527148383086 rad)
+[ros2-11] [controller_server-1] [INFO] [1796515961.716272025] [controller_server]: Passing new path to controller.
+[python3-9] [INFO] [1796515961.969810655] [localisation]: Estimate (7.855179301526878, 1.8115817029658179, 1.1579246835655523 rad)
+[python3-9] [INFO] [1796515962.204890599] [localisation]: Estimate (7.869856128912409, 1.83677955008337, 1.450512471840984 rad)
+[python3-9] [INFO] [1796515962.538057482] [localisation]: Estimate (7.8610208735568605, 1.9634553709937266, 1.8543151536130869 rad)
+[ros2-11] [controller_server-1] [INFO] [1796515962.716269910] [controller_server]: Passing new path to controller.
+[python3-9] [INFO] [1796515962.879744228] [localisation]: Estimate (7.783669060756205, 2.107666434059398, 2.2259972864943367 rad)
+[python3-9] [INFO] [1796515963.476741416] [localisation]: Estimate (7.6053136561494865, 2.264376125992483, 2.538533924848195 rad)
+[ros2-11] [controller_server-1] [INFO] [1796515963.766934771] [controller_server]: Passing new path to controller.
+[python3-9] [INFO] [1796515964.071391318] [localisation]: Estimate (7.389968176476184, 2.4075040373767833, 2.508778442414933 rad)
+[ros2-11] [controller_server-1] [INFO] [1796515964.766275387] [controller_server]: Passing new path to controller.
+[python3-9] [INFO] [1796515964.847513693] [localisation]: Estimate (7.148916138376165, 2.5882683834317826, 2.416266182870497 rad)
+[python3-9] [INFO] [1796515965.032708420] [localisation]: Map updated: 202 x 163 cells, resolution 0.05000000074505806 m, origin (-1.540428608783666, -1.5614743762942545)
+[ros2-11] [planner_server-3] [INFO] [1796515965.511569142] [global_costmap.global_costmap]: StaticLayer: Resizing costmap to 202 X 163 at 0.050000 m/pix
+[python3-9] [INFO] [1796515965.532005573] [localisation]: Estimate (6.9449639384121635, 2.7847326505135177, 2.4371452767414463 rad)
+[ros2-11] [controller_server-1] [INFO] [1796515965.816289412] [controller_server]: Passing new path to controller.
+[python3-9] [INFO] [1796515966.241502235] [localisation]: Estimate (6.7210506450582885, 2.9739011844367957, 2.6057769795805257 rad)
+[ros2-11] [controller_server-1] [INFO] [1796515966.816296388] [controller_server]: Passing new path to controller.
+[python3-9] [INFO] [1796515966.951758774] [localisation]: Estimate (6.463053283359344, 3.099691628255503, 2.6594439326342862 rad)
+[python3-9] [INFO] [1796515967.666374999] [localisation]: Estimate (6.210383128880867, 3.2473081280797276, 2.555050926208519 rad)
+[ros2-11] [controller_server-1] [INFO] [1796515967.866302052] [controller_server]: Passing new path to controller.
+[python3-9] [INFO] [1796515968.373482469] [localisation]: Estimate (5.978789747986923, 3.4025291762856744, 2.464564013501671 rad)
+[ros2-11] [controller_server-1] [INFO] [1796515968.866329118] [controller_server]: Passing new path to controller.
+[python3-9] [INFO] [1796515969.073316182] [localisation]: Estimate (5.750775775340485, 3.5942628923502746, 2.483585558460841 rad)
+[python3-9] [INFO] [1796515969.768162803] [localisation]: Estimate (5.497726708258623, 3.767432930642887, 2.5848034064541117 rad)
+[ros2-11] [controller_server-1] [INFO] [1796515969.916291573] [controller_server]: Passing new path to controller.
+[python3-9] [INFO] [1796515970.036252548] [localisation]: Map updated: 202 x 163 cells, resolution 0.05000000074505806 m, origin (-1.540428608783666, -1.5614743762942545)
+[python3-9] [INFO] [1796515970.465489848] [localisation]: Estimate (5.2460882569641685, 3.9245800997162625, 2.578951471179433 rad)
+[ros2-11] [controller_server-1] [INFO] [1796515970.916405409] [controller_server]: Passing new path to controller.
+[python3-9] [INFO] [1796515971.188408002] [localisation]: Estimate (5.018898535273468, 4.102505012999934, 2.47746388185753 rad)
+[python3-9] [INFO] [1796515971.759752281] [localisation]: Estimate (4.811282884247453, 4.269777738036559, 2.4685966068892267 rad)
+[ros2-11] [controller_server-1] [INFO] [1796515971.916294397] [controller_server]: Passing new path to controller.
+[python3-9] [INFO] [1796515972.457195810] [localisation]: Estimate (4.574479371389135, 4.433418863273925, 2.5551233623542595 rad)
+[ros2-11] [controller_server-1] [INFO] [1796515972.966301076] [controller_server]: Passing new path to controller.
+[python3-9] [INFO] [1796515973.028021529] [localisation]: Estimate (4.383977019111025, 4.573830599794315, 2.542185002782757 rad)
+[python3-9] [INFO] [1796515973.620981514] [localisation]: Estimate (4.146196162915388, 4.7056075958706245, 2.5276589558807245 rad)
+[ros2-11] [controller_server-1] [INFO] [1796515973.966282059] [controller_server]: Passing new path to controller.
+[python3-9] [INFO] [1796515974.241177459] [localisation]: Estimate (3.9495482195364082, 4.848585633584349, 2.482770142023561 rad)
+[python3-9] [INFO] [1796515974.936372276] [localisation]: Estimate (3.7109601098072984, 5.035003830360148, 2.512350628191423 rad)
+[ros2-11] [controller_server-1] [INFO] [1796515975.016287329] [controller_server]: Passing new path to controller.
+[python3-9] [INFO] [1796515975.035105704] [localisation]: Map updated: 202 x 163 cells, resolution 0.05000000074505806 m, origin (-1.540428608783666, -1.5614743762942545)
+[python3-9] [INFO] [1796515975.649290304] [localisation]: Estimate (3.4843643028226823, 5.184865382452706, 2.5202222763982163 rad)
+[ros2-11] [controller_server-1] [INFO] [1796515976.017432345] [controller_server]: Passing new path to controller.
+[python3-9] [INFO] [1796515976.386540572] [localisation]: Estimate (3.2775960129364434, 5.340361810105432, 2.453832433003742 rad)
+[ros2-11] [controller_server-1] [INFO] [1796515977.066464227] [controller_server]: Passing new path to controller.
+[python3-9] [INFO] [1796515977.109539543] [localisation]: Estimate (3.08303810987567, 5.493120578484488, 2.4879227293628374 rad)
+[ros2-11] [controller_server-1] [INFO] [1796515978.066296983] [controller_server]: Passing new path to controller.
+[python3-9] [INFO] [1796515978.257275928] [localisation]: Estimate (2.8801728905603508, 5.657402943643844, 2.52393895200422 rad)
+[ros2-11] [controller_server-1] [INFO] [1796515979.116367556] [controller_server]: Passing new path to controller.
+[python3-9] [INFO] [1796515979.164568240] [localisation]: Estimate (2.6316422313079744, 5.787826528456166, 2.70577070102235 rad)
+[python3-9] [INFO] [1796515979.942444034] [localisation]: Estimate (2.4055999432793436, 5.867427159536331, 2.8607545043808447 rad)
+[python3-9] [INFO] [1796515980.038685051] [localisation]: Map updated: 202 x 163 cells, resolution 0.05000000074505806 m, origin (-1.540428608783666, -1.5614743762942545)
+[ros2-11] [controller_server-1] [INFO] [1796515980.116298949] [controller_server]: Passing new path to controller.
+[python3-9] [INFO] [1796515980.848491631] [localisation]: Estimate (2.158895228169577, 5.951245636802263, 2.686917805180181 rad)
+[ros2-11] [collision_monitor-9] [INFO] [1796515980.913975139] [collision_monitor]: Robot to approach for 1.200000 seconds away from collision
+[ros2-11] [collision_monitor-9] [INFO] [1796515980.951303901] [collision_monitor]: Robot to continue normal operation
+[ros2-11] [collision_monitor-9] [INFO] [1796515981.111909174] [collision_monitor]: Robot to approach for 1.200000 seconds away from collision
+[ros2-11] [controller_server-1] [INFO] [1796515981.116265536] [controller_server]: Passing new path to controller.
+[ros2-11] [collision_monitor-9] [INFO] [1796515981.214635369] [collision_monitor]: Robot to continue normal operation
+[python3-9] [INFO] [1796515981.435177324] [localisation]: Estimate (2.082951530027329, 6.011945774403824, 2.301518966103333 rad)
+[python3-9] [INFO] [1796515981.813185392] [localisation]: Estimate (2.0584484471009166, 6.0484656642598145, 1.92523654281017 rad)
+[python3-9] [INFO] [1796515982.060690523] [localisation]: Estimate (2.056508462717692, 6.056240525466868, 1.6125301722885552 rad)
+[ros2-11] [controller_server-1] [INFO] [1796515982.166278916] [controller_server]: Passing new path to controller.
+[python3-9] [INFO] [1796515982.306337913] [localisation]: Estimate (2.04771689784118, 6.067411423382772, 1.262901166528884 rad)
+[python3-9] [INFO] [1796515982.523019351] [localisation]: Estimate (2.0645633640797634, 6.046458518263497, 0.882474558411837 rad)
+[python3-9] [INFO] [1796515982.751400888] [localisation]: Estimate (2.0335237657895426, 6.019853420064697, 0.5106213034507281 rad)
+[ros2-11] [controller_server-1] [INFO] [1796515982.866324009] [controller_server]: Reached the goal!
+[ros2-11] [controller_server-1] [INFO] [1796515982.867137315] [controller_server]: Optimizer reset
+[ros2-11] [bt_navigator-6] [INFO] [1796515982.897376412] [bt_navigator]: Goal succeeded
+[ros2-11] [behavior_server-5] [INFO] [1796515982.899971229] [behavior_server]: Running spin
+[ros2-11] [behavior_server-5] [INFO] [1796515982.900721434] [behavior_server]: Turning 6.28 for spin behavior.
+[python3-9] [INFO] [1796515982.972794505] [localisation]: Estimate (2.010369842196604, 6.010013039675769, 0.14781676889448314 rad)
+[python3-9] [INFO] [1796515984.238684205] [localisation]: Estimate (2.0225028016606914, 6.014499411062407, 0.5181581569606069 rad)
+[python3-9] [INFO] [1796515984.561054055] [localisation]: Estimate (2.0150821580087497, 6.006653969386534, 0.8601593124598121 rad)
+[python3-9] [INFO] [1796515984.951596381] [localisation]: Estimate (2.0059269251124494, 6.013533117449118, 1.2047181162253757 rad)
+[python3-9] [INFO] [1796515985.050919985] [localisation]: Map updated: 202 x 163 cells, resolution 0.05000000074505806 m, origin (-1.540428608783666, -1.5614743762942545)
+[python3-9] [INFO] [1796515985.311286660] [localisation]: Estimate (2.005673930146691, 6.004589595514945, 1.549713848608489 rad)
+[python3-9] [INFO] [1796515985.638388116] [localisation]: Estimate (2.007375004977069, 6.016591470508325, 1.8901118224317994 rad)
+[python3-9] [INFO] [1796515985.985374615] [localisation]: Estimate (2.0222264199895355, 5.998933843891834, 2.2257456999664424 rad)
+[python3-9] [INFO] [1796515986.327707152] [localisation]: Estimate (2.02498725068463, 6.0008044972007175, 2.571297969900422 rad)
+[python3-9] [INFO] [1796515986.684087198] [localisation]: Estimate (2.011794434718722, 6.006565604158767, 2.9176650015135737 rad)
+[python3-9] [INFO] [1796515987.008493207] [localisation]: Estimate (2.0163047286242426, 6.006533840341402, -3.0233787462511885 rad)
+[python3-9] [INFO] [1796515987.342221996] [localisation]: Estimate (2.0233406997372168, 6.0141450895063, -2.6849011703332613 rad)
+[python3-9] [INFO] [1796515987.681264155] [localisation]: Estimate (2.0172739167705034, 6.009517433384285, -2.339488718031045 rad)
+[python3-9] [INFO] [1796515988.040665880] [localisation]: Estimate (2.014021257266601, 5.999762429037002, -1.995683981045996 rad)
+[python3-9] [INFO] [1796515988.379279212] [localisation]: Estimate (2.016995844553993, 6.017065164900825, -1.6497622318466434 rad)
+[python3-9] [INFO] [1796515988.732543589] [localisation]: Estimate (2.026448938225473, 6.004819078363482, -1.3103945864521898 rad)
+[python3-9] [INFO] [1796515989.069680332] [localisation]: Estimate (2.02104251956811, 6.020174380936329, -0.9695643314680022 rad)
+[python3-9] [INFO] [1796515989.416651867] [localisation]: Estimate (2.0008731297480864, 6.018927563756545, -0.6251394484131446 rad)
+[python3-9] [INFO] [1796515989.766345510] [localisation]: Estimate (2.048107232058266, 6.018647450657531, -0.29321903808321653 rad)
+[python3-9] [INFO] [1796515990.044075527] [localisation]: Map updated: 202 x 163 cells, resolution 0.05000000074505806 m, origin (-1.540428608783666, -1.5614743762942545)
+[python3-9] [INFO] [1796515990.088626583] [localisation]: Estimate (2.013390108512018, 6.017047374411487, 0.06121017669817204 rad)
+[ros2-11] [behavior_server-5] [INFO] [1796515990.202256879] [behavior_server]: spin completed successfully
+[python3-9] [INFO] [1796515995.036550386] [localisation]: Map updated: 202 x 163 cells, resolution 0.05000000074505806 m, origin (-1.540428608783666, -1.5614743762942545)
+[python3-9] [INFO] [1796516000.040526920] [localisation]: Map updated: 202 x 163 cells, resolution 0.05000000074505806 m, origin (-1.540428608783666, -1.5614743762942545)
+[python3-9] [INFO] [1796516005.052108327] [localisation]: Map updated: 202 x 163 cells, resolution 0.05000000074505806 m, origin (-1.540428608783666, -1.5614743762942545)
+[ros2-11] [bt_navigator-6] [INFO] [1796516005.078133492] [bt_navigator]: Begin navigating from current location (2.01, 6.02) to (-0.92, 4.26)
+[ros2-11] [controller_server-1] [INFO] [1796516005.100161863] [controller_server]: Received a goal, begin computing control effort.
+[ros2-11] [controller_server-1] [INFO] [1796516006.150391384] [controller_server]: Passing new path to controller.
+[python3-9] [INFO] [1796516006.663230204] [localisation]: Estimate (1.7684405742384952, 5.961269734326363, 0.28342466837626756 rad)
+[ros2-11] [controller_server-1] [INFO] [1796516007.150672085] [controller_server]: Passing new path to controller.
+[python3-9] [INFO] [1796516007.632465843] [localisation]: Estimate (1.5108923729294879, 5.852108820036036, 0.467818727436357 rad)
+[ros2-11] [controller_server-1] [INFO] [1796516008.200399753] [controller_server]: Passing new path to controller.
+[python3-9] [INFO] [1796516008.566400221] [localisation]: Estimate (1.277955710976062, 5.727078309629426, 0.4705666328557705 rad)
+[ros2-11] [controller_server-1] [INFO] [1796516009.200406523] [controller_server]: Passing new path to controller.
+[python3-9] [INFO] [1796516009.977875929] [localisation]: Estimate (1.035921642803348, 5.615800558029602, 0.2823270590624778 rad)
+[python3-9] [INFO] [1796516010.035854666] [localisation]: Map updated: 202 x 163 cells, resolution 0.05000000074505806 m, origin (-1.540428608783666, -1.5614743762942545)
+[ros2-11] [controller_server-1] [INFO] [1796516010.250397573] [controller_server]: Passing new path to controller.
+[python3-9] [INFO] [1796516010.953008943] [localisation]: Estimate (0.8815350130456382, 5.606630216898661, -0.06988057260830734 rad)
+[ros2-11] [controller_server-1] [INFO] [1796516011.250409875] [controller_server]: Passing new path to controller.
+[python3-9] [INFO] [1796516011.562516316] [localisation]: Estimate (0.7775117436399039, 5.63656605190174, -0.4481677420457983 rad)
+[python3-9] [INFO] [1796516011.904488449] [localisation]: Estimate (0.7338423319525139, 5.665638120938507, -0.7609989101974349 rad)
+[python3-9] [INFO] [1796516012.247152619] [localisation]: Estimate (0.7414380939105091, 5.68246358899288, -1.1581746537416513 rad)
+[ros2-11] [controller_server-1] [INFO] [1796516012.300556243] [controller_server]: Passing new path to controller.
+[python3-9] [INFO] [1796516012.472597074] [localisation]: Estimate (0.7600428635898048, 5.655229066133909, -1.4638308667432043 rad)
+[python3-9] [INFO] [1796516012.701932650] [localisation]: Estimate (0.7598838062706403, 5.649112771725735, -1.769009539188841 rad)
+[python3-9] [INFO] [1796516013.056704808] [localisation]: Estimate (0.7275925765434645, 5.592941071402699, -2.215551664356645 rad)
+[ros2-11] [controller_server-1] [INFO] [1796516013.300398646] [controller_server]: Passing new path to controller.
+[python3-9] [INFO] [1796516013.391507928] [localisation]: Estimate (0.6695963068504978, 5.540178631096998, -2.578495183015177 rad)
+[python3-9] [INFO] [1796516014.332704918] [localisation]: Estimate (0.3970370521802064, 5.429215772798109, -2.764783096415021 rad)
+[ros2-11] [controller_server-1] [INFO] [1796516014.350404168] [controller_server]: Passing new path to controller.
+[python3-9] [INFO] [1796516015.045769075] [localisation]: Map updated: 202 x 163 cells, resolution 0.05000000074505806 m, origin (-1.548566598740924, -1.5614743762942545)
+[python3-9] [INFO] [1796516015.248360859] [localisation]: Estimate (0.15847286580941716, 5.296995006265018, -2.499560288986683 rad)
+[ros2-11] [controller_server-1] [INFO] [1796516015.350399458] [controller_server]: Passing new path to controller.
+[ros2-11] [planner_server-3] [INFO] [1796516015.511605279] [global_costmap.global_costmap]: StaticLayer: Resizing costmap to 202 X 163 at 0.050000 m/pix
+[python3-9] [INFO] [1796516015.826587853] [localisation]: Estimate (-0.020503459609676138, 5.143726136765672, -2.397880209925572 rad)
+[ros2-11] [controller_server-1] [INFO] [1796516016.350416841] [controller_server]: Passing new path to controller.
+[python3-9] [INFO] [1796516016.490919308] [localisation]: Estimate (-0.23095791417020856, 4.95843514458016, -2.3811215732348474 rad)
+[python3-9] [INFO] [1796516017.099181513] [localisation]: Estimate (-0.407215810935257, 4.787485888802132, -2.3404649934494812 rad)
+[ros2-11] [controller_server-1] [INFO] [1796516017.400417293] [controller_server]: Passing new path to controller.
+[python3-9] [INFO] [1796516017.798494166] [localisation]: Estimate (-0.5946790628086283, 4.595179127294475, -2.3533992112011664 rad)
+[ros2-11] [controller_server-1] [INFO] [1796516018.400500903] [controller_server]: Passing new path to controller.
+[python3-9] [INFO] [1796516018.621798991] [localisation]: Estimate (-0.7661612526090508, 4.385469087129387, -2.177489718287693 rad)
+[python3-9] [INFO] [1796516019.207310217] [localisation]: Estimate (-0.8253707633273866, 4.2600599783715385, -1.7976755646777964 rad)
+[ros2-11] [controller_server-1] [INFO] [1796516019.450399025] [controller_server]: Passing new path to controller.
+[python3-9] [INFO] [1796516019.551068994] [localisation]: Estimate (-0.825909365908379, 4.220561191502426, -1.438167559301008 rad)
+[python3-9] [INFO] [1796516019.789081906] [localisation]: Estimate (-0.8227373027018321, 4.1849600189929586, -1.1471075505039854 rad)
+[python3-9] [INFO] [1796516020.016310082] [localisation]: Estimate (-0.8348808466453719, 4.2280503762073876, -0.8398923374134126 rad)
+[python3-9] [INFO] [1796516020.040311772] [localisation]: Map updated: 203 x 163 cells, resolution 0.05000000074505806 m, origin (-1.5698251933498035, -1.5614743762942545)
+[python3-9] [INFO] [1796516020.241675750] [localisation]: Estimate (-0.8510174682883433, 4.242960527364664, -0.5236307574030747 rad)
+[ros2-11] [controller_server-1] [INFO] [1796516020.300451173] [controller_server]: Reached the goal!
+[ros2-11] [controller_server-1] [INFO] [1796516020.301404198] [controller_server]: Optimizer reset
+[ros2-11] [bt_navigator-6] [INFO] [1796516020.329245282] [bt_navigator]: Goal succeeded
+[ros2-11] [behavior_server-5] [INFO] [1796516020.332623114] [behavior_server]: Running spin
+[ros2-11] [behavior_server-5] [INFO] [1796516020.332833097] [behavior_server]: Turning 6.28 for spin behavior.
+[ros2-11] [planner_server-3] [INFO] [1796516020.511605064] [global_costmap.global_costmap]: StaticLayer: Resizing costmap to 203 X 163 at 0.050000 m/pix
+[python3-9] [INFO] [1796516020.603072217] [localisation]: Estimate (-0.870337591949308, 4.251481250675959, -0.11415661808691834 rad)
+[python3-9] [INFO] [1796516020.914144900] [localisation]: Estimate (-0.865844846225112, 4.2520779010975085, 0.23035555579785508 rad)
+[python3-9] [INFO] [1796516021.287093617] [localisation]: Estimate (-0.8619585738644768, 4.254659958067481, 0.5728869229789301 rad)
+[python3-9] [INFO] [1796516021.734930820] [localisation]: Estimate (-0.8660760578425064, 4.251855507016351, 0.9191333388444548 rad)
+[python3-9] [INFO] [1796516022.141204092] [localisation]: Estimate (-0.8622818141730779, 4.254443582647833, 1.2483116437341566 rad)
+[python3-9] [INFO] [1796516022.502679929] [localisation]: Estimate (-0.863078454845625, 4.251035795832208, 1.6039278537141324 rad)
+[python3-9] [INFO] [1796516022.854096801] [localisation]: Estimate (-0.8629949795459078, 4.244164952235476, 1.9492134361065971 rad)
+[python3-9] [INFO] [1796516023.209778644] [localisation]: Estimate (-0.8624778998315662, 4.260978740313949, 2.2843591295280494 rad)
+[python3-9] [INFO] [1796516023.548224502] [localisation]: Estimate (-0.8635982367184608, 4.2645491135653675, 2.630668224733876 rad)
+[python3-9] [INFO] [1796516023.882422032] [localisation]: Estimate (-0.86094148031647, 4.264646954428098, 2.9736345955305694 rad)
+[python3-9] [INFO] [1796516024.220690134] [localisation]: Estimate (-0.8709094058014941, 4.263898319610062, -2.9689853609415917 rad)
+[python3-9] [INFO] [1796516024.553880125] [localisation]: Estimate (-0.8650922111435322, 4.265011568754779, -2.623356812804412 rad)
+[python3-9] [INFO] [1796516024.886594313] [localisation]: Estimate (-0.8649326085691005, 4.264328089151441, -2.2826442410808068 rad)
+[python3-9] [INFO] [1796516025.052225163] [localisation]: Map updated: 203 x 163 cells, resolution 0.05000000074505806 m, origin (-1.5698251933498035, -1.5614743762942545)
+[python3-9] [INFO] [1796516025.237645976] [localisation]: Estimate (-0.8504764515204781, 4.270040344902091, -1.9470497912270177 rad)
+[python3-9] [INFO] [1796516025.547663372] [localisation]: Estimate (-0.8610139097255245, 4.226988861544673, -1.5933937200074444 rad)
+[python3-9] [INFO] [1796516025.915826779] [localisation]: Estimate (-0.867093232124137, 4.246959876720562, -1.2532996199495323 rad)
+[python3-9] [INFO] [1796516026.342666072] [localisation]: Estimate (-0.8638115529410099, 4.240110467256028, -0.9056324136956351 rad)
+[python3-9] [INFO] [1796516026.714330480] [localisation]: Estimate (-0.862179732517373, 4.237735835752606, -0.5656205702463819 rad)
+[ros2-11] [behavior_server-5] [INFO] [1796516026.935227590] [behavior_server]: spin completed successfully
+[python3-9] [INFO] [1796516030.043257681] [localisation]: Map updated: 203 x 163 cells, resolution 0.05000000074505806 m, origin (-1.5698251933498035, -1.5614743762942545)
+[python3-9] [INFO] [1796516035.043073473] [localisation]: Map updated: 203 x 163 cells, resolution 0.05000000074505806 m, origin (-1.5698251933498035, -1.5614743762942545)
+[ros2-11] [bt_navigator-6] [INFO] [1796516039.570220740] [bt_navigator]: Begin navigating from current location (-0.86, 4.24) to (5.01, -0.84)
+[ros2-11] [controller_server-1] [INFO] [1796516039.591892575] [controller_server]: Received a goal, begin computing control effort.
+[python3-9] [INFO] [1796516040.039844775] [localisation]: Map updated: 203 x 163 cells, resolution 0.05000000074505806 m, origin (-1.5698251933498035, -1.5614743762942545)
+[ros2-11] [controller_server-1] [INFO] [1796516040.642658853] [controller_server]: Passing new path to controller.
+[python3-9] [INFO] [1796516041.042123330] [localisation]: Estimate (-0.8237044205648087, 4.214082896857641, -0.9185932294691839 rad)
+[python3-9] [INFO] [1796516041.499579164] [localisation]: Estimate (-0.7985172141491551, 4.159256155093207, -1.2881003336872248 rad)
+[ros2-11] [controller_server-1] [INFO] [1796516041.692208841] [controller_server]: Passing new path to controller.
+[python3-9] [INFO] [1796516042.063680417] [localisation]: Estimate (-0.7839236477002416, 3.997528955082413, -1.5909321320518988 rad)
+[ros2-11] [controller_server-1] [INFO] [1796516042.692127309] [controller_server]: Passing new path to controller.
+[python3-9] [INFO] [1796516042.817123063] [localisation]: Estimate (-0.8041396323841987, 3.7099900494099654, -1.6440264311663837 rad)
+[ros2-10] [async_slam_toolbox_node-1] WARNING: Logging before InitGoogleLogging() is written to STDERR
+[ros2-10] [async_slam_toolbox_node-1] W20261206 00:14:03.353732 44457 preprocessor.cc:67] Specified options.num_threads: 50 exceeds maximum available from the threading model Ceres was compiled with: 12.  Bounding to maximum number available.
+[python3-9] [INFO] [1796516043.430282962] [localisation]: Estimate (-0.8145869114444687, 3.4752897757334873, -1.5438268600497977 rad)
+[ros2-11] [controller_server-1] [INFO] [1796516043.692124971] [controller_server]: Passing new path to controller.
+[ros2-10] [async_slam_toolbox_node-1] W20261206 00:14:03.947090 44746 preprocessor.cc:67] Specified options.num_threads: 50 exceeds maximum available from the threading model Ceres was compiled with: 12.  Bounding to maximum number available.
+[python3-9] [INFO] [1796516043.993068913] [localisation]: Estimate (-0.7964588818116236, 3.2163394528837794, -1.4638390912790398 rad)
+[ros2-10] [async_slam_toolbox_node-1] W20261206 00:14:04.491539 44457 preprocessor.cc:67] Specified options.num_threads: 50 exceeds maximum available from the threading model Ceres was compiled with: 12.  Bounding to maximum number available.
+[python3-9] [INFO] [1796516044.615017927] [localisation]: Estimate (-0.7623423142111332, 2.9381998329419554, -1.4382429194388144 rad)
+[ros2-11] [controller_server-1] [INFO] [1796516044.743890986] [controller_server]: Passing new path to controller.
+[python3-9] [INFO] [1796516045.046507673] [localisation]: Map updated: 203 x 162 cells, resolution 0.05000000074505806 m, origin (-1.5873746960379744, -1.561320936632306)
+[ros2-10] [async_slam_toolbox_node-1] W20261206 00:14:05.119906 44457 preprocessor.cc:67] Specified options.num_threads: 50 exceeds maximum available from the threading model Ceres was compiled with: 12.  Bounding to maximum number available.
+[python3-9] [INFO] [1796516045.302985660] [localisation]: Estimate (-0.7311463165217531, 2.646996075074587, -1.5654208111464307 rad)
+[ros2-11] [planner_server-3] [INFO] [1796516045.511543922] [global_costmap.global_costmap]: StaticLayer: Resizing costmap to 203 X 162 at 0.050000 m/pix
+[ros2-10] [async_slam_toolbox_node-1] W20261206 00:14:05.697911 44746 preprocessor.cc:67] Specified options.num_threads: 50 exceeds maximum available from the threading model Ceres was compiled with: 12.  Bounding to maximum number available.
+[ros2-11] [controller_server-1] [INFO] [1796516045.792133669] [controller_server]: Passing new path to controller.
+[python3-9] [INFO] [1796516046.003182980] [localisation]: Estimate (-0.7387434066484816, 2.3747928939934404, -1.6589960252967038 rad)
+[ros2-10] [async_slam_toolbox_node-1] W20261206 00:14:06.285478 44457 preprocessor.cc:67] Specified options.num_threads: 50 exceeds maximum available from the threading model Ceres was compiled with: 12.  Bounding to maximum number available.
+[python3-9] [INFO] [1796516046.723524349] [localisation]: Estimate (-0.7650950961525025, 2.1340997288132595, -1.6948392233478569 rad)
+[ros2-11] [controller_server-1] [INFO] [1796516046.792281519] [controller_server]: Passing new path to controller.
+[ros2-10] [async_slam_toolbox_node-1] W20261206 00:14:06.882323 44746 preprocessor.cc:67] Specified options.num_threads: 50 exceeds maximum available from the threading model Ceres was compiled with: 12.  Bounding to maximum number available.
+[python3-9] [INFO] [1796516047.424425798] [localisation]: Estimate (-0.7953699157919505, 1.9005725052728368, -1.6149435556305194 rad)
+[ros2-11] [controller_server-1] [INFO] [1796516047.792113245] [controller_server]: Passing new path to controller.
+[python3-9] [INFO] [1796516048.127089135] [localisation]: Estimate (-0.7823059359912665, 1.6446140017461226, -1.3285707816532475 rad)
+[python3-9] [INFO] [1796516048.726165789] [localisation]: Estimate (-0.6815557688160649, 1.4091955620846142, -0.9548867882810707 rad)
+[ros2-11] [controller_server-1] [INFO] [1796516048.842211258] [controller_server]: Passing new path to controller.
+[python3-9] [INFO] [1796516049.420957276] [localisation]: Estimate (-0.4962448239739552, 1.2418315982962733, -0.5723924125533411 rad)
+[ros2-11] [controller_server-1] [INFO] [1796516049.842141287] [controller_server]: Passing new path to controller.
+[python3-9] [INFO] [1796516049.999435024] [localisation]: Estimate (-0.2656178353039851, 1.140936424357993, -0.23058675727523845 rad)
+[python3-9] [INFO] [1796516050.061595807] [localisation]: Map updated: 202 x 162 cells, resolution 0.05000000074505806 m, origin (-1.5388327889984181, -1.5687947718405408)
+[ros2-11] [planner_server-3] [INFO] [1796516050.512118480] [global_costmap.global_costmap]: StaticLayer: Resizing costmap to 202 X 162 at 0.050000 m/pix
+[python3-9] [INFO] [1796516050.546801293] [localisation]: Estimate (-0.005285486215163148, 1.1122649582178925, 0.019658343732462648 rad)
+[ros2-11] [controller_server-1] [INFO] [1796516050.893264126] [controller_server]: Passing new path to controller.
+[python3-9] [INFO] [1796516051.133959934] [localisation]: Estimate (0.23078335408116576, 1.139756259259461, 0.12795882922807614 rad)
+[python3-9] [INFO] [1796516051.827357002] [localisation]: Estimate (0.5209137946635786, 1.170733108959889, 0.09540737418909653 rad)
+[ros2-11] [controller_server-1] [INFO] [1796516051.892354158] [controller_server]: Passing new path to controller.
+[python3-9] [INFO] [1796516052.450531348] [localisation]: Estimate (0.767998288798049, 1.1768514444601568, -0.04010778000802862 rad)
+[ros2-11] [controller_server-1] [INFO] [1796516052.942138810] [controller_server]: Passing new path to controller.
+[python3-9] [INFO] [1796516053.047494232] [localisation]: Estimate (1.0075910839653537, 1.1599297239493092, -0.11127559436525473 rad)
+[python3-9] [INFO] [1796516053.753667614] [localisation]: Estimate (1.3122576820348126, 1.1340833030557296, -0.06557686125738618 rad)
+[ros2-11] [controller_server-1] [INFO] [1796516053.942166127] [controller_server]: Passing new path to controller.
+[python3-9] [INFO] [1796516054.487629119] [localisation]: Estimate (1.6127525125907425, 1.0999162130870028, -0.12891006188899704 rad)
+[ros2-11] [controller_server-1] [INFO] [1796516054.992530638] [controller_server]: Passing new path to controller.
+[python3-9] [INFO] [1796516055.053376063] [localisation]: Map updated: 202 x 162 cells, resolution 0.05000000074505806 m, origin (-1.5388327889984181, -1.5687947718405408)
+[python3-9] [INFO] [1796516055.193763518] [localisation]: Estimate (1.8743140875540152, 1.0611742771445662, -0.1326816695087454 rad)
+[python3-9] [INFO] [1796516055.762651778] [localisation]: Estimate (2.1033532983839196, 1.0252172181021162, -0.11663257574231589 rad)
+[ros2-11] [controller_server-1] [INFO] [1796516055.992125213] [controller_server]: Passing new path to controller.
+[python3-9] [INFO] [1796516056.468045563] [localisation]: Estimate (2.3656260673444316, 0.9995344535501658, -0.16134931508918382 rad)
+[ros2-11] [controller_server-1] [INFO] [1796516057.042115470] [controller_server]: Passing new path to controller.
+[python3-9] [INFO] [1796516057.315797248] [localisation]: Estimate (2.6206429902582262, 0.9397871383222571, -0.312414364827292 rad)
+[ros2-11] [controller_server-1] [INFO] [1796516058.042136643] [controller_server]: Passing new path to controller.
+[python3-9] [INFO] [1796516058.330088058] [localisation]: Estimate (2.8535424722735274, 0.8443477049727355, -0.4013705385739568 rad)
+[ros2-11] [controller_server-1] [INFO] [1796516059.092203516] [controller_server]: Passing new path to controller.
+[python3-9] [INFO] [1796516059.365265168] [localisation]: Estimate (3.0883477258080756, 0.7669729409482137, -0.2551172778571065 rad)
+[python3-9] [INFO] [1796516060.043872159] [localisation]: Map updated: 202 x 162 cells, resolution 0.05000000074505806 m, origin (-1.5388327889984181, -1.5687947718405408)
+[ros2-11] [controller_server-1] [INFO] [1796516060.093185275] [controller_server]: Passing new path to controller.
+[python3-9] [INFO] [1796516060.302360645] [localisation]: Estimate (3.3482471499303306, 0.7327249613737374, -0.0621393942478593 rad)
+[ros2-11] [controller_server-1] [INFO] [1796516061.142113530] [controller_server]: Passing new path to controller.
+[python3-9] [INFO] [1796516061.219939638] [localisation]: Estimate (3.6068106008667398, 0.71725026357638, -0.13264606070442095 rad)
+[python3-9] [INFO] [1796516062.015381796] [localisation]: Estimate (3.8471985399517847, 0.656189617549677, -0.3205219496056683 rad)
+[ros2-11] [controller_server-1] [INFO] [1796516062.144378140] [controller_server]: Passing new path to controller.
+[python3-9] [INFO] [1796516062.827267299] [localisation]: Estimate (4.03847358818446, 0.5659716681120188, -0.6271348685813214 rad)
+[ros2-11] [controller_server-1] [INFO] [1796516063.142106536] [controller_server]: Passing new path to controller.
+[python3-9] [INFO] [1796516063.271919125] [localisation]: Estimate (4.121942153264495, 0.4841278284866938, -0.935540407751814 rad)
+[python3-9] [INFO] [1796516063.843471157] [localisation]: Estimate (4.18257789527862, 0.3535450106643402, -1.303308518480231 rad)
+[ros2-11] [controller_server-1] [INFO] [1796516064.192136343] [controller_server]: Passing new path to controller.
+[python3-9] [INFO] [1796516064.661159521] [localisation]: Estimate (4.213398056320411, 0.08780533889840497, -1.550564059666323 rad)
+[python3-9] [INFO] [1796516065.054409692] [localisation]: Map updated: 202 x 162 cells, resolution 0.05000000074505806 m, origin (-1.5388327889984181, -1.5687947718405408)
+[ros2-11] [controller_server-1] [INFO] [1796516065.192128375] [controller_server]: Passing new path to controller.
+[python3-9] [INFO] [1796516065.444092907] [localisation]: Estimate (4.222619500767755, -0.17419318577363146, -1.5267516283415041 rad)
+[ros2-11] [controller_server-1] [INFO] [1796516066.192796000] [controller_server]: Passing new path to controller.
+[python3-9] [INFO] [1796516066.352786440] [localisation]: Estimate (4.239073963838578, -0.40508128127571574, -1.409681114277146 rad)
+[ros2-11] [controller_server-1] [INFO] [1796516067.242135510] [controller_server]: Passing new path to controller.
+[python3-9] [INFO] [1796516067.871038448] [localisation]: Estimate (4.323467287712549, -0.6516437209091012, -1.0868543702645308 rad)
+[ros2-11] [controller_server-1] [INFO] [1796516068.242158079] [controller_server]: Passing new path to controller.
+[python3-9] [INFO] [1796516068.539605699] [localisation]: Estimate (4.405510465628686, -0.7560199805654866, -0.7234433964867121 rad)
+[python3-9] [INFO] [1796516069.120969283] [localisation]: Estimate (4.536089869561037, -0.8400080821348901, -0.36031807174049985 rad)
+[ros2-11] [controller_server-1] [INFO] [1796516069.292240472] [controller_server]: Passing new path to controller.
+[python3-9] [INFO] [1796516069.697404198] [localisation]: Estimate (4.689013739098513, -0.8682759836982283, 0.0013805101316458736 rad)
+[ros2-11] [controller_server-1] [INFO] [1796516069.892588876] [controller_server]: Reached the goal!
+[ros2-11] [controller_server-1] [INFO] [1796516069.893988464] [controller_server]: Optimizer reset
+[ros2-11] [bt_navigator-6] [INFO] [1796516069.920733128] [bt_navigator]: Goal succeeded
+[ros2-11] [behavior_server-5] [INFO] [1796516069.923473903] [behavior_server]: Running spin
+[ros2-11] [behavior_server-5] [INFO] [1796516069.923757501] [behavior_server]: Turning 6.28 for spin behavior.
+[python3-9] [INFO] [1796516070.053305668] [localisation]: Map updated: 202 x 162 cells, resolution 0.05000000074505806 m, origin (-1.5388327889984181, -1.5687947718405408)
+[python3-9] [INFO] [1796516070.258716494] [localisation]: Estimate (4.809147115136712, -0.8644639368847936, 0.26408834047107244 rad)
+[python3-9] [INFO] [1796516070.585573488] [localisation]: Estimate (4.805030519302504, -0.8654128850915621, 0.5941550065049838 rad)
+[python3-9] [INFO] [1796516070.940196799] [localisation]: Estimate (4.815175636876316, -0.8601141080826331, 0.9364285151990279 rad)
+[python3-9] [INFO] [1796516071.280324687] [localisation]: Estimate (4.8085027470305, -0.8645428848543499, 1.280482944127796 rad)
+[python3-9] [INFO] [1796516071.623544204] [localisation]: Estimate (4.790457825298318, -0.8706513944772281, 1.6090017007153943 rad)
+[python3-9] [INFO] [1796516071.950415834] [localisation]: Estimate (4.790340207506949, -0.8675765256512564, 1.9594167297156861 rad)
+[python3-9] [INFO] [1796516072.286098564] [localisation]: Estimate (4.788353709371208, -0.8612261925958806, 2.3048123702505467 rad)
+[python3-9] [INFO] [1796516072.629142644] [localisation]: Estimate (4.814996913338407, -0.8751264545243449, 2.6524257680169803 rad)
+[python3-9] [INFO] [1796516073.037604389] [localisation]: Estimate (4.805262715423473, -0.8721294146000077, 2.9947631862629325 rad)
+[python3-9] [INFO] [1796516073.356921298] [localisation]: Estimate (4.80675194437261, -0.8514173800269732, -2.932891957135389 rad)
+[python3-9] [INFO] [1796516073.710036099] [localisation]: Estimate (4.799971885449276, -0.8536448099018075, -2.6027303178787315 rad)
+[python3-9] [INFO] [1796516074.034850246] [localisation]: Estimate (4.785302142867934, -0.8690474053203949, -2.2630064656563302 rad)
+[python3-9] [INFO] [1796516074.411320250] [localisation]: Estimate (4.7874365311365805, -0.8732172150040679, -1.9160882964566814 rad)
+[python3-9] [INFO] [1796516074.788095055] [localisation]: Estimate (4.795544566275045, -0.8655216294252425, -1.5737100392715015 rad)
+[python3-9] [INFO] [1796516075.062487872] [localisation]: Map updated: 202 x 162 cells, resolution 0.05000000074505806 m, origin (-1.5388327889984181, -1.5687947718405408)
+[python3-9] [INFO] [1796516075.139927240] [localisation]: Estimate (4.797370620974433, -0.8708438340066231, -1.2347226264943478 rad)
+[python3-9] [INFO] [1796516075.598829710] [localisation]: Estimate (4.800379557634521, -0.8773582161638285, -0.7766987075778513 rad)
+[python3-9] [INFO] [1796516075.945128753] [localisation]: Estimate (4.787408707936154, -0.8633381295325592, -0.43014965862072674 rad)
+[python3-9] [INFO] [1796516076.273689861] [localisation]: Estimate (4.802558886794172, -0.868052869450916, -0.08733916326323844 rad)
+[ros2-11] [behavior_server-5] [INFO] [1796516076.324143342] [behavior_server]: spin completed successfully
+[python3-9] [INFO] [1796516080.051830276] [localisation]: Map updated: 202 x 162 cells, resolution 0.05000000074505806 m, origin (-1.5388327889984181, -1.5687947718405408)
+[python3-9] [INFO] [1796516085.059199720] [localisation]: Map updated: 202 x 162 cells, resolution 0.05000000074505806 m, origin (-1.5388327889984181, -1.5687947718405408)
+[ros2-11] [bt_navigator-6] [INFO] [1796516089.267481457] [bt_navigator]: Begin navigating from current location (4.80, -0.87) to (6.59, 0.16)
+[ros2-11] [controller_server-1] [INFO] [1796516089.279612925] [controller_server]: Received a goal, begin computing control effort.
+[python3-9] [INFO] [1796516090.055501276] [localisation]: Map updated: 202 x 162 cells, resolution 0.05000000074505806 m, origin (-1.5388327889984181, -1.5687947718405408)
+[ros2-11] [controller_server-1] [INFO] [1796516090.329803360] [controller_server]: Passing new path to controller.
+[python3-9] [INFO] [1796516090.762879461] [localisation]: Estimate (5.070986107214731, -0.8782703846487113, -0.07008756693976693 rad)
+[ros2-11] [controller_server-1] [INFO] [1796516091.330904712] [controller_server]: Passing new path to controller.
+[python3-9] [INFO] [1796516091.474699875] [localisation]: Estimate (5.357451902823396, -0.8791883913016609, 0.1765478735806505 rad)
+[python3-9] [INFO] [1796516092.039185017] [localisation]: Estimate (5.611570255280807, -0.7965247454533181, 0.46968159099266177 rad)
+[ros2-11] [controller_server-1] [INFO] [1796516092.379985782] [controller_server]: Passing new path to controller.
+[python3-9] [INFO] [1796516092.602583162] [localisation]: Estimate (5.801421940495636, -0.6513135034434842, 0.77053522490756 rad)
+[python3-9] [INFO] [1796516093.175833462] [localisation]: Estimate (5.9742937486821255, -0.4685509962421678, 0.8344222287766454 rad)
+[ros2-11] [controller_server-1] [INFO] [1796516093.380654516] [controller_server]: Passing new path to controller.
+[python3-9] [INFO] [1796516093.887139292] [localisation]: Estimate (6.185715912272631, -0.26539987753549965, 0.7470609229353526 rad)
+[ros2-10] [async_slam_toolbox_node-1] W20261206 00:14:54.129694 44457 preprocessor.cc:67] Specified options.num_threads: 50 exceeds maximum available from the threading model Ceres was compiled with: 12.  Bounding to maximum number available.
+[ros2-11] [controller_server-1] [INFO] [1796516094.429840371] [controller_server]: Passing new path to controller.
+[python3-9] [INFO] [1796516094.803015202] [localisation]: Estimate (6.397688188491738, -0.07099717857850407, 0.6408697991132096 rad)
+[ros2-10] [async_slam_toolbox_node-1] W20261206 00:14:54.836493 44457 preprocessor.cc:67] Specified options.num_threads: 50 exceeds maximum available from the threading model Ceres was compiled with: 12.  Bounding to maximum number available.
+[python3-9] [INFO] [1796516095.054164560] [localisation]: Map updated: 202 x 162 cells, resolution 0.05000000074505806 m, origin (-1.539213061002106, -1.5754557685831259)
+[ros2-11] [controller_server-1] [INFO] [1796516095.429817494] [controller_server]: Passing new path to controller.
+[ros2-11] [planner_server-3] [INFO] [1796516095.511724516] [global_costmap.global_costmap]: StaticLayer: Resizing costmap to 202 X 162 at 0.050000 m/pix
+[python3-9] [INFO] [1796516095.624281596] [localisation]: Estimate (6.554919931660983, 0.01224824088727284, 0.30241442399198737 rad)
+[ros2-11] [controller_server-1] [INFO] [1796516095.730865445] [controller_server]: Reached the goal!
+[ros2-11] [controller_server-1] [INFO] [1796516095.731722849] [controller_server]: Optimizer reset
+[ros2-11] [bt_navigator-6] [INFO] [1796516095.759316491] [bt_navigator]: Goal succeeded
+[ros2-11] [behavior_server-5] [INFO] [1796516095.762829309] [behavior_server]: Running spin
+[ros2-11] [behavior_server-5] [INFO] [1796516095.762929810] [behavior_server]: Turning 6.28 for spin behavior.
+[python3-9] [INFO] [1796516096.570364770] [localisation]: Estimate (6.577940997611517, 0.017054368669670517, 0.6695856272456107 rad)
+[python3-9] [INFO] [1796516096.921326640] [localisation]: Estimate (6.576120843153814, 0.01153817226204195, 1.01210387685281 rad)
+[python3-9] [INFO] [1796516097.256313770] [localisation]: Estimate (6.569830764631577, 0.007335147303364089, 1.3498643116101572 rad)
+[python3-9] [INFO] [1796516097.598469954] [localisation]: Estimate (6.568400292070177, 0.002703808962248417, 1.6913895399785122 rad)
+[python3-9] [INFO] [1796516097.949057385] [localisation]: Estimate (6.562339039273692, 0.02124124672461858, 2.0398458290161474 rad)
+[python3-9] [INFO] [1796516098.311063133] [localisation]: Estimate (6.575092790206243, 0.007152223773842612, 2.3837966348406074 rad)
+[python3-9] [INFO] [1796516098.635898380] [localisation]: Estimate (6.574056256556434, 0.007064208840243347, 2.7236391529868897 rad)
+[python3-9] [INFO] [1796516099.014651435] [localisation]: Estimate (6.5779577064397845, 0.008110105577100308, 3.067971282989066 rad)
+[python3-9] [INFO] [1796516099.381170742] [localisation]: Estimate (6.572857137132496, 0.0047759695868117204, -2.87524106389246 rad)
+[python3-9] [INFO] [1796516099.730271302] [localisation]: Estimate (6.393458722651238, 0.0968298977867286, -2.5099906827252423 rad)
+[python3-9] [INFO] [1796516100.056198475] [localisation]: Map updated: 202 x 162 cells, resolution 0.05000000074505806 m, origin (-1.539213061002106, -1.5754557685831259)
+[python3-9] [INFO] [1796516100.104081866] [localisation]: Estimate (6.340265531866437, 0.017001566301942096, -2.1898696423315203 rad)
+[python3-9] [INFO] [1796516100.452046899] [localisation]: Estimate (6.336901620037183, 0.019246069914951557, -1.8404580705328788 rad)
+[python3-9] [INFO] [1796516100.784690662] [localisation]: Estimate (6.336439849891508, 0.012296427838619402, -1.5059465534182048 rad)
+[python3-9] [INFO] [1796516101.118890132] [localisation]: Estimate (6.337618796150492, 0.010754569704614022, -1.160520299165696 rad)
+[python3-9] [INFO] [1796516101.460335680] [localisation]: Estimate (6.348559869546312, 0.00915558901420163, -0.8196233671498484 rad)
+[python3-9] [INFO] [1796516101.792141409] [localisation]: Estimate (6.359072322323856, 0.0023318789824262227, -0.47457615620706556 rad)
+[python3-9] [INFO] [1796516102.121424480] [localisation]: Estimate (6.450997186383079, 0.01800226728872981, -0.13382030701391145 rad)
+[python3-9] [INFO] [1796516102.464738274] [localisation]: Estimate (6.577298373998418, 0.02973352416445637, 0.19438866306329677 rad)
+[ros2-11] [behavior_server-5] [INFO] [1796516102.463220086] [behavior_server]: spin completed successfully
+[python3-9] [INFO] [1796516105.058994604] [localisation]: Map updated: 202 x 162 cells, resolution 0.05000000074505806 m, origin (-1.539213061002106, -1.5754557685831259)
+[python3-9] [INFO] [1796516110.081331143] [localisation]: Map updated: 202 x 162 cells, resolution 0.05000000074505806 m, origin (-1.539213061002106, -1.5754557685831259)
+[ros2-11] [bt_navigator-6] [INFO] [1796516114.222579918] [bt_navigator]: Begin navigating from current location (6.58, 0.03) to (7.64, 0.05)
+[ros2-11] [controller_server-1] [INFO] [1796516114.243684034] [controller_server]: Received a goal, begin computing control effort.
+[python3-9] [INFO] [1796516115.051649294] [localisation]: Map updated: 202 x 162 cells, resolution 0.05000000074505806 m, origin (-1.539213061002106, -1.5754557685831259)
+[ros2-11] [controller_server-1] [INFO] [1796516115.294229872] [controller_server]: Passing new path to controller.
+[ros2-10] [async_slam_toolbox_node-1] W20261206 00:15:15.512527 44457 preprocessor.cc:67] Specified options.num_threads: 50 exceeds maximum available from the threading model Ceres was compiled with: 12.  Bounding to maximum number available.
+[python3-9] [INFO] [1796516115.675716356] [localisation]: Estimate (6.833051915401653, 0.055675991185057436, 0.03233312379554374 rad)
+[ros2-10] [async_slam_toolbox_node-1] W20261206 00:15:16.043423 44457 preprocessor.cc:67] Specified options.num_threads: 50 exceeds maximum available from the threading model Ceres was compiled with: 12.  Bounding to maximum number available.
+[ros2-11] [controller_server-1] [INFO] [1796516116.294095443] [controller_server]: Passing new path to controller.
+[python3-9] [INFO] [1796516116.503535801] [localisation]: Estimate (7.111387564642616, 0.05846384117075572, 0.02111136993467076 rad)
+[ros2-10] [async_slam_toolbox_node-1] W20261206 00:15:16.685292 44457 preprocessor.cc:67] Specified options.num_threads: 50 exceeds maximum available from the threading model Ceres was compiled with: 12.  Bounding to maximum number available.
+[ros2-11] [controller_server-1] [INFO] [1796516117.344078373] [controller_server]: Passing new path to controller.
+[python3-9] [INFO] [1796516117.382317116] [localisation]: Estimate (7.35777319409669, 0.06450837323737212, -0.0254186103247289 rad)
+[ros2-11] [controller_server-1] [INFO] [1796516117.444168101] [controller_server]: Reached the goal!
+[ros2-11] [controller_server-1] [INFO] [1796516117.445258894] [controller_server]: Optimizer reset
+[ros2-11] [bt_navigator-6] [INFO] [1796516117.473098307] [bt_navigator]: Goal succeeded
+[ros2-11] [behavior_server-5] [INFO] [1796516117.478210473] [behavior_server]: Running spin
+[ros2-11] [behavior_server-5] [INFO] [1796516117.478321072] [behavior_server]: Turning 6.28 for spin behavior.
+[python3-9] [INFO] [1796516118.081488237] [localisation]: Estimate (7.426505064807026, 0.060014594074283736, 0.3278898112762552 rad)
+[python3-9] [INFO] [1796516118.431298448] [localisation]: Estimate (7.419079439907524, 0.05596419346615697, 0.6644614935748061 rad)
+[python3-9] [INFO] [1796516118.777341285] [localisation]: Estimate (7.411949408015048, 0.05274546537494912, 1.0118242244117839 rad)
+[python3-9] [INFO] [1796516119.126272622] [localisation]: Estimate (7.410083684584791, 0.050727824670552646, 1.3504126773966107 rad)
+[python3-9] [INFO] [1796516119.523516286] [localisation]: Estimate (7.401687900007791, 0.029837520807616168, 1.6878701163401157 rad)
+[python3-9] [INFO] [1796516119.902937962] [localisation]: Estimate (7.399933094673909, 0.03526170900104332, 2.032773668700814 rad)
+[python3-9] [INFO] [1796516120.054726721] [localisation]: Map updated: 202 x 162 cells, resolution 0.05000000074505806 m, origin (-1.539213061002106, -1.5754557685831259)
+[python3-9] [INFO] [1796516120.227480505] [localisation]: Estimate (7.398903746287903, 0.03557517712363281, 2.384159338657208 rad)
+[python3-9] [INFO] [1796516120.567980046] [localisation]: Estimate (7.408194727798252, 0.029950452464805852, 2.72290783889326 rad)
+[python3-9] [INFO] [1796516120.901811953] [localisation]: Estimate (7.400160990410809, 0.03214794734305523, 3.0635640955417953 rad)
+[python3-9] [INFO] [1796516121.277580322] [localisation]: Estimate (7.407217456487902, 0.03252059827939932, -2.8752722204931134 rad)
+[python3-9] [INFO] [1796516121.623006947] [localisation]: Estimate (7.417887667275417, 0.038269821141948296, -2.534087570766309 rad)
+[python3-9] [INFO] [1796516121.979800032] [localisation]: Estimate (7.425441506562471, 0.050468931478554586, -2.1872134325810983 rad)
+[python3-9] [INFO] [1796516122.320063884] [localisation]: Estimate (7.406372994979347, 0.038831488489177016, -1.8480968249288914 rad)
+[python3-9] [INFO] [1796516122.686478082] [localisation]: Estimate (7.413794371440582, 0.04044414666675591, -1.5054281255191824 rad)
+[python3-9] [INFO] [1796516123.041447225] [localisation]: Estimate (7.408771288650996, 0.06190667064470106, -1.1564799563118158 rad)
+[python3-9] [INFO] [1796516123.404056284] [localisation]: Estimate (7.412627542035784, 0.053859120080875206, -0.8165980108356609 rad)
+[python3-9] [INFO] [1796516123.714362861] [localisation]: Estimate (7.413426872825436, 0.054311716839153146, -0.47447298749530614 rad)
+[python3-9] [INFO] [1796516124.036315978] [localisation]: Estimate (7.409490701034576, 0.05616376411487482, -0.13199306719246554 rad)
+[ros2-11] [behavior_server-5] [INFO] [1796516124.078621551] [behavior_server]: spin completed successfully
+[python3-9] [INFO] [1796516125.050263426] [localisation]: Map updated: 202 x 162 cells, resolution 0.05000000074505806 m, origin (-1.539213061002106, -1.5754557685831259)
+[python3-9] [INFO] [1796516130.049530267] [localisation]: Map updated: 202 x 162 cells, resolution 0.05000000074505806 m, origin (-1.539213061002106, -1.5754557685831259)
+[ros2-11] [bt_navigator-6] [INFO] [1796516134.086710017] [bt_navigator]: Begin navigating from current location (7.41, 0.06) to (7.39, -0.80)
+[ros2-11] [controller_server-1] [INFO] [1796516134.101867213] [controller_server]: Received a goal, begin computing control effort.
+[python3-9] [INFO] [1796516135.061703963] [localisation]: Map updated: 202 x 162 cells, resolution 0.05000000074505806 m, origin (-1.539213061002106, -1.5754557685831259)
+[ros2-11] [controller_server-1] [INFO] [1796516135.152147307] [controller_server]: Passing new path to controller.
+[python3-9] [INFO] [1796516135.869288030] [localisation]: Estimate (7.3477016142609575, 0.06013916405565395, -0.4670766562381746 rad)
+[ros2-11] [controller_server-1] [INFO] [1796516136.152106643] [controller_server]: Passing new path to controller.
+[python3-9] [INFO] [1796516136.406998437] [localisation]: Estimate (7.371890841991261, 0.04274618650620538, -0.8203071877841128 rad)
+[python3-9] [INFO] [1796516136.772599193] [localisation]: Estimate (7.388943529902845, 0.02034800655506956, -1.1436783032893967 rad)
+[python3-9] [INFO] [1796516137.120677880] [localisation]: Estimate (7.403174026414993, -0.035098234288584204, -1.4342987779698164 rad)
+[ros2-11] [controller_server-1] [INFO] [1796516137.208831442] [controller_server]: Passing new path to controller.
+[ros2-10] [async_slam_toolbox_node-1] W20261206 00:15:37.397621 44457 preprocessor.cc:67] Specified options.num_threads: 50 exceeds maximum available from the threading model Ceres was compiled with: 12.  Bounding to maximum number available.
+[python3-9] [INFO] [1796516137.601923403] [localisation]: Estimate (7.394515123683895, -0.17324718556181823, -1.7517845361935205 rad)
+[ros2-11] [controller_server-1] [INFO] [1796516138.202157882] [controller_server]: Passing new path to controller.
+[python3-9] [INFO] [1796516138.935267645] [localisation]: Estimate (7.310851602960874, -0.4134407608101922, -1.8723439808402162 rad)
+[ros2-11] [controller_server-1] [INFO] [1796516139.252534701] [controller_server]: Passing new path to controller.
+[python3-9] [INFO] [1796516139.491434028] [localisation]: Estimate (7.294328424100244, -0.5365273517345, -1.536464236317729 rad)
+[python3-9] [INFO] [1796516139.927238051] [localisation]: Estimate (7.311777535115634, -0.6492117559751569, -1.1250761480728486 rad)
+[python3-9] [INFO] [1796516140.050632157] [localisation]: Map updated: 202 x 162 cells, resolution 0.05000000074505806 m, origin (-1.539213061002106, -1.5754557685831259)
+[ros2-11] [controller_server-1] [INFO] [1796516140.252109845] [controller_server]: Passing new path to controller.
+[python3-9] [INFO] [1796516140.269235150] [localisation]: Estimate (7.359966637146367, -0.7112765045318576, -0.7478044197762671 rad)
+[python3-9] [INFO] [1796516140.609228573] [localisation]: Estimate (7.426930750708889, -0.7520315312104225, -0.3421988947648359 rad)
+[ros2-11] [controller_server-1] [INFO] [1796516140.702167260] [controller_server]: Reached the goal!
+[ros2-11] [controller_server-1] [INFO] [1796516140.703272554] [controller_server]: Optimizer reset
+[ros2-11] [bt_navigator-6] [INFO] [1796516140.727363021] [bt_navigator]: Goal succeeded
+[ros2-11] [behavior_server-5] [INFO] [1796516140.728867713] [behavior_server]: Running spin
+[ros2-11] [behavior_server-5] [INFO] [1796516140.728975112] [behavior_server]: Turning 6.28 for spin behavior.
+[python3-9] [INFO] [1796516140.942460633] [localisation]: Estimate (7.44661842525698, -0.7579954727692837, 0.012333379068514984 rad)
+[python3-9] [INFO] [1796516141.315987322] [localisation]: Estimate (7.460463679746097, -0.7526160102780683, 0.3553384339458771 rad)
+[python3-9] [INFO] [1796516141.655961701] [localisation]: Estimate (7.444110785589463, -0.7528416088009207, 0.6981085979371058 rad)
+[python3-9] [INFO] [1796516142.003875337] [localisation]: Estimate (7.442494855591128, -0.7527439829122482, 1.0437387592835468 rad)
+[python3-9] [INFO] [1796516142.379627185] [localisation]: Estimate (7.442878652001812, -0.7517268706675483, 1.3828627993217566 rad)
+[python3-9] [INFO] [1796516142.723924297] [localisation]: Estimate (7.444081985226259, -0.7683199052886243, 1.7244193054538965 rad)
+[python3-9] [INFO] [1796516143.069250114] [localisation]: Estimate (7.4603890457055035, -0.7510638594218488, 2.038645935308449 rad)
+[python3-9] [INFO] [1796516143.402609001] [localisation]: Estimate (7.45697806966688, -0.7426577595048649, 2.41340062708885 rad)
+[python3-9] [INFO] [1796516143.750791234] [localisation]: Estimate (7.430695836003462, -0.7408824082750057, 2.7521996374457163 rad)
+[python3-9] [INFO] [1796516144.099802088] [localisation]: Estimate (7.4456287470819955, -0.7452860888743889, 3.099661454260507 rad)
+[python3-9] [INFO] [1796516144.469573889] [localisation]: Estimate (7.450367244652105, -0.7400454121189259, -2.843960631529099 rad)
+[python3-9] [INFO] [1796516144.800313789] [localisation]: Estimate (7.447618053686563, -0.7417208220004394, -2.498735723734657 rad)
+[python3-9] [INFO] [1796516145.053183997] [localisation]: Map updated: 202 x 162 cells, resolution 0.05000000074505806 m, origin (-1.539213061002106, -1.5754557685831259)
+[python3-9] [INFO] [1796516145.144971384] [localisation]: Estimate (7.441655514587871, -0.7489856262918189, -2.1587496834687245 rad)
+[python3-9] [INFO] [1796516145.464264777] [localisation]: Estimate (7.451802314353096, -0.7621836627900843, -1.8122039931349165 rad)
+[python3-9] [INFO] [1796516145.808816404] [localisation]: Estimate (7.453638241848909, -0.7558936353548755, -1.47339206566123 rad)
+[python3-9] [INFO] [1796516146.155789269] [localisation]: Estimate (7.454372261265692, -0.7496010392009578, -1.126560076378353 rad)
+[python3-9] [INFO] [1796516146.496617332] [localisation]: Estimate (7.450980003328952, -0.7432430557973689, -0.7851493836470417 rad)
+[python3-9] [INFO] [1796516146.878173017] [localisation]: Estimate (7.440431200217015, -0.7441853126239419, -0.44288671133425955 rad)
+[ros2-11] [behavior_server-5] [INFO] [1796516147.129741213] [behavior_server]: spin completed successfully
+[python3-9] [INFO] [1796516150.066364600] [localisation]: Map updated: 202 x 162 cells, resolution 0.05000000074505806 m, origin (-1.539213061002106, -1.5754557685831259)
+[python3-9] [INFO] [1796516155.072153627] [localisation]: Map updated: 202 x 162 cells, resolution 0.05000000074505806 m, origin (-1.539213061002106, -1.5754557685831259)
+[ros2-11] [bt_navigator-6] [INFO] [1796516159.088979327] [bt_navigator]: Begin navigating from current location (7.44, -0.74) to (8.04, -0.75)
+[ros2-11] [controller_server-1] [INFO] [1796516159.093303742] [controller_server]: Received a goal, begin computing control effort.
+[python3-9] [INFO] [1796516159.469340266] [localisation]: Estimate (7.480794752232554, -0.7466011152209158, -0.11977584558548561 rad)
+[python3-9] [INFO] [1796516160.061303460] [localisation]: Map updated: 202 x 162 cells, resolution 0.05000000074505806 m, origin (-1.539213061002106, -1.5754557685831259)
+[ros2-11] [controller_server-1] [INFO] [1796516160.144831967] [controller_server]: Passing new path to controller.
+[python3-9] [INFO] [1796516160.639229586] [localisation]: Estimate (7.740816815531887, -0.7485950826439465, 0.034899240074761896 rad)
+[ros2-11] [controller_server-1] [INFO] [1796516160.794130556] [controller_server]: Reached the goal!
+[ros2-11] [controller_server-1] [INFO] [1796516160.794916459] [controller_server]: Optimizer reset
+[ros2-11] [bt_navigator-6] [INFO] [1796516160.819692250] [bt_navigator]: Goal succeeded
+[ros2-11] [behavior_server-5] [INFO] [1796516160.822720861] [behavior_server]: Running spin
+[ros2-11] [behavior_server-5] [INFO] [1796516160.822905962] [behavior_server]: Turning 6.28 for spin behavior.
+[python3-9] [INFO] [1796516161.477713245] [localisation]: Estimate (7.811647154702208, -0.748502061054957, 0.3761107103748354 rad)
+[python3-9] [INFO] [1796516161.820324359] [localisation]: Estimate (7.810105311319428, -0.7504294534544385, 0.7172834577161386 rad)
+[python3-9] [INFO] [1796516162.178214460] [localisation]: Estimate (7.812278853604208, -0.7551239328630963, 1.0594551029352672 rad)
+[python3-9] [INFO] [1796516162.515123805] [localisation]: Estimate (7.812368619202967, -0.7602458161027361, 1.4037394938670935 rad)
+[python3-9] [INFO] [1796516162.864611000] [localisation]: Estimate (7.820562469190193, -0.746912493761421, 1.7435620614991492 rad)
+[python3-9] [INFO] [1796516163.212993025] [localisation]: Estimate (7.818042835605553, -0.7530257806822148, 2.095489552334678 rad)
+[python3-9] [INFO] [1796516163.571569454] [localisation]: Estimate (7.821764036959933, -0.7476214459338828, 2.435284616613123 rad)
+[python3-9] [INFO] [1796516163.924859936] [localisation]: Estimate (7.819831376301059, -0.7443400156406703, 2.7777389474262444 rad)
+[python3-9] [INFO] [1796516164.249291075] [localisation]: Estimate (7.812352206828152, -0.7435575508452041, 3.12142070895077 rad)
+[python3-9] [INFO] [1796516164.580365123] [localisation]: Estimate (7.8117597823366145, -0.7412908022161617, -2.8232612876975733 rad)
+[python3-9] [INFO] [1796516164.921524466] [localisation]: Estimate (7.8198596825282065, -0.737789736159361, -2.4750122523746008 rad)
+[python3-9] [INFO] [1796516165.067027609] [localisation]: Map updated: 202 x 162 cells, resolution 0.05000000074505806 m, origin (-1.539213061002106, -1.5754557685831259)
+[python3-9] [INFO] [1796516165.265035749] [localisation]: Estimate (7.8202639335174515, -0.7440122344452542, -2.133890921374909 rad)
+[python3-9] [INFO] [1796516165.618627242] [localisation]: Estimate (7.815914450647241, -0.7548465791985886, -1.796287346086662 rad)
+[python3-9] [INFO] [1796516165.968471236] [localisation]: Estimate (7.822652696126249, -0.7561804867329884, -1.4498364137031947 rad)
+[python3-9] [INFO] [1796516166.322910578] [localisation]: Estimate (7.821877112968814, -0.7468721820007012, -1.1032117941265587 rad)
+[python3-9] [INFO] [1796516166.668716127] [localisation]: Estimate (7.8210055293193985, -0.7462687768724807, -0.76301188452906 rad)
+[python3-9] [INFO] [1796516166.980275581] [localisation]: Estimate (7.819401864300614, -0.7480997460739349, -0.41647725040808353 rad)
+[python3-9] [INFO] [1796516167.299903980] [localisation]: Estimate (7.824567054027635, -0.7504215630349819, -0.07114725699490726 rad)
+[ros2-11] [behavior_server-5] [INFO] [1796516167.323220880] [behavior_server]: spin completed successfully
+[python3-9] [INFO] [1796516170.056667590] [localisation]: Map updated: 202 x 162 cells, resolution 0.05000000074505806 m, origin (-1.539213061002106, -1.5754557685831259)
+[python3-9] [INFO] [1796516175.070959211] [localisation]: Map updated: 202 x 162 cells, resolution 0.05000000074505806 m, origin (-1.539213061002106, -1.5754557685831259)
+[ros2-11] [bt_navigator-6] [INFO] [1796516179.247745366] [bt_navigator]: Begin navigating from current location (7.82, -0.75) to (7.84, 4.05)
+[ros2-11] [controller_server-1] [INFO] [1796516179.270082617] [controller_server]: Received a goal, begin computing control effort.
+[python3-9] [INFO] [1796516180.061458040] [localisation]: Map updated: 202 x 162 cells, resolution 0.05000000074505806 m, origin (-1.539213061002106, -1.5754557685831259)
+[ros2-11] [controller_server-1] [INFO] [1796516180.320391397] [controller_server]: Passing new path to controller.
+[python3-9] [INFO] [1796516180.707580124] [localisation]: Estimate (7.757448567712576, -0.7559750946422102, 0.2823980405724165 rad)
+[python3-9] [INFO] [1796516181.307843503] [localisation]: Estimate (7.763441045463134, -0.7535746990609118, 0.6506704611132816 rad)
+[ros2-11] [controller_server-1] [INFO] [1796516181.370733989] [controller_server]: Passing new path to controller.
+[python3-9] [INFO] [1796516181.780069629] [localisation]: Estimate (7.75064007113802, -0.7652552195781372, 1.0750881283601181 rad)
+[python3-9] [INFO] [1796516182.153965308] [localisation]: Estimate (7.767600973411614, -0.7209775202020159, 1.3893808680975837 rad)
+[ros2-11] [controller_server-1] [INFO] [1796516182.370406857] [controller_server]: Passing new path to controller.
+[python3-9] [INFO] [1796516182.615898547] [localisation]: Estimate (7.779295256038932, -0.5942663080260852, 1.6863602015149661 rad)
+[ros2-11] [controller_server-1] [INFO] [1796516183.370634460] [controller_server]: Passing new path to controller.
+[python3-9] [INFO] [1796516183.445023332] [localisation]: Estimate (7.713746090200365, -0.3339209543483558, 1.7935159042694344 rad)
+[ros2-10] [async_slam_toolbox_node-1] W20261206 00:16:23.830170 44457 preprocessor.cc:67] Specified options.num_threads: 50 exceeds maximum available from the threading model Ceres was compiled with: 12.  Bounding to maximum number available.
+[python3-9] [INFO] [1796516184.159639527] [localisation]: Estimate (7.679544157933976, -0.06183466834183043, 1.5751362375728521 rad)
+[ros2-11] [controller_server-1] [INFO] [1796516184.421108473] [controller_server]: Passing new path to controller.
+[ros2-10] [async_slam_toolbox_node-1] W20261206 00:16:24.423398 44746 preprocessor.cc:67] Specified options.num_threads: 50 exceeds maximum available from the threading model Ceres was compiled with: 12.  Bounding to maximum number available.
+[python3-9] [INFO] [1796516184.871811293] [localisation]: Estimate (7.694843403442362, 0.22053998549745168, 1.4888883610753525 rad)
+[ros2-10] [async_slam_toolbox_node-1] W20261206 00:16:25.029213 44457 preprocessor.cc:67] Specified options.num_threads: 50 exceeds maximum available from the threading model Ceres was compiled with: 12.  Bounding to maximum number available.
+[python3-9] [INFO] [1796516185.074080345] [localisation]: Map updated: 202 x 162 cells, resolution 0.05000000074505806 m, origin (-1.539213061002106, -1.5754557685831259)
+[ros2-11] [controller_server-1] [INFO] [1796516185.421445985] [controller_server]: Passing new path to controller.
+[python3-9] [INFO] [1796516185.570281173] [localisation]: Estimate (7.723273733593109, 0.4949600994723027, 1.4022673122198823 rad)
+[ros2-10] [async_slam_toolbox_node-1] W20261206 00:16:25.625810 44746 preprocessor.cc:67] Specified options.num_threads: 50 exceeds maximum available from the threading model Ceres was compiled with: 12.  Bounding to maximum number available.
+[ros2-10] [async_slam_toolbox_node-1] W20261206 00:16:26.167022 44457 preprocessor.cc:67] Specified options.num_threads: 50 exceeds maximum available from the threading model Ceres was compiled with: 12.  Bounding to maximum number available.
+[python3-9] [INFO] [1796516186.262692680] [localisation]: Estimate (7.779935534485178, 0.7552672226500786, 1.3832676752220507 rad)
+[ros2-11] [controller_server-1] [INFO] [1796516186.470602513] [controller_server]: Passing new path to controller.
+[python3-9] [INFO] [1796516187.031810074] [localisation]: Estimate (7.805269872889443, 1.0468240424354442, 1.5462538109495916 rad)
+[ros2-11] [controller_server-1] [INFO] [1796516187.470538752] [controller_server]: Passing new path to controller.
+[python3-9] [INFO] [1796516187.711522238] [localisation]: Estimate (7.7997964116221805, 1.3575166633030742, 1.6001027411439608 rad)
+[python3-9] [INFO] [1796516188.297725906] [localisation]: Estimate (7.801989537863918, 1.6011357756485451, 1.5874577592410988 rad)
+[ros2-11] [controller_server-1] [INFO] [1796516188.470765894] [controller_server]: Passing new path to controller.
+[python3-9] [INFO] [1796516189.014281876] [localisation]: Estimate (7.785589739278254, 1.9069424744218915, 1.6561048576383766 rad)
+[ros2-11] [controller_server-1] [INFO] [1796516189.520382418] [controller_server]: Passing new path to controller.
+[python3-9] [INFO] [1796516189.638201089] [localisation]: Estimate (7.757927603253299, 2.160042453269772, 1.7227278492583786 rad)
+[python3-9] [INFO] [1796516190.052369446] [localisation]: Map updated: 202 x 162 cells, resolution 0.05000000074505806 m, origin (-1.539942256829788, -1.5717574255218425)
+[python3-9] [INFO] [1796516190.343995454] [localisation]: Estimate (7.718365056242693, 2.4541111506966393, 1.6829545152560548 rad)
+[ros2-11] [planner_server-3] [INFO] [1796516190.511660906] [global_costmap.global_costmap]: StaticLayer: Resizing costmap to 202 X 162 at 0.050000 m/pix
+[ros2-11] [controller_server-1] [INFO] [1796516190.520595046] [controller_server]: Passing new path to controller.
+[python3-9] [INFO] [1796516190.958019808] [localisation]: Estimate (7.710346935587214, 2.694182047288433, 1.606238635556917 rad)
+[python3-9] [INFO] [1796516191.544873621] [localisation]: Estimate (7.702263418695221, 2.935937237780801, 1.587964272400435 rad)
+[ros2-11] [controller_server-1] [INFO] [1796516191.570385140] [controller_server]: Passing new path to controller.
+[python3-9] [INFO] [1796516192.267903311] [localisation]: Estimate (7.698490517891267, 3.22797657755817, 1.5316749261580949 rad)
+[ros2-11] [controller_server-1] [INFO] [1796516192.570395758] [controller_server]: Passing new path to controller.
+[python3-9] [INFO] [1796516192.964940345] [localisation]: Estimate (7.710925067823394, 3.5113747290356367, 1.5084268358589787 rad)
+[ros2-11] [controller_server-1] [INFO] [1796516193.570386724] [controller_server]: Passing new path to controller.
+[python3-9] [INFO] [1796516193.791239313] [localisation]: Estimate (7.733920968437179, 3.782038178094727, 1.3292548475625467 rad)
+[python3-9] [INFO] [1796516194.301478773] [localisation]: Estimate (7.787545714430959, 3.901132500805038, 0.9931134217342283 rad)
+[ros2-11] [controller_server-1] [INFO] [1796516194.620666693] [controller_server]: Passing new path to controller.
+[python3-9] [INFO] [1796516194.667902833] [localisation]: Estimate (7.834777840128851, 3.956424595015336, 0.6816183451955821 rad)
+[python3-9] [INFO] [1796516195.062346245] [localisation]: Map updated: 202 x 162 cells, resolution 0.05000000074505806 m, origin (-1.539942256829788, -1.5717574255218425)
+[python3-9] [INFO] [1796516195.136938335] [localisation]: Estimate (7.8904050246378485, 3.989455651713059, 0.27197171651783536 rad)
+[ros2-11] [controller_server-1] [INFO] [1796516195.170660411] [controller_server]: Reached the goal!
+[ros2-11] [controller_server-1] [INFO] [1796516195.171963118] [controller_server]: Optimizer reset
+[ros2-11] [bt_navigator-6] [INFO] [1796516195.199004859] [bt_navigator]: Goal succeeded
+[ros2-11] [behavior_server-5] [INFO] [1796516195.201539372] [behavior_server]: Running spin
+[ros2-11] [behavior_server-5] [INFO] [1796516195.201675673] [behavior_server]: Turning 6.28 for spin behavior.
+[python3-9] [INFO] [1796516196.220652293] [localisation]: Estimate (7.89551972626006, 3.996337905213524, 0.6796698412455859 rad)
+[python3-9] [INFO] [1796516196.559934884] [localisation]: Estimate (7.898782455820302, 3.9997336074425514, 1.0196252969114312 rad)
+[python3-9] [INFO] [1796516196.908760064] [localisation]: Estimate (7.893948594694585, 3.989678768913223, 1.3668625353694008 rad)
+[python3-9] [INFO] [1796516197.264220120] [localisation]: Estimate (7.896963545599392, 3.9956951807224774, 1.7082497363143332 rad)
+[python3-9] [INFO] [1796516197.608552741] [localisation]: Estimate (7.910583720241654, 3.9705027053709445, 2.044951850680076 rad)
+[python3-9] [INFO] [1796516197.980370475] [localisation]: Estimate (7.902526185964757, 3.915594445014842, 2.3910352396797494 rad)
+[python3-9] [INFO] [1796516198.292552606] [localisation]: Estimate (7.907822512451575, 3.9119738083142135, 2.7361009731025576 rad)
+[python3-9] [INFO] [1796516198.634393067] [localisation]: Estimate (7.896402139785647, 3.8572712210130575, 3.0801784523349727 rad)
+[python3-9] [INFO] [1796516198.983003857] [localisation]: Estimate (7.895172313876006, 3.8567464285614204, -2.869244337672945 rad)
+[python3-9] [INFO] [1796516199.311905207] [localisation]: Estimate (7.907049645739943, 3.8622887037011546, -2.524012996405372 rad)
+[python3-9] [INFO] [1796516199.656029728] [localisation]: Estimate (7.909336388550239, 3.866586747459096, -2.17696662289052 rad)
+[python3-9] [INFO] [1796516200.006221276] [localisation]: Estimate (7.902827686869429, 3.841480951184734, -1.838312028456491 rad)
+[python3-9] [INFO] [1796516200.057420910] [localisation]: Map updated: 202 x 162 cells, resolution 0.05000000074505806 m, origin (-1.539942256829788, -1.5717574255218425)
+[python3-9] [INFO] [1796516200.345749126] [localisation]: Estimate (7.8989488969063295, 3.966024530587231, -1.482480179594067 rad)
+[python3-9] [INFO] [1796516200.700364445] [localisation]: Estimate (7.89786662560323, 3.9751708183799277, -1.1513597762440306 rad)
+[python3-9] [INFO] [1796516201.047954538] [localisation]: Estimate (7.8936424020069555, 3.9852229163554016, -0.801622603313954 rad)
+[python3-9] [INFO] [1796516201.402004406] [localisation]: Estimate (7.890326133786469, 3.9907703379239647, -0.45965105468675316 rad)
+[python3-9] [INFO] [1796516201.753373361] [localisation]: Estimate (7.898812544673603, 3.9885251957019956, -0.11923666943513432 rad)
+[ros2-11] [behavior_server-5] [INFO] [1796516202.003578640] [behavior_server]: spin completed successfully
+[python3-9] [INFO] [1796516202.109171953] [localisation]: Estimate (7.91017967808747, 4.004244654787737, 0.20679624592850418 rad)
+[python3-9] [INFO] [1796516205.074143795] [localisation]: Map updated: 202 x 162 cells, resolution 0.05000000074505806 m, origin (-1.539942256829788, -1.5717574255218425)
+[python3-9] [INFO] [1796516210.069207162] [localisation]: Map updated: 202 x 162 cells, resolution 0.05000000074505806 m, origin (-1.539942256829788, -1.5717574255218425)
+[ros2-11] [bt_navigator-6] [INFO] [1796516214.145022321] [bt_navigator]: Begin navigating from current location (7.91, 4.00) to (7.94, 5.60)
+[ros2-11] [controller_server-1] [INFO] [1796516214.167930059] [controller_server]: Received a goal, begin computing control effort.
+[python3-9] [INFO] [1796516215.052100514] [localisation]: Map updated: 202 x 162 cells, resolution 0.05000000074505806 m, origin (-1.539942256829788, -1.5717574255218425)
+[ros2-11] [controller_server-1] [INFO] [1796516215.218371575] [controller_server]: Passing new path to controller.
+[python3-9] [INFO] [1796516215.500487795] [localisation]: Estimate (7.742601810576291, 3.9500188487779093, 0.5091793170508828 rad)
+[python3-9] [INFO] [1796516215.949662479] [localisation]: Estimate (7.750054211086083, 3.952367650775723, 0.8381057249146696 rad)
+[ros2-11] [controller_server-1] [INFO] [1796516216.218160776] [controller_server]: Passing new path to controller.
+[python3-9] [INFO] [1796516216.444410507] [localisation]: Estimate (7.764911445972685, 3.979041930241245, 1.2511864953309504 rad)
+[python3-9] [INFO] [1796516216.904716700] [localisation]: Estimate (7.773582651015806, 4.048219994072819, 1.5864128760848972 rad)
+[ros2-11] [controller_server-1] [INFO] [1796516217.269182437] [controller_server]: Passing new path to controller.
+[python3-9] [INFO] [1796516218.100626789] [localisation]: Estimate (7.727554396168585, 4.304285823180727, 1.736812510780065 rad)
+[ros2-11] [controller_server-1] [INFO] [1796516218.268207425] [controller_server]: Passing new path to controller.
+[python3-4] [INFO] [1796516218.559887707] [marker_detector]: FOUND red: range=0.922 m; total=3/3
+[ros2-11] [controller_server-1] [INFO] [1796516218.568163844] [controller_server]: Cancellation was successful. Stopping the robot.
+[ros2-11] [controller_server-1] [INFO] [1796516218.568243844] [controller_server]: [follow_path] [ActionServer] Client requested to cancel the goal. Cancelling.
+[ros2-11] [bt_navigator-6] [INFO] [1796516218.568775446] [bt_navigator]: [navigate_to_pose] [ActionServer] Client requested to cancel the goal. Cancelling.
+[ros2-11] [controller_server-1] [INFO] [1796516218.570335153] [controller_server]: Optimizer reset
+[ros2-11] [bt_navigator-6] [INFO] [1796516218.570351653] [bt_navigator]: Goal canceled
+[python3-9] [INFO] [1796516220.076291889] [localisation]: Map updated: 202 x 162 cells, resolution 0.05000000074505806 m, origin (-1.539942256829788, -1.5717574255218425)
+[WARNING] [launch]: user interrupted with ctrl-c (SIGINT)
+[static_transform_publisher-5] [INFO] [1796516220.638877358] [rclcpp]: signal_handler(SIGINT/SIGTERM)
+[ros2-10] [WARNING] [launch]: user interrupted with ctrl-c (SIGINT)
+[static_transform_publisher-6] [INFO] [1796516220.640160450] [rclcpp]: signal_handler(SIGINT/SIGTERM)
+[parameter_bridge-3] [INFO] [1796516220.640888645] [rclcpp]: signal_handler(SIGINT/SIGTERM)
+[ros2-11] [WARNING] [launch]: user interrupted with ctrl-c (SIGINT)
+[ros2-11] [controller_server-1] [INFO] [1796516220.638785858] [rclcpp]: signal_handler(SIGINT/SIGTERM)
+[ros2-11] [controller_server-1] [INFO] [1796516220.638866558] [controller_server]: Running Nav2 LifecycleNode rcl preshutdown (controller_server)
+[ros2-11] [controller_server-1] [INFO] [1796516220.638939857] [controller_server]: Deactivating
+[ros2-11] [controller_server-1] [INFO] [1796516220.638995257] [MPPIController]: Deactivated MPPI Controller: FollowPath
+[ros2-11] [controller_server-1] [INFO] [1796516220.639024657] [local_costmap.local_costmap]: Deactivating
+[ros2-11] [route_server-4] [INFO] [1796516220.638807258] [rclcpp]: signal_handler(SIGINT/SIGTERM)
+[ros2-11] [route_server-4] [INFO] [1796516220.638897558] [route_server]: Running Nav2 LifecycleNode rcl preshutdown (route_server)
+[ros2-11] [route_server-4] [INFO] [1796516220.638971657] [route_server]: Deactivating
+[ros2-11] [route_server-4] [INFO] [1796516220.639008257] [route_server]: Destroying bond (route_server) to lifecycle manager.
+[ros2-11] [smoother_server-2] [INFO] [1796516220.638803858] [rclcpp]: signal_handler(SIGINT/SIGTERM)
+[ros2-11] [smoother_server-2] [INFO] [1796516220.640033650] [smoother_server]: Running Nav2 LifecycleNode rcl preshutdown (smoother_server)
+[ros2-11] [smoother_server-2] [INFO] [1796516220.640118250] [smoother_server]: Deactivating
+[ros2-11] [smoother_server-2] [INFO] [1796516220.640155350] [smoother_server]: Destroying bond (smoother_server) to lifecycle manager.
+[ros2-11] [behavior_server-5] [INFO] [1796516220.638840458] [rclcpp]: signal_handler(SIGINT/SIGTERM)
+[ros2-11] [behavior_server-5] [INFO] [1796516220.638906658] [behavior_server]: Running Nav2 LifecycleNode rcl preshutdown (behavior_server)
+[ros2-11] [behavior_server-5] [INFO] [1796516220.638997757] [behavior_server]: Deactivating
+[ros2-11] [behavior_server-5] [INFO] [1796516220.639061657] [behavior_server]: Destroying bond (behavior_server) to lifecycle manager.
+[ros2-11] [velocity_smoother-8] [INFO] [1796516220.638912858] [rclcpp]: signal_handler(SIGINT/SIGTERM)
+[ros2-11] [velocity_smoother-8] [INFO] [1796516220.639014157] [velocity_smoother]: Running Nav2 LifecycleNode rcl preshutdown (velocity_smoother)
+[ros2-11] [lifecycle_manager-11] [INFO] [1796516220.638924858] [rclcpp]: signal_handler(SIGINT/SIGTERM)
+[ros2-11] [lifecycle_manager-11] [INFO] [1796516220.639024257] [lifecycle_manager_navigation]: Running Nav2 LifecycleManager rcl preshutdown (lifecycle_manager_navigation)
+[ros2-11] [lifecycle_manager-11] [INFO] [1796516220.639091156] [lifecycle_manager_navigation]: [34m[1mTerminating bond timer...[0m[0m
+[ros2-11] [bt_navigator-6] [INFO] [1796516220.638940457] [rclcpp]: signal_handler(SIGINT/SIGTERM)
+[ros2-11] [bt_navigator-6] [INFO] [1796516220.639000757] [bt_navigator]: Running Nav2 LifecycleNode rcl preshutdown (bt_navigator)
+[ros2-11] [bt_navigator-6] [INFO] [1796516220.639061457] [bt_navigator]: Deactivating
+[ros2-11] [bt_navigator-6] [INFO] [1796516220.639104856] [bt_navigator]: Destroying bond (bt_navigator) to lifecycle manager.
+[ros2-11] [INFO] [lifecycle_manager-11]: sending signal 'SIGINT' to process[lifecycle_manager-11]
+[ros2-11] [INFO] [opennav_docking-10]: sending signal 'SIGINT' to process[opennav_docking-10]
+[ros2-11] [INFO] [collision_monitor-9]: sending signal 'SIGINT' to process[collision_monitor-9]
+[ros2-11] [INFO] [velocity_smoother-8]: sending signal 'SIGINT' to process[velocity_smoother-8]
+[ros2-11] [INFO] [waypoint_follower-7]: sending signal 'SIGINT' to process[waypoint_follower-7]
+[ros2-11] [INFO] [bt_navigator-6]: sending signal 'SIGINT' to process[bt_navigator-6]
+[ros2-11] [INFO] [behavior_server-5]: sending signal 'SIGINT' to process[behavior_server-5]
+[ros2-11] [INFO] [route_server-4]: sending signal 'SIGINT' to process[route_server-4]
+[ros2-11] [INFO] [planner_server-3]: sending signal 'SIGINT' to process[planner_server-3]
+[ros2-11] [INFO] [smoother_server-2]: sending signal 'SIGINT' to process[smoother_server-2]
+[ros2-11] [INFO] [controller_server-1]: sending signal 'SIGINT' to process[controller_server-1]
+[ros2-11] [waypoint_follower-7] [INFO] [1796516220.639291255] [rclcpp]: signal_handler(SIGINT/SIGTERM)
+[ros2-11] [waypoint_follower-7] [INFO] [1796516220.639491054] [waypoint_follower]: Running Nav2 LifecycleNode rcl preshutdown (waypoint_follower)
+[ros2-11] [waypoint_follower-7] [INFO] [1796516220.639569653] [waypoint_follower]: Deactivating
+[ros2-11] [waypoint_follower-7] [INFO] [1796516220.639612253] [waypoint_follower]: Destroying bond (waypoint_follower) to lifecycle manager.
+[ros2-11] [planner_server-3] [INFO] [1796516220.639468254] [rclcpp]: signal_handler(SIGINT/SIGTERM)
+[ros2-11] [planner_server-3] [INFO] [1796516220.639533154] [planner_server]: Running Nav2 LifecycleNode rcl preshutdown (planner_server)
+[ros2-11] [planner_server-3] [INFO] [1796516220.639825452] [planner_server]: Deactivating
+[ros2-11] [planner_server-3] [INFO] [1796516220.639879051] [global_costmap.global_costmap]: Deactivating
+[ros2-11] [opennav_docking-10] [INFO] [1796516220.641103143] [rclcpp]: signal_handler(SIGINT/SIGTERM)
+[ros2-11] [opennav_docking-10] [INFO] [1796516220.641204343] [docking_server]: Running Nav2 LifecycleNode rcl preshutdown (docking_server)
+[ros2-11] [opennav_docking-10] [INFO] [1796516220.641289642] [docking_server]: Deactivating docking_server
+[ros2-11] [collision_monitor-9] [INFO] [1796516220.641573140] [rclcpp]: signal_handler(SIGINT/SIGTERM)
+[ros2-11] [collision_monitor-9] [INFO] [1796516220.641659540] [collision_monitor]: Running Nav2 LifecycleNode rcl preshutdown (collision_monitor)
+[ros2-11] [collision_monitor-9] [INFO] [1796516220.641719640] [collision_monitor]: Deactivating
+[ros2-11] [collision_monitor-9] [INFO] [1796516220.641752239] [collision_monitor]: Destroying bond (collision_monitor) to lifecycle manager.
+[ros2-11] [collision_monitor-9] [INFO] [1796516220.664249694] [collision_monitor]: Cleaning up
+[ros2-11] [collision_monitor-9] [INFO] [1796516220.664303794] [collision_monitor]: [FootprintApproach]: Destroying Polygon
+[ros2-11] [collision_monitor-9] [INFO] [1796516220.664327294] [collision_monitor]: [scan]: Destroying Scan
+[ros2-11] [velocity_smoother-8] [INFO] [1796516220.645406816] [velocity_smoother]: Deactivating
+[ros2-11] [velocity_smoother-8] [INFO] [1796516220.645460015] [velocity_smoother]: Destroying bond (velocity_smoother) to lifecycle manager.
+[ros2-11] [velocity_smoother-8] [INFO] [1796516220.666064682] [velocity_smoother]: Cleaning up
+[ros2-11] [velocity_smoother-8] [INFO] [1796516220.666112682] [velocity_smoother]: Destroying bond (velocity_smoother) to lifecycle manager.
+[ros2-11] [bt_navigator-6] [INFO] [1796516220.654089760] [bt_navigator]: Cleaning up
+[ros2-11] [behavior_server-5] [INFO] [1796516220.657857035] [behavior_server]: Cleaning up
+[ros2-11] [route_server-4] [INFO] [1796516220.658423132] [route_server]: Cleaning up
+[ros2-11] [smoother_server-2] [INFO] [1796516220.661126314] [smoother_server]: Cleaning up
+[ros2-11] [waypoint_follower-7] [INFO] [1796516220.661138914] [waypoint_follower]: Cleaning up
+[ros2-11] [collision_monitor-9] [INFO] [1796516220.671049150] [collision_monitor]: Destroying bond (collision_monitor) to lifecycle manager.
+[ros2-11] [collision_monitor-9] [INFO] [1796516220.685409557] [rclcpp]: signal_handler(SIGINT/SIGTERM)
+[ros2-11] [velocity_smoother-8] [INFO] [1796516220.693242007] [rclcpp]: signal_handler(SIGINT/SIGTERM)
+[ros2-11] [velocity_smoother-8] [INFO] [1796516220.694609498] [velocity_smoother]: Destroying
+[ros2-11] [smoother_server-2] [INFO] [1796516220.713087479] [smoother_server]: Destroying bond (smoother_server) to lifecycle manager.
+[ros2-11] [opennav_docking-10] [INFO] [1796516220.714518070] [docking_server]: Destroying bond (docking_server) to lifecycle manager.
+[ros2-11] [smoother_server-2] [INFO] [1796516220.719146340] [rclcpp]: signal_handler(SIGINT/SIGTERM)
+[ros2-11] [opennav_docking-10] [INFO] [1796516220.725574698] [docking_server]: Cleaning up docking_server
+[ros2-11] [smoother_server-2] [INFO] [1796516220.740724200] [smoother_server]: Destroying
+[ros2-11] [waypoint_follower-7] [INFO] [1796516220.746970660] [waypoint_follower]: Destroying bond (waypoint_follower) to lifecycle manager.
+[ros2-11] [waypoint_follower-7] [INFO] [1796516220.747584456] [rclcpp]: signal_handler(SIGINT/SIGTERM)
+[ros2-11] [waypoint_follower-7] [INFO] [1796516220.748782848] [waypoint_follower]: Destroying
+[ros2-11] [behavior_server-5] [INFO] [1796516220.751793629] [behavior_server]: Destroying bond (behavior_server) to lifecycle manager.
+[ros2-11] [collision_monitor-9] [INFO] [1796516220.752009628] [collision_monitor]: Destroying
+[ros2-11] [behavior_server-5] [INFO] [1796516220.752417625] [rclcpp]: signal_handler(SIGINT/SIGTERM)
+[ros2-11] [controller_server-1] [INFO] [1796516220.766188136] [controller_server]: Destroying bond (controller_server) to lifecycle manager.
+[ros2-11] [route_server-4] [INFO] [1796516220.767638027] [route_server]: Destroying bond (route_server) to lifecycle manager.
+[ros2-11] [route_server-4] [INFO] [1796516220.771812400] [rclcpp]: signal_handler(SIGINT/SIGTERM)
+[ros2-11] [controller_server-1] [INFO] [1796516220.776753368] [controller_server]: Cleaning up
+[ros2-11] [controller_server-1] [INFO] [1796516220.785610711] [MPPIController]: Cleaned up MPPI Controller: FollowPath
+[ros2-11] [controller_server-1] [INFO] [1796516220.786942802] [local_costmap.local_costmap]: Cleaning up
+[ros2-11] [opennav_docking-10] [INFO] [1796516220.794622452] [docking_server]: Destroying bond (docking_server) to lifecycle manager.
+[ros2-11] [opennav_docking-10] [INFO] [1796516220.797240836] [rclcpp]: signal_handler(SIGINT/SIGTERM)
+[ros2-11] [route_server-4] [INFO] [1796516220.804434789] [route_server]: Destroying
+[ros2-11] [opennav_docking-10] [INFO] [1796516220.825918150] [docking_server]: Destroying
+[ros2-11] [behavior_server-5] [INFO] [1796516220.831852112] [behavior_server]: Destroying
+[INFO] [parameter_bridge-3]: process has finished cleanly [pid 44229]
+[INFO] [static_transform_publisher-6]: process has finished cleanly [pid 44232]
+[INFO] [static_transform_publisher-5]: process has finished cleanly [pid 44231]
+[ros2-11] [controller_server-1] [INFO] [1796516220.898585081] [controller_server]: Destroying bond (controller_server) to lifecycle manager.
+[ros2-11] [lifecycle_manager-11] [INFO] [1796516220.899780974] [rclcpp]: signal_handler(SIGINT/SIGTERM)
+[ros2-11] [controller_server-1] [INFO] [1796516220.904227645] [rclcpp]: signal_handler(SIGINT/SIGTERM)
+[ros2-11] [lifecycle_manager-11] [INFO] [1796516220.904877441] [lifecycle_manager_navigation]: Destroying lifecycle_manager_navigation
+[ros2-11] [controller_server-1] [INFO] [1796516220.907843922] [local_costmap.local_costmap]: Destroying
+[ros2-11] [INFO] [velocity_smoother-8]: process has finished cleanly [pid 44558]
+[ros2-11] [controller_server-1] [INFO] [1796516220.925245809] [controller_server]: Destroying
+[ros2-11] [INFO] [smoother_server-2]: process has finished cleanly [pid 44552]
+[ros2-11] [INFO] [waypoint_follower-7]: process has finished cleanly [pid 44557]
+[ros2-11] [bt_navigator-6] [INFO] [1796516220.955994711] [bt_navigator]: Completed Cleaning up
+[ros2-11] [bt_navigator-6] [INFO] [1796516220.956080710] [bt_navigator]: Destroying bond (bt_navigator) to lifecycle manager.
+[ros2-11] [bt_navigator-6] [INFO] [1796516220.956751006] [rclcpp]: signal_handler(SIGINT/SIGTERM)
+[ros2-11] [INFO] [collision_monitor-9]: process has finished cleanly [pid 44559]
+[ros2-11] [bt_navigator-6] [INFO] [1796516220.965984546] [bt_navigator]: Destroying
+[INFO] [python3-8]: process has finished cleanly [pid 44234]
+[ros2-11] [INFO] [route_server-4]: process has finished cleanly [pid 44554]
+[ros2-11] [INFO] [opennav_docking-10]: process has finished cleanly [pid 44560]
+[ros2-11] [INFO] [behavior_server-5]: process has finished cleanly [pid 44555]
+[INFO] [python3-7]: process has finished cleanly [pid 44233]
+[INFO] [python3-9]: process has finished cleanly [pid 44235]
+[INFO] [python3-4]: process has finished cleanly [pid 44230]
+[ros2-11] [INFO] [lifecycle_manager-11]: process has finished cleanly [pid 44561]
+[ros2-11] [INFO] [controller_server-1]: process has finished cleanly [pid 44551]
+[ros2-11] [INFO] [bt_navigator-6]: process has finished cleanly [pid 44556]
+[ros2-10] [INFO] [async_slam_toolbox_node-1]: sending signal 'SIGINT' to process[async_slam_toolbox_node-1]
+[ros2-10] [INFO] [async_slam_toolbox_node-1]: process has finished cleanly [pid 44457]
+[ros2-10] [async_slam_toolbox_node-1] [INFO] [1796516220.638956057] [rclcpp]: signal_handler(SIGINT/SIGTERM)
+[ros2-10] [async_slam_toolbox_node-1] Unregistering sensor: Custom Described Lidar
+[INFO] [ros2-10]: process has finished cleanly [pid 44410]
+[ros2-11] [planner_server-3] [INFO] [1796516221.511733695] [planner_server]: Deactivating plugin GridBased of type NavfnPlanner
+[ros2-11] [planner_server-3] [INFO] [1796516221.511985893] [planner_server]: Destroying bond (planner_server) to lifecycle manager.
+[ros2-11] [planner_server-3] [INFO] [1796516221.522348128] [planner_server]: Cleaning up
+[ros2-11] [planner_server-3] [INFO] [1796516221.544944485] [global_costmap.global_costmap]: Cleaning up
+[ros2-11] [planner_server-3] [INFO] [1796516221.549322257] [planner_server]: Cleaning up plugin GridBased of type NavfnPlanner
+[ros2-11] [planner_server-3] [INFO] [1796516221.549434757] [planner_server]: Destroying plugin GridBased of type NavfnPlanner
+[ros2-11] [planner_server-3] [INFO] [1796516221.565537455] [planner_server]: Destroying bond (planner_server) to lifecycle manager.
+[ros2-11] [planner_server-3] [INFO] [1796516221.567134645] [rclcpp]: signal_handler(SIGINT/SIGTERM)
+[ros2-11] [planner_server-3] [INFO] [1796516221.569276431] [global_costmap.global_costmap]: Destroying
+[ros2-11] [planner_server-3] [INFO] [1796516221.576942283] [planner_server]: Destroying
+[ros2-11] [INFO] [planner_server-3]: process has finished cleanly [pid 44553]
+[INFO] [ros2-11]: process has finished cleanly [pid 44522]
+[INFO] [gz-1]: process has finished cleanly [pid 44227]

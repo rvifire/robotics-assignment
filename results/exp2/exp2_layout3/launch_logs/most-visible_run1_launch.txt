@@ -1,0 +1,438 @@
+[INFO] [launch]: All log files can be found below /home/armand/.ros/log/2026-12-05-23-44-00-769690-DESKTOP-2VBNKEQ-30855
+[INFO] [launch]: Default logging verbosity is set to INFO
+[INFO] [gz-1]: process started with pid [30878]
+[INFO] [create-2]: process started with pid [30879]
+[INFO] [parameter_bridge-3]: process started with pid [30880]
+[INFO] [python3-4]: process started with pid [30881]
+[INFO] [static_transform_publisher-5]: process started with pid [30882]
+[INFO] [static_transform_publisher-6]: process started with pid [30883]
+[INFO] [python3-7]: process started with pid [30884]
+[INFO] [python3-8]: process started with pid [30885]
+[INFO] [python3-9]: process started with pid [30886]
+[static_transform_publisher-5] [INFO] [1796514241.122766757] [lidar_static_tf]: Spinning until stopped - publishing transform
+[static_transform_publisher-5] translation: ('0.000000', '0.000000', '0.290000')
+[static_transform_publisher-5] rotation: ('0.000000', '0.000000', '0.000000', '1.000000')
+[static_transform_publisher-5] from 'base_link' to 'junhui_robot/base_link/lidar'
+[static_transform_publisher-6] [INFO] [1796514241.124322250] [camera_static_tf]: Spinning until stopped - publishing transform
+[static_transform_publisher-6] translation: ('0.180000', '0.000000', '0.240000')
+[static_transform_publisher-6] rotation: ('-0.500000', '0.500000', '-0.500000', '0.500000')
+[static_transform_publisher-6] from 'base_link' to 'junhui_robot/base_link/rgbd_camera'
+[parameter_bridge-3] [INFO] [1796514241.169840560] [ros_gz_bridge]: Creating ROS->GZ Bridge: [/cmd_vel (geometry_msgs/msg/Twist) -> /cmd_vel (gz.msgs.Twist)] (Lazy 0)
+[parameter_bridge-3] [INFO] [1796514241.173082547] [ros_gz_bridge]: Creating GZ->ROS Bridge: [/odom (gz.msgs.Odometry) -> /odom (nav_msgs/msg/Odometry)] (Lazy 0)
+[parameter_bridge-3] [INFO] [1796514241.179302421] [ros_gz_bridge]: Creating GZ->ROS Bridge: [/tf (gz.msgs.Pose_V) -> /tf (tf2_msgs/msg/TFMessage)] (Lazy 0)
+[parameter_bridge-3] [INFO] [1796514241.185736194] [ros_gz_bridge]: Creating GZ->ROS Bridge: [/clock (gz.msgs.Clock) -> /clock (rosgraph_msgs/msg/Clock)] (Lazy 0)
+[parameter_bridge-3] [INFO] [1796514241.189036280] [ros_gz_bridge]: Creating GZ->ROS Bridge: [/scan (gz.msgs.LaserScan) -> /scan (sensor_msgs/msg/LaserScan)] (Lazy 0)
+[parameter_bridge-3] [INFO] [1796514241.197989343] [ros_gz_bridge]: Creating GZ->ROS Bridge: [/camera/image (gz.msgs.Image) -> /camera/image (sensor_msgs/msg/Image)] (Lazy 0)
+[parameter_bridge-3] [INFO] [1796514241.199544736] [ros_gz_bridge]: Creating GZ->ROS Bridge: [/camera/depth_image (gz.msgs.Image) -> /camera/depth_image (sensor_msgs/msg/Image)] (Lazy 0)
+[parameter_bridge-3] [INFO] [1796514241.200743331] [ros_gz_bridge]: Creating GZ->ROS Bridge: [/camera/camera_info (gz.msgs.CameraInfo) -> /camera/camera_info (sensor_msgs/msg/CameraInfo)] (Lazy 0)
+[parameter_bridge-3] [INFO] [1796514241.202237525] [ros_gz_bridge]: Creating GZ->ROS Bridge: [/joint_states (gz.msgs.Model) -> /joint_states (sensor_msgs/msg/JointState)] (Lazy 0)
+[python3-7] [INFO] [1796514241.823877927] [ground_truth_publisher]: Waiting for junhui_robot ground truth.
+[INFO] [ros2-10]: process started with pid [31027]
+[ros2-10] [INFO] [launch]: All log files can be found below /home/armand/.ros/log/2026-12-05-23-44-02-388934-DESKTOP-2VBNKEQ-31027
+[ros2-10] [INFO] [launch]: Default logging verbosity is set to INFO
+[python3-9] [INFO] [1796514242.484231508] [localisation]: Particle filter: n_particles=500, seed=0, alphas=(0.05, 0.05, 0.05, 0.05)
+[python3-9] [INFO] [1796514242.484997305] [localisation]: (sigma_hit, z_hit, z_rand, z_max) = (0.15, 0.9, 0.1, 8.0), transform_tolerance=0.2
+[python3-9] [INFO] [1796514242.485667802] [localisation]: Initial pose: (0.0, 0.0, 0.0), sigma_xy=0.05, sigma_theta=0.03
+[python3-9] [INFO] [1796514242.503875527] [localisation]: Localisation node started
+[create-2] [INFO] [1796514242.559035702] [ros_gz_sim]: Entity creation successful.
+[INFO] [create-2]: process has finished cleanly [pid 30879]
+[ros2-10] [INFO] [async_slam_toolbox_node-1]: process started with pid [31060]
+[ros2-10] [async_slam_toolbox_node-1] [INFO] [1796514242.860181369] [slam_toolbox]: Node using stack size 40000000
+[ros2-10] [async_slam_toolbox_node-1] [INFO] [1796514243.275408692] [slam_toolbox]: Configuring
+[python3-4] [INFO] [1796514243.299301696] [marker_detector]: Detector started. Waiting for camera data.
+[ros2-10] [async_slam_toolbox_node-1] [INFO] [1796514243.310341352] [slam_toolbox]: Using solver plugin solver_plugins::CeresSolver
+[ros2-10] [async_slam_toolbox_node-1] [INFO] [1796514243.311258648] [slam_toolbox]: CeresSolver: Using SCHUR_JACOBI preconditioner.
+[ros2-10] [INFO] [launch.user]: [LifecycleLaunch] Slamtoolbox node is activating.
+[ros2-10] [async_slam_toolbox_node-1] [INFO] [1796514243.353871277] [slam_toolbox]: Activating
+[INFO] [ros2-11]: process started with pid [31117]
+[ros2-11] [INFO] [launch]: All log files can be found below /home/armand/.ros/log/2026-12-05-23-44-04-381986-DESKTOP-2VBNKEQ-31117
+[ros2-11] [INFO] [launch]: Default logging verbosity is set to INFO
+[ros2-11] [INFO] [controller_server-1]: process started with pid [31166]
+[ros2-11] [INFO] [smoother_server-2]: process started with pid [31168]
+[ros2-11] [INFO] [planner_server-3]: process started with pid [31169]
+[ros2-11] [INFO] [route_server-4]: process started with pid [31171]
+[ros2-11] [INFO] [behavior_server-5]: process started with pid [31173]
+[ros2-11] [INFO] [bt_navigator-6]: process started with pid [31175]
+[ros2-11] [INFO] [waypoint_follower-7]: process started with pid [31177]
+[ros2-11] [INFO] [velocity_smoother-8]: process started with pid [31179]
+[ros2-11] [INFO] [collision_monitor-9]: process started with pid [31180]
+[ros2-11] [INFO] [opennav_docking-10]: process started with pid [31187]
+[ros2-11] [INFO] [lifecycle_manager-11]: process started with pid [31190]
+[ros2-11] [bt_navigator-6] [INFO] [1796514244.893216122] [bt_navigator]: 
+[ros2-11] [bt_navigator-6] 	bt_navigator lifecycle node launched. 
+[ros2-11] [bt_navigator-6] 	Waiting on external lifecycle transitions to activate
+[ros2-11] [bt_navigator-6] 	See https://design.ros2.org/articles/node_lifecycle.html for more information.
+[ros2-11] [velocity_smoother-8] [INFO] [1796514244.896835431] [velocity_smoother]: 
+[ros2-11] [velocity_smoother-8] 	velocity_smoother lifecycle node launched. 
+[ros2-11] [velocity_smoother-8] 	Waiting on external lifecycle transitions to activate
+[ros2-11] [velocity_smoother-8] 	See https://design.ros2.org/articles/node_lifecycle.html for more information.
+[ros2-11] [waypoint_follower-7] [INFO] [1796514244.916824082] [waypoint_follower]: 
+[ros2-11] [waypoint_follower-7] 	waypoint_follower lifecycle node launched. 
+[ros2-11] [waypoint_follower-7] 	Waiting on external lifecycle transitions to activate
+[ros2-11] [waypoint_follower-7] 	See https://design.ros2.org/articles/node_lifecycle.html for more information.
+[ros2-11] [planner_server-3] [INFO] [1796514244.925196803] [planner_server]: 
+[ros2-11] [planner_server-3] 	planner_server lifecycle node launched. 
+[ros2-11] [planner_server-3] 	Waiting on external lifecycle transitions to activate
+[ros2-11] [planner_server-3] 	See https://design.ros2.org/articles/node_lifecycle.html for more information.
+[ros2-11] [waypoint_follower-7] [INFO] [1796514244.930338116] [waypoint_follower]: Creating
+[ros2-11] [bt_navigator-6] [INFO] [1796514244.959265289] [bt_navigator]: Creating
+[ros2-11] [planner_server-3] [INFO] [1796514244.960340192] [planner_server]: Creating
+[python3-9] [INFO] [1796514245.143939170] [localisation]: Waiting for '/map'
+[python3-7] [INFO] [1796514245.420803196] [ground_truth_publisher]: Publishing /evaluation/ground_truth_pose in world frame.
+[ros2-11] [lifecycle_manager-11] [INFO] [1796514245.453050181] [lifecycle_manager_navigation]: Creating
+[ros2-11] [lifecycle_manager-11] [INFO] [1796514245.468652822] [lifecycle_manager_navigation]: [34m[1mCreating and initializing lifecycle service clients[0m[0m
+[ros2-11] [route_server-4] [INFO] [1796514245.690989605] [route_server]: 
+[ros2-11] [route_server-4] 	route_server lifecycle node launched. 
+[ros2-11] [route_server-4] 	Waiting on external lifecycle transitions to activate
+[ros2-11] [route_server-4] 	See https://design.ros2.org/articles/node_lifecycle.html for more information.
+[ros2-11] [smoother_server-2] [INFO] [1796514245.700088729] [smoother_server]: 
+[ros2-11] [smoother_server-2] 	smoother_server lifecycle node launched. 
+[ros2-11] [smoother_server-2] 	Waiting on external lifecycle transitions to activate
+[ros2-11] [smoother_server-2] 	See https://design.ros2.org/articles/node_lifecycle.html for more information.
+[ros2-11] [controller_server-1] [INFO] [1796514245.702151434] [controller_server]: 
+[ros2-11] [controller_server-1] 	controller_server lifecycle node launched. 
+[ros2-11] [controller_server-1] 	Waiting on external lifecycle transitions to activate
+[ros2-11] [controller_server-1] 	See https://design.ros2.org/articles/node_lifecycle.html for more information.
+[ros2-11] [smoother_server-2] [INFO] [1796514245.702381435] [smoother_server]: Creating smoother server
+[ros2-11] [opennav_docking-10] [INFO] [1796514245.703930239] [docking_server]: 
+[ros2-11] [opennav_docking-10] 	docking_server lifecycle node launched. 
+[ros2-11] [opennav_docking-10] 	Waiting on external lifecycle transitions to activate
+[ros2-11] [opennav_docking-10] 	See https://design.ros2.org/articles/node_lifecycle.html for more information.
+[ros2-11] [opennav_docking-10] [INFO] [1796514245.704077539] [docking_server]: Creating docking_server
+[ros2-11] [controller_server-1] [INFO] [1796514245.710603156] [controller_server]: Creating controller server
+[ros2-11] [collision_monitor-9] [INFO] [1796514245.721731285] [collision_monitor]: 
+[ros2-11] [collision_monitor-9] 	collision_monitor lifecycle node launched. 
+[ros2-11] [collision_monitor-9] 	Waiting on external lifecycle transitions to activate
+[ros2-11] [collision_monitor-9] 	See https://design.ros2.org/articles/node_lifecycle.html for more information.
+[ros2-11] [behavior_server-5] [INFO] [1796514245.723457490] [behavior_server]: 
+[ros2-11] [behavior_server-5] 	behavior_server lifecycle node launched. 
+[ros2-11] [behavior_server-5] 	Waiting on external lifecycle transitions to activate
+[ros2-11] [behavior_server-5] 	See https://design.ros2.org/articles/node_lifecycle.html for more information.
+[ros2-11] [planner_server-3] [INFO] [1796514245.732978715] [global_costmap.global_costmap]: 
+[ros2-11] [planner_server-3] 	global_costmap lifecycle node launched. 
+[ros2-11] [planner_server-3] 	Waiting on external lifecycle transitions to activate
+[ros2-11] [planner_server-3] 	See https://design.ros2.org/articles/node_lifecycle.html for more information.
+[ros2-11] [planner_server-3] [INFO] [1796514245.738718630] [global_costmap.global_costmap]: Creating Costmap
+[ros2-11] [controller_server-1] [INFO] [1796514245.769192210] [local_costmap.local_costmap]: 
+[ros2-11] [controller_server-1] 	local_costmap lifecycle node launched. 
+[ros2-11] [controller_server-1] 	Waiting on external lifecycle transitions to activate
+[ros2-11] [controller_server-1] 	See https://design.ros2.org/articles/node_lifecycle.html for more information.
+[ros2-11] [controller_server-1] [INFO] [1796514245.770001412] [local_costmap.local_costmap]: Creating Costmap
+[ros2-11] [lifecycle_manager-11] [INFO] [1796514246.797214973] [lifecycle_manager_navigation]: [34m[1mStarting managed nodes bringup...[0m[0m
+[ros2-11] [lifecycle_manager-11] [INFO] [1796514246.797316774] [lifecycle_manager_navigation]: [34m[1mConfiguring controller_server[0m[0m
+[ros2-11] [controller_server-1] [INFO] [1796514246.798120576] [controller_server]: Configuring controller interface
+[ros2-11] [controller_server-1] [INFO] [1796514246.798369476] [controller_server]: getting progress checker plugins..
+[ros2-11] [controller_server-1] [INFO] [1796514246.798957578] [controller_server]: getting goal checker plugins..
+[ros2-11] [controller_server-1] [INFO] [1796514246.799168379] [controller_server]: Controller frequency set to 20.0000Hz
+[ros2-11] [controller_server-1] [INFO] [1796514246.799249579] [local_costmap.local_costmap]: Configuring
+[ros2-11] [controller_server-1] [INFO] [1796514246.829585361] [local_costmap.local_costmap]: Using plugin "voxel_layer"
+[ros2-11] [controller_server-1] [INFO] [1796514246.852322923] [local_costmap.local_costmap]: Subscribed to Topics: scan
+[ros2-11] [controller_server-1] [INFO] [1796514246.887142317] [local_costmap.local_costmap]: Initialized plugin "voxel_layer"
+[ros2-11] [controller_server-1] [INFO] [1796514246.887196217] [local_costmap.local_costmap]: Using plugin "inflation_layer"
+[ros2-11] [controller_server-1] [INFO] [1796514246.888911522] [local_costmap.local_costmap]: Initialized plugin "inflation_layer"
+[ros2-11] [controller_server-1] [INFO] [1796514246.945400275] [controller_server]: Created progress_checker : progress_checker of type nav2_controller::SimpleProgressChecker
+[ros2-11] [controller_server-1] [INFO] [1796514246.946730578] [controller_server]: Controller Server has progress_checker  progress checkers available.
+[ros2-11] [controller_server-1] [INFO] [1796514246.949940487] [controller_server]: Created goal checker : general_goal_checker of type nav2_controller::SimpleGoalChecker
+[ros2-11] [controller_server-1] [INFO] [1796514246.950767489] [controller_server]: Controller Server has general_goal_checker  goal checkers available.
+[ros2-11] [controller_server-1] [INFO] [1796514246.958169609] [controller_server]: Created controller : FollowPath of type nav2_mppi_controller::MPPIController
+[ros2-11] [controller_server-1] [INFO] [1796514246.962586821] [controller_server]: Controller period is equal to model dt. Control sequence shifting is ON
+[ros2-11] [controller_server-1] [INFO] [1796514246.970602943] [controller_server]: ConstraintCritic instantiated with 1 power and 4.000000 weight.
+[ros2-11] [controller_server-1] [INFO] [1796514246.970675843] [controller_server]: Critic loaded : mppi::critics::ConstraintCritic
+[ros2-11] [controller_server-1] [INFO] [1796514246.974446953] [controller_server]: InflationCostCritic instantiated with 1 power and 300.000000 / 0.015000 weights. Critic will collision check based on circular cost.
+[ros2-11] [controller_server-1] [INFO] [1796514246.974515753] [controller_server]: Critic loaded : mppi::critics::CostCritic
+[ros2-11] [controller_server-1] [INFO] [1796514246.975872657] [controller_server]: GoalCritic instantiated with 1 power and 5.000000 weight.
+[ros2-11] [controller_server-1] [INFO] [1796514246.975930457] [controller_server]: Critic loaded : mppi::critics::GoalCritic
+[ros2-11] [controller_server-1] [INFO] [1796514246.977213661] [controller_server]: GoalAngleCritic instantiated with 1 power, 3.000000 weight, 0.500000 angular threshold and symmetric_yaw_tolerance disabled
+[ros2-11] [controller_server-1] [INFO] [1796514246.977258761] [controller_server]: Critic loaded : mppi::critics::GoalAngleCritic
+[ros2-11] [controller_server-1] [INFO] [1796514246.978907365] [controller_server]: ReferenceTrajectoryCritic instantiated with 1 power and 14.000000 weight
+[ros2-11] [controller_server-1] [INFO] [1796514246.978945865] [controller_server]: Critic loaded : mppi::critics::PathAlignCritic
+[ros2-11] [controller_server-1] [INFO] [1796514246.980404669] [controller_server]: Critic loaded : mppi::critics::PathFollowCritic
+[ros2-11] [controller_server-1] [INFO] [1796514246.982996476] [controller_server]: PathAngleCritic instantiated with 1 power and 2.000000 weight. Mode set to: Forward Preference
+[ros2-11] [controller_server-1] [INFO] [1796514246.983057376] [controller_server]: Critic loaded : mppi::critics::PathAngleCritic
+[ros2-11] [controller_server-1] [INFO] [1796514246.983748978] [controller_server]: PreferForwardCritic instantiated with 1 power and 5.000000 weight.
+[ros2-11] [controller_server-1] [INFO] [1796514246.983780178] [controller_server]: Critic loaded : mppi::critics::PreferForwardCritic
+[ros2-11] [controller_server-1] [INFO] [1796514246.990855798] [controller_server]: Optimizer reset
+[ros2-11] [controller_server-1] [INFO] [1796514247.004037233] [MPPIController]: Configured MPPI Controller: FollowPath
+[ros2-11] [controller_server-1] [INFO] [1796514247.004140534] [controller_server]: Controller Server has FollowPath  controllers available.
+[ros2-11] [lifecycle_manager-11] [INFO] [1796514247.032491213] [lifecycle_manager_navigation]: [34m[1mConfiguring smoother_server[0m[0m
+[ros2-11] [smoother_server-2] [INFO] [1796514247.033525216] [smoother_server]: Configuring smoother server
+[ros2-11] [smoother_server-2] [INFO] [1796514247.069907817] [smoother_server]: Created smoother : simple_smoother of type nav2_smoother::SimpleSmoother
+[ros2-11] [smoother_server-2] [INFO] [1796514247.070761420] [smoother_server]: Smoother Server has simple_smoother  smoothers available.
+[ros2-11] [lifecycle_manager-11] [INFO] [1796514247.093305083] [lifecycle_manager_navigation]: [34m[1mConfiguring planner_server[0m[0m
+[ros2-11] [planner_server-3] [INFO] [1796514247.093803184] [planner_server]: Configuring
+[ros2-11] [planner_server-3] [INFO] [1796514247.093870484] [global_costmap.global_costmap]: Configuring
+[ros2-11] [planner_server-3] [INFO] [1796514247.120791559] [global_costmap.global_costmap]: Using plugin "static_layer"
+[ros2-11] [planner_server-3] [INFO] [1796514247.127176577] [global_costmap.global_costmap]: Subscribing to the map topic (/map) with transient local durability
+[ros2-11] [planner_server-3] [INFO] [1796514247.132401592] [global_costmap.global_costmap]: Initialized plugin "static_layer"
+[ros2-11] [planner_server-3] [INFO] [1796514247.132475992] [global_costmap.global_costmap]: Using plugin "obstacle_layer"
+[ros2-11] [planner_server-3] [INFO] [1796514247.133685195] [global_costmap.global_costmap]: Subscribed to Topics: scan
+[ros2-11] [planner_server-3] [INFO] [1796514247.144654826] [global_costmap.global_costmap]: Initialized plugin "obstacle_layer"
+[ros2-11] [planner_server-3] [INFO] [1796514247.144717126] [global_costmap.global_costmap]: Using plugin "inflation_layer"
+[ros2-11] [planner_server-3] [INFO] [1796514247.147070833] [global_costmap.global_costmap]: Initialized plugin "inflation_layer"
+[ros2-11] [planner_server-3] [INFO] [1796514247.247081412] [planner_server]: Created global planner plugin GridBased of type nav2_navfn_planner::NavfnPlanner
+[ros2-11] [planner_server-3] [INFO] [1796514247.247173912] [planner_server]: Configuring plugin GridBased of type NavfnPlanner
+[ros2-11] [planner_server-3] [INFO] [1796514247.248238715] [planner_server]: Planner Server has GridBased  planners available.
+[ros2-11] [lifecycle_manager-11] [INFO] [1796514247.279098501] [lifecycle_manager_navigation]: [34m[1mConfiguring route_server[0m[0m
+[ros2-11] [route_server-4] [INFO] [1796514247.279652303] [route_server]: Configuring
+[ros2-11] [route_server-4] [INFO] [1796514247.361896432] [route_server]: Created GraphFileLoader GeoJsonGraphFileLoader of type nav2_route::GeoJsonGraphFileLoader
+[ros2-11] [route_server-4] [INFO] [1796514247.361949832] [route_server]: Configuring geojson graph file loader
+[ros2-11] [route_server-4] [INFO] [1796514247.361962533] [route_server]: No graph file provided to load yet.
+[ros2-11] [route_server-4] [INFO] [1796514247.367710049] [route_server]: Created edge cost function plugin DistanceScorer of type nav2_route::DistanceScorer
+[ros2-11] [route_server-4] [INFO] [1796514247.367808649] [route_server]: Configuring distance scorer.
+[ros2-11] [route_server-4] [INFO] [1796514247.368534351] [route_server]: Created edge cost function plugin CostmapScorer of type nav2_route::CostmapScorer
+[ros2-11] [route_server-4] [INFO] [1796514247.368563851] [route_server]: Configuring costmap scorer.
+[ros2-11] [route_server-4] [INFO] [1796514247.377333375] [route_server]: Created route operation AdjustSpeedLimit of type nav2_route::AdjustSpeedLimit
+[ros2-11] [route_server-4] [INFO] [1796514247.377415276] [route_server]: Configuring Adjust speed limit operation.
+[ros2-11] [route_server-4] [INFO] [1796514247.380219883] [route_server]: Created route operation ReroutingService of type nav2_route::ReroutingService
+[ros2-11] [route_server-4] [INFO] [1796514247.380301684] [route_server]: Configuring Rerouting service operation.
+[ros2-11] [route_server-4] [INFO] [1796514247.386084200] [route_server]: Created route operation CollisionMonitor of type nav2_route::CollisionMonitor
+[ros2-11] [route_server-4] [INFO] [1796514247.386378201] [route_server]: Using costmap topic: local_costmap/costmap_raw instead of server costmap topic: global_costmap/costmap_raw for CollisionMonitor.
+[ros2-11] [lifecycle_manager-11] [INFO] [1796514247.398676535] [lifecycle_manager_navigation]: [34m[1mConfiguring behavior_server[0m[0m
+[ros2-11] [behavior_server-5] [INFO] [1796514247.399368437] [behavior_server]: Configuring
+[ros2-11] [behavior_server-5] [INFO] [1796514247.415315881] [behavior_server]: Creating behavior plugin spin of type nav2_behaviors::Spin
+[ros2-11] [behavior_server-5] [INFO] [1796514247.419281693] [behavior_server]: Creating behavior plugin backup of type nav2_behaviors::BackUp
+[ros2-11] [behavior_server-5] [INFO] [1796514247.423114503] [behavior_server]: Creating behavior plugin drive_on_heading of type nav2_behaviors::DriveOnHeading
+[ros2-11] [behavior_server-5] [INFO] [1796514247.427157615] [behavior_server]: Creating behavior plugin assisted_teleop of type nav2_behaviors::AssistedTeleop
+[ros2-11] [behavior_server-5] [INFO] [1796514247.435110337] [behavior_server]: Creating behavior plugin wait of type nav2_behaviors::Wait
+[ros2-11] [behavior_server-5] [INFO] [1796514247.455807694] [behavior_server]: Configuring spin
+[ros2-11] [behavior_server-5] [INFO] [1796514247.482572469] [behavior_server]: Configuring backup
+[ros2-11] [behavior_server-5] [INFO] [1796514247.501177421] [behavior_server]: Configuring drive_on_heading
+[ros2-11] [behavior_server-5] [INFO] [1796514247.518007968] [behavior_server]: Configuring assisted_teleop
+[ros2-11] [behavior_server-5] [INFO] [1796514247.542770737] [behavior_server]: Configuring wait
+[ros2-11] [lifecycle_manager-11] [INFO] [1796514247.558334681] [lifecycle_manager_navigation]: [34m[1mConfiguring velocity_smoother[0m[0m
+[ros2-11] [velocity_smoother-8] [INFO] [1796514247.559176383] [velocity_smoother]: Configuring velocity smoother
+[ros2-11] [lifecycle_manager-11] [INFO] [1796514247.579276339] [lifecycle_manager_navigation]: [34m[1mConfiguring collision_monitor[0m[0m
+[ros2-11] [collision_monitor-9] [INFO] [1796514247.579873841] [collision_monitor]: Configuring
+[ros2-11] [collision_monitor-9] [INFO] [1796514247.592490276] [collision_monitor]: [scan]: Creating Scan
+[ros2-11] [collision_monitor-9] [INFO] [1796514247.600974600] [collision_monitor]: [FootprintApproach]: Creating Polygon
+[ros2-11] [collision_monitor-9] [INFO] [1796514247.601866802] [collision_monitor]: [FootprintApproach]: Polygon points are not defined. Using dynamic subscription instead.
+[ros2-11] [collision_monitor-9] [INFO] [1796514247.605887813] [collision_monitor]: [FootprintApproach]: Making footprint subscriber on /local_costmap/published_footprint topic
+[ros2-11] [lifecycle_manager-11] [INFO] [1796514247.646262526] [lifecycle_manager_navigation]: [34m[1mConfiguring bt_navigator[0m[0m
+[ros2-11] [bt_navigator-6] [INFO] [1796514247.646865128] [bt_navigator]: Configuring
+[ros2-11] [bt_navigator-6] [INFO] [1796514247.667698786] [bt_navigator]: Creating navigator id navigate_to_pose of type nav2_bt_navigator::NavigateToPoseNavigator
+[ros2-11] [bt_navigator-6] [INFO] [1796514247.986368375] [bt_navigator]: Creating navigator id navigate_through_poses of type nav2_bt_navigator::NavigateThroughPosesNavigator
+[ros2-11] [lifecycle_manager-11] [INFO] [1796514248.056515976] [lifecycle_manager_navigation]: [34m[1mConfiguring waypoint_follower[0m[0m
+[ros2-11] [waypoint_follower-7] [INFO] [1796514248.057180678] [waypoint_follower]: Configuring
+[ros2-11] [waypoint_follower-7] [INFO] [1796514248.144045428] [waypoint_follower]: Created waypoint_task_executor : wait_at_waypoint of type nav2_waypoint_follower::WaitAtWaypoint
+[ros2-11] [lifecycle_manager-11] [INFO] [1796514248.146065633] [lifecycle_manager_navigation]: [34m[1mConfiguring docking_server[0m[0m
+[ros2-11] [opennav_docking-10] [INFO] [1796514248.146531835] [docking_server]: Configuring docking_server
+[ros2-11] [opennav_docking-10] [INFO] [1796514248.146604235] [docking_server]: Controller frequency set to 50.0000Hz
+[ros2-11] [opennav_docking-10] [INFO] [1796514248.232872183] [docking_server]: Created charging dock plugin simple_charging_dock of type opennav_docking::SimpleChargingDock
+[ros2-11] [opennav_docking-10] [WARN] [1796514248.245518319] [docking_server]: Dock database filepath nor dock parameters set. Docking actions can only be executed specifying the dock pose via the action request. Or update the dock database via the reload_database service.
+[ros2-11] [opennav_docking-10] [INFO] [1796514248.245579820] [docking_server]: Docking Server has 1 dock types and 0 dock instances available.
+[ros2-11] [lifecycle_manager-11] [INFO] [1796514248.250217633] [lifecycle_manager_navigation]: [34m[1mActivating controller_server[0m[0m
+[ros2-11] [controller_server-1] [INFO] [1796514248.251296536] [controller_server]: Activating
+[ros2-11] [controller_server-1] [INFO] [1796514248.251336636] [local_costmap.local_costmap]: Activating
+[ros2-11] [controller_server-1] [INFO] [1796514248.251347136] [local_costmap.local_costmap]: Checking transform
+[ros2-11] [controller_server-1] [INFO] [1796514248.251389736] [local_costmap.local_costmap]: Timed out waiting for transform from base_link to odom to become available, tf error: Invalid frame ID "odom" passed to canTransform argument target_frame - frame does not exist
+[ros2-11] [controller_server-1] [INFO] [1796514248.751494706] [local_costmap.local_costmap]: Timed out waiting for transform from base_link to odom to become available, tf error: Invalid frame ID "odom" passed to canTransform argument target_frame - frame does not exist
+[ros2-11] [controller_server-1] [INFO] [1796514249.252125667] [local_costmap.local_costmap]: Timed out waiting for transform from base_link to odom to become available, tf error: Invalid frame ID "odom" passed to canTransform argument target_frame - frame does not exist
+[ros2-11] [controller_server-1] [INFO] [1796514249.751505154] [local_costmap.local_costmap]: Timed out waiting for transform from base_link to odom to become available, tf error: Invalid frame ID "odom" passed to canTransform argument target_frame - frame does not exist
+[ros2-11] [controller_server-1] [INFO] [1796514250.251900758] [local_costmap.local_costmap]: Timed out waiting for transform from base_link to odom to become available, tf error: Invalid frame ID "odom" passed to canTransform argument target_frame - frame does not exist
+[ros2-11] [controller_server-1] [INFO] [1796514250.751457685] [local_costmap.local_costmap]: Timed out waiting for transform from base_link to odom to become available, tf error: Invalid frame ID "odom" passed to canTransform argument target_frame - frame does not exist
+[ros2-11] [controller_server-1] [INFO] [1796514251.251483232] [local_costmap.local_costmap]: Timed out waiting for transform from base_link to odom to become available, tf error: Invalid frame ID "odom" passed to canTransform argument target_frame - frame does not exist
+[ros2-11] [controller_server-1] [INFO] [1796514251.751463103] [local_costmap.local_costmap]: Timed out waiting for transform from base_link to odom to become available, tf error: Invalid frame ID "odom" passed to canTransform argument target_frame - frame does not exist
+[ros2-11] [controller_server-1] [INFO] [1796514252.251458923] [local_costmap.local_costmap]: Timed out waiting for transform from base_link to odom to become available, tf error: Invalid frame ID "odom" passed to canTransform argument target_frame - frame does not exist
+[ros2-11] [controller_server-1] [INFO] [1796514252.751471664] [local_costmap.local_costmap]: Timed out waiting for transform from base_link to odom to become available, tf error: Invalid frame ID "odom" passed to canTransform argument target_frame - frame does not exist
+[ros2-11] [controller_server-1] [INFO] [1796514253.251467825] [local_costmap.local_costmap]: Timed out waiting for transform from base_link to odom to become available, tf error: Invalid frame ID "odom" passed to canTransform argument target_frame - frame does not exist
+[ros2-11] [controller_server-1] [INFO] [1796514253.751682409] [local_costmap.local_costmap]: Timed out waiting for transform from base_link to odom to become available, tf error: Invalid frame ID "odom" passed to canTransform argument target_frame - frame does not exist
+[ros2-11] [controller_server-1] [INFO] [1796514254.251450612] [local_costmap.local_costmap]: Timed out waiting for transform from base_link to odom to become available, tf error: Invalid frame ID "odom" passed to canTransform argument target_frame - frame does not exist
+[ros2-11] [controller_server-1] [INFO] [1796514254.751512136] [local_costmap.local_costmap]: Timed out waiting for transform from base_link to odom to become available, tf error: Invalid frame ID "odom" passed to canTransform argument target_frame - frame does not exist
+[ros2-11] [controller_server-1] [INFO] [1796514255.251454881] [local_costmap.local_costmap]: Timed out waiting for transform from base_link to odom to become available, tf error: Invalid frame ID "odom" passed to canTransform argument target_frame - frame does not exist
+[ros2-11] [controller_server-1] [INFO] [1796514255.751476147] [local_costmap.local_costmap]: Timed out waiting for transform from base_link to odom to become available, tf error: Invalid frame ID "odom" passed to canTransform argument target_frame - frame does not exist
+[ros2-11] [controller_server-1] [INFO] [1796514256.251442134] [local_costmap.local_costmap]: Timed out waiting for transform from base_link to odom to become available, tf error: Invalid frame ID "odom" passed to canTransform argument target_frame - frame does not exist
+[ros2-11] [controller_server-1] [INFO] [1796514256.751467123] [local_costmap.local_costmap]: Timed out waiting for transform from base_link to odom to become available, tf error: Invalid frame ID "odom" passed to canTransform argument target_frame - frame does not exist
+[ros2-11] [controller_server-1] [INFO] [1796514257.251457593] [local_costmap.local_costmap]: Timed out waiting for transform from base_link to odom to become available, tf error: Invalid frame ID "odom" passed to canTransform argument target_frame - frame does not exist
+[ros2-11] [controller_server-1] [INFO] [1796514257.751476984] [local_costmap.local_costmap]: Timed out waiting for transform from base_link to odom to become available, tf error: Invalid frame ID "odom" passed to canTransform argument target_frame - frame does not exist
+[ros2-11] [controller_server-1] [INFO] [1796514258.251484195] [local_costmap.local_costmap]: Timed out waiting for transform from base_link to odom to become available, tf error: Invalid frame ID "odom" passed to canTransform argument target_frame - frame does not exist
+[ros2-11] [controller_server-1] [INFO] [1796514258.751470227] [local_costmap.local_costmap]: Timed out waiting for transform from base_link to odom to become available, tf error: Invalid frame ID "odom" passed to canTransform argument target_frame - frame does not exist
+[ros2-11] [controller_server-1] [INFO] [1796514259.251479780] [local_costmap.local_costmap]: Timed out waiting for transform from base_link to odom to become available, tf error: Invalid frame ID "odom" passed to canTransform argument target_frame - frame does not exist
+[ros2-11] [controller_server-1] [INFO] [1796514259.751486554] [local_costmap.local_costmap]: Timed out waiting for transform from base_link to odom to become available, tf error: Invalid frame ID "odom" passed to canTransform argument target_frame - frame does not exist
+[gz-1] NodeShared::Publish() Error: Interrupted system call
+[ros2-11] [controller_server-1] [INFO] [1796514260.251776386] [local_costmap.local_costmap]: Timed out waiting for transform from base_link to odom to become available, tf error: Invalid frame ID "odom" passed to canTransform argument target_frame - frame does not exist
+[ros2-11] [controller_server-1] [INFO] [1796514260.751458064] [local_costmap.local_costmap]: Timed out waiting for transform from base_link to odom to become available, tf error: Invalid frame ID "odom" passed to canTransform argument target_frame - frame does not exist
+[ros2-11] [controller_server-1] [INFO] [1796514261.251484762] [local_costmap.local_costmap]: Timed out waiting for transform from base_link to odom to become available, tf error: Invalid frame ID "odom" passed to canTransform argument target_frame - frame does not exist
+[ros2-11] [controller_server-1] [INFO] [1796514261.751498981] [local_costmap.local_costmap]: Timed out waiting for transform from base_link to odom to become available, tf error: Invalid frame ID "odom" passed to canTransform argument target_frame - frame does not exist
+[ros2-11] [controller_server-1] [INFO] [1796514262.251523821] [local_costmap.local_costmap]: Timed out waiting for transform from base_link to odom to become available, tf error: Invalid frame ID "odom" passed to canTransform argument target_frame - frame does not exist
+[ros2-11] [controller_server-1] [INFO] [1796514262.751477681] [local_costmap.local_costmap]: Timed out waiting for transform from base_link to odom to become available, tf error: Invalid frame ID "odom" passed to canTransform argument target_frame - frame does not exist
+[ros2-11] [controller_server-1] [INFO] [1796514263.251465361] [local_costmap.local_costmap]: Timed out waiting for transform from base_link to odom to become available, tf error: Invalid frame ID "odom" passed to canTransform argument target_frame - frame does not exist
+[ros2-11] [controller_server-1] [INFO] [1796514263.751473062] [local_costmap.local_costmap]: Timed out waiting for transform from base_link to odom to become available, tf error: Invalid frame ID "odom" passed to canTransform argument target_frame - frame does not exist
+[ros2-11] [controller_server-1] [INFO] [1796514264.251471084] [local_costmap.local_costmap]: Timed out waiting for transform from base_link to odom to become available, tf error: Invalid frame ID "odom" passed to canTransform argument target_frame - frame does not exist
+[ros2-11] [controller_server-1] [INFO] [1796514264.751510112] [local_costmap.local_costmap]: Timed out waiting for transform from base_link to odom to become available, tf error: Invalid frame ID "odom" passed to canTransform argument target_frame - frame does not exist
+[ros2-11] [controller_server-1] [INFO] [1796514265.251456372] [local_costmap.local_costmap]: Timed out waiting for transform from base_link to odom to become available, tf error: Invalid frame ID "odom" passed to canTransform argument target_frame - frame does not exist
+[ros2-11] [controller_server-1] [INFO] [1796514265.751504253] [local_costmap.local_costmap]: Timed out waiting for transform from base_link to odom to become available, tf error: Invalid frame ID "odom" passed to canTransform argument target_frame - frame does not exist
+[ros2-11] [controller_server-1] [INFO] [1796514266.251489154] [local_costmap.local_costmap]: Timed out waiting for transform from base_link to odom to become available, tf error: Invalid frame ID "odom" passed to canTransform argument target_frame - frame does not exist
+[ros2-11] [controller_server-1] [INFO] [1796514266.751478375] [local_costmap.local_costmap]: Timed out waiting for transform from base_link to odom to become available, tf error: Invalid frame ID "odom" passed to canTransform argument target_frame - frame does not exist
+[ros2-11] [controller_server-1] [INFO] [1796514267.251542917] [local_costmap.local_costmap]: Timed out waiting for transform from base_link to odom to become available, tf error: Invalid frame ID "odom" passed to canTransform argument target_frame - frame does not exist
+[ros2-11] [controller_server-1] [INFO] [1796514267.751466148] [local_costmap.local_costmap]: Timed out waiting for transform from base_link to odom to become available, tf error: Invalid frame ID "odom" passed to canTransform argument target_frame - frame does not exist
+[ros2-11] [controller_server-1] [INFO] [1796514268.251522817] [local_costmap.local_costmap]: Timed out waiting for transform from base_link to odom to become available, tf error: Invalid frame ID "odom" passed to canTransform argument target_frame - frame does not exist
+[ros2-11] [controller_server-1] [INFO] [1796514268.751489905] [local_costmap.local_costmap]: Timed out waiting for transform from base_link to odom to become available, tf error: Invalid frame ID "odom" passed to canTransform argument target_frame - frame does not exist
+[ros2-11] [controller_server-1] [INFO] [1796514269.251515814] [local_costmap.local_costmap]: Timed out waiting for transform from base_link to odom to become available, tf error: Invalid frame ID "odom" passed to canTransform argument target_frame - frame does not exist
+[ros2-11] [controller_server-1] [INFO] [1796514269.751479944] [local_costmap.local_costmap]: Timed out waiting for transform from base_link to odom to become available, tf error: Invalid frame ID "odom" passed to canTransform argument target_frame - frame does not exist
+[ros2-11] [controller_server-1] [INFO] [1796514270.251465693] [local_costmap.local_costmap]: Timed out waiting for transform from base_link to odom to become available, tf error: Invalid frame ID "odom" passed to canTransform argument target_frame - frame does not exist
+[ros2-11] [controller_server-1] [INFO] [1796514270.751475162] [local_costmap.local_costmap]: Timed out waiting for transform from base_link to odom to become available, tf error: Invalid frame ID "odom" passed to canTransform argument target_frame - frame does not exist
+[ros2-11] [controller_server-1] [INFO] [1796514271.251471552] [local_costmap.local_costmap]: Timed out waiting for transform from base_link to odom to become available, tf error: Invalid frame ID "odom" passed to canTransform argument target_frame - frame does not exist
+[ros2-11] [controller_server-1] [INFO] [1796514271.751470061] [local_costmap.local_costmap]: Timed out waiting for transform from base_link to odom to become available, tf error: Invalid frame ID "odom" passed to canTransform argument target_frame - frame does not exist
+[ros2-11] [controller_server-1] [INFO] [1796514272.251465591] [local_costmap.local_costmap]: Timed out waiting for transform from base_link to odom to become available, tf error: Invalid frame ID "odom" passed to canTransform argument target_frame - frame does not exist
+[ros2-11] [controller_server-1] [INFO] [1796514272.752197698] [local_costmap.local_costmap]: Timed out waiting for transform from base_link to odom to become available, tf error: Invalid frame ID "odom" passed to canTransform argument target_frame - frame does not exist
+[ros2-11] [controller_server-1] [INFO] [1796514273.251476292] [local_costmap.local_costmap]: Timed out waiting for transform from base_link to odom to become available, tf error: Invalid frame ID "odom" passed to canTransform argument target_frame - frame does not exist
+[ros2-11] [controller_server-1] [INFO] [1796514273.751466804] [local_costmap.local_costmap]: Timed out waiting for transform from base_link to odom to become available, tf error: Invalid frame ID "odom" passed to canTransform argument target_frame - frame does not exist
+[ros2-11] [controller_server-1] [INFO] [1796514274.251463536] [local_costmap.local_costmap]: Timed out waiting for transform from base_link to odom to become available, tf error: Invalid frame ID "odom" passed to canTransform argument target_frame - frame does not exist
+[ros2-11] [controller_server-1] [INFO] [1796514274.751471188] [local_costmap.local_costmap]: Timed out waiting for transform from base_link to odom to become available, tf error: Invalid frame ID "odom" passed to canTransform argument target_frame - frame does not exist
+[ros2-11] [controller_server-1] [INFO] [1796514275.251469960] [local_costmap.local_costmap]: Timed out waiting for transform from base_link to odom to become available, tf error: Invalid frame ID "odom" passed to canTransform argument target_frame - frame does not exist
+[ros2-11] [controller_server-1] [INFO] [1796514275.751462152] [local_costmap.local_costmap]: Timed out waiting for transform from base_link to odom to become available, tf error: Invalid frame ID "odom" passed to canTransform argument target_frame - frame does not exist
+[ros2-11] [controller_server-1] [INFO] [1796514276.251454194] [local_costmap.local_costmap]: Timed out waiting for transform from base_link to odom to become available, tf error: Invalid frame ID "odom" passed to canTransform argument target_frame - frame does not exist
+[ros2-11] [controller_server-1] [INFO] [1796514276.751544985] [local_costmap.local_costmap]: Timed out waiting for transform from base_link to odom to become available, tf error: Invalid frame ID "odom" passed to canTransform argument target_frame - frame does not exist
+[gz-1] NodeShared::Publish() Error: Interrupted system call
+[ros2-11] [controller_server-1] [INFO] [1796514277.251477795] [local_costmap.local_costmap]: Timed out waiting for transform from base_link to odom to become available, tf error: Invalid frame ID "odom" passed to canTransform argument target_frame - frame does not exist
+[ros2-11] [controller_server-1] [INFO] [1796514277.751464324] [local_costmap.local_costmap]: Timed out waiting for transform from base_link to odom to become available, tf error: Invalid frame ID "odom" passed to canTransform argument target_frame - frame does not exist
+[ros2-11] [controller_server-1] [INFO] [1796514278.251468774] [local_costmap.local_costmap]: Timed out waiting for transform from base_link to odom to become available, tf error: Invalid frame ID "odom" passed to canTransform argument target_frame - frame does not exist
+[ros2-11] [controller_server-1] [INFO] [1796514278.751466243] [local_costmap.local_costmap]: Timed out waiting for transform from base_link to odom to become available, tf error: Invalid frame ID "odom" passed to canTransform argument target_frame - frame does not exist
+[ros2-11] [controller_server-1] [INFO] [1796514279.251464432] [local_costmap.local_costmap]: Timed out waiting for transform from base_link to odom to become available, tf error: Invalid frame ID "odom" passed to canTransform argument target_frame - frame does not exist
+[ros2-11] [controller_server-1] [INFO] [1796514279.751492942] [local_costmap.local_costmap]: Timed out waiting for transform from base_link to odom to become available, tf error: Invalid frame ID "odom" passed to canTransform argument target_frame - frame does not exist
+[ros2-11] [controller_server-1] [INFO] [1796514280.251591271] [local_costmap.local_costmap]: Timed out waiting for transform from base_link to odom to become available, tf error: Invalid frame ID "odom" passed to canTransform argument target_frame - frame does not exist
+[ros2-11] [controller_server-1] [INFO] [1796514280.754514195] [local_costmap.local_costmap]: Timed out waiting for transform from base_link to odom to become available, tf error: Invalid frame ID "odom" passed to canTransform argument target_frame - frame does not exist
+[ros2-11] [controller_server-1] [INFO] [1796514281.251458960] [local_costmap.local_costmap]: Timed out waiting for transform from base_link to odom to become available, tf error: Invalid frame ID "odom" passed to canTransform argument target_frame - frame does not exist
+[ros2-11] [controller_server-1] [INFO] [1796514281.751557634] [local_costmap.local_costmap]: Timed out waiting for transform from base_link to odom to become available, tf error: Invalid frame ID "odom" passed to canTransform argument target_frame - frame does not exist
+[ros2-11] [controller_server-1] [INFO] [1796514282.251482129] [local_costmap.local_costmap]: Timed out waiting for transform from base_link to odom to become available, tf error: Invalid frame ID "odom" passed to canTransform argument target_frame - frame does not exist
+[ros2-11] [controller_server-1] [INFO] [1796514282.751463943] [local_costmap.local_costmap]: Timed out waiting for transform from base_link to odom to become available, tf error: Invalid frame ID "odom" passed to canTransform argument target_frame - frame does not exist
+[ros2-11] [controller_server-1] [INFO] [1796514283.251494276] [local_costmap.local_costmap]: Timed out waiting for transform from base_link to odom to become available, tf error: Invalid frame ID "odom" passed to canTransform argument target_frame - frame does not exist
+[ros2-11] [controller_server-1] [INFO] [1796514283.752713726] [local_costmap.local_costmap]: Timed out waiting for transform from base_link to odom to become available, tf error: Invalid frame ID "odom" passed to canTransform argument target_frame - frame does not exist
+[ros2-11] [controller_server-1] [INFO] [1796514284.251467102] [local_costmap.local_costmap]: Timed out waiting for transform from base_link to odom to become available, tf error: Invalid frame ID "odom" passed to canTransform argument target_frame - frame does not exist
+[ros2-11] [controller_server-1] [INFO] [1796514284.751465001] [local_costmap.local_costmap]: Timed out waiting for transform from base_link to odom to become available, tf error: Invalid frame ID "odom" passed to canTransform argument target_frame - frame does not exist
+[ros2-11] [controller_server-1] [INFO] [1796514285.251591601] [local_costmap.local_costmap]: Timed out waiting for transform from base_link to odom to become available, tf error: Invalid frame ID "odom" passed to canTransform argument target_frame - frame does not exist
+[ros2-11] [controller_server-1] [INFO] [1796514285.751456019] [local_costmap.local_costmap]: Timed out waiting for transform from base_link to odom to become available, tf error: Invalid frame ID "odom" passed to canTransform argument target_frame - frame does not exist
+[ros2-11] [controller_server-1] [INFO] [1796514286.251468757] [local_costmap.local_costmap]: Timed out waiting for transform from base_link to odom to become available, tf error: Invalid frame ID "odom" passed to canTransform argument target_frame - frame does not exist
+[ros2-11] [controller_server-1] [INFO] [1796514286.751456515] [local_costmap.local_costmap]: Timed out waiting for transform from base_link to odom to become available, tf error: Invalid frame ID "odom" passed to canTransform argument target_frame - frame does not exist
+[ros2-11] [controller_server-1] [INFO] [1796514287.251481192] [local_costmap.local_costmap]: Timed out waiting for transform from base_link to odom to become available, tf error: Invalid frame ID "odom" passed to canTransform argument target_frame - frame does not exist
+[ros2-11] [controller_server-1] [INFO] [1796514287.751472189] [local_costmap.local_costmap]: Timed out waiting for transform from base_link to odom to become available, tf error: Invalid frame ID "odom" passed to canTransform argument target_frame - frame does not exist
+[ros2-11] [controller_server-1] [INFO] [1796514288.251482605] [local_costmap.local_costmap]: Timed out waiting for transform from base_link to odom to become available, tf error: Invalid frame ID "odom" passed to canTransform argument target_frame - frame does not exist
+[ros2-11] [controller_server-1] [INFO] [1796514288.751458105] [local_costmap.local_costmap]: Timed out waiting for transform from base_link to odom to become available, tf error: Invalid frame ID "odom" passed to canTransform argument target_frame - frame does not exist
+[ros2-11] [controller_server-1] [INFO] [1796514289.251468281] [local_costmap.local_costmap]: Timed out waiting for transform from base_link to odom to become available, tf error: Invalid frame ID "odom" passed to canTransform argument target_frame - frame does not exist
+[ros2-11] [controller_server-1] [INFO] [1796514289.751468978] [local_costmap.local_costmap]: Timed out waiting for transform from base_link to odom to become available, tf error: Invalid frame ID "odom" passed to canTransform argument target_frame - frame does not exist
+[ros2-11] [controller_server-1] [INFO] [1796514290.251474093] [local_costmap.local_costmap]: Timed out waiting for transform from base_link to odom to become available, tf error: Invalid frame ID "odom" passed to canTransform argument target_frame - frame does not exist
+[ros2-11] [controller_server-1] [INFO] [1796514290.751462328] [local_costmap.local_costmap]: Timed out waiting for transform from base_link to odom to become available, tf error: Invalid frame ID "odom" passed to canTransform argument target_frame - frame does not exist
+[ros2-11] [controller_server-1] [INFO] [1796514291.251659658] [local_costmap.local_costmap]: Timed out waiting for transform from base_link to odom to become available, tf error: Invalid frame ID "odom" passed to canTransform argument target_frame - frame does not exist
+[ros2-11] [controller_server-1] [INFO] [1796514291.751560290] [local_costmap.local_costmap]: Timed out waiting for transform from base_link to odom to become available, tf error: Invalid frame ID "odom" passed to canTransform argument target_frame - frame does not exist
+[ros2-11] [controller_server-1] [INFO] [1796514292.251473341] [local_costmap.local_costmap]: Timed out waiting for transform from base_link to odom to become available, tf error: Invalid frame ID "odom" passed to canTransform argument target_frame - frame does not exist
+[ros2-11] [controller_server-1] [INFO] [1796514292.751476713] [local_costmap.local_costmap]: Timed out waiting for transform from base_link to odom to become available, tf error: Invalid frame ID "odom" passed to canTransform argument target_frame - frame does not exist
+[ros2-11] [controller_server-1] [INFO] [1796514293.251467703] [local_costmap.local_costmap]: Timed out waiting for transform from base_link to odom to become available, tf error: Invalid frame ID "odom" passed to canTransform argument target_frame - frame does not exist
+[ros2-11] [controller_server-1] [INFO] [1796514293.751457112] [local_costmap.local_costmap]: Timed out waiting for transform from base_link to odom to become available, tf error: Invalid frame ID "odom" passed to canTransform argument target_frame - frame does not exist
+[ros2-11] [controller_server-1] [INFO] [1796514294.251459641] [local_costmap.local_costmap]: Timed out waiting for transform from base_link to odom to become available, tf error: Invalid frame ID "odom" passed to canTransform argument target_frame - frame does not exist
+[ros2-11] [controller_server-1] [INFO] [1796514294.751461489] [local_costmap.local_costmap]: Timed out waiting for transform from base_link to odom to become available, tf error: Invalid frame ID "odom" passed to canTransform argument target_frame - frame does not exist
+[ros2-11] [controller_server-1] [INFO] [1796514295.251465257] [local_costmap.local_costmap]: Timed out waiting for transform from base_link to odom to become available, tf error: Invalid frame ID "odom" passed to canTransform argument target_frame - frame does not exist
+[WARNING] [launch]: user interrupted with ctrl-c (SIGINT)
+[static_transform_publisher-6] [INFO] [1796514295.722025773] [rclcpp]: signal_handler(SIGINT/SIGTERM)
+[ros2-10] [WARNING] [launch]: user interrupted with ctrl-c (SIGINT)
+[ros2-11] [WARNING] [launch]: user interrupted with ctrl-c (SIGINT)
+[static_transform_publisher-5] [INFO] [1796514295.734868804] [rclcpp]: signal_handler(SIGINT/SIGTERM)
+[parameter_bridge-3] [INFO] [1796514295.735735806] [rclcpp]: signal_handler(SIGINT/SIGTERM)
+[ros2-11] [opennav_docking-10] [INFO] [1796514295.722056473] [rclcpp]: signal_handler(SIGINT/SIGTERM)
+[ros2-11] [opennav_docking-10] [INFO] [1796514295.722175674] [docking_server]: Running Nav2 LifecycleNode rcl preshutdown (docking_server)
+[ros2-11] [opennav_docking-10] [INFO] [1796514295.722280874] [docking_server]: Cleaning up docking_server
+[ros2-11] [INFO] [lifecycle_manager-11]: sending signal 'SIGINT' to process[lifecycle_manager-11]
+[ros2-11] [INFO] [opennav_docking-10]: sending signal 'SIGINT' to process[opennav_docking-10]
+[ros2-11] [INFO] [collision_monitor-9]: sending signal 'SIGINT' to process[collision_monitor-9]
+[ros2-11] [INFO] [velocity_smoother-8]: sending signal 'SIGINT' to process[velocity_smoother-8]
+[ros2-11] [INFO] [waypoint_follower-7]: sending signal 'SIGINT' to process[waypoint_follower-7]
+[ros2-11] [INFO] [bt_navigator-6]: sending signal 'SIGINT' to process[bt_navigator-6]
+[ros2-11] [INFO] [behavior_server-5]: sending signal 'SIGINT' to process[behavior_server-5]
+[ros2-11] [INFO] [route_server-4]: sending signal 'SIGINT' to process[route_server-4]
+[ros2-11] [ERROR] [velocity_smoother-8]: process has died [pid 31179, exit code -2, cmd '/opt/ros/jazzy/lib/nav2_velocity_smoother/velocity_smoother --ros-args --log-level info --ros-args -r __node:=velocity_smoother -p use_sim_time:=True --params-file /tmp/launch_params_yq1snva7 -r /tf:=tf -r /tf_static:=tf_static -r cmd_vel:=cmd_vel_nav'].
+[ros2-11] [INFO] [planner_server-3]: sending signal 'SIGINT' to process[planner_server-3]
+[ros2-11] [INFO] [smoother_server-2]: sending signal 'SIGINT' to process[smoother_server-2]
+[ros2-11] [INFO] [controller_server-1]: sending signal 'SIGINT' to process[controller_server-1]
+[ros2-11] [velocity_smoother-8] [INFO] [1796514295.722355574] [rclcpp]: signal_handler(SIGINT/SIGTERM)
+[ros2-11] [velocity_smoother-8] [INFO] [1796514295.722463674] [velocity_smoother]: Running Nav2 LifecycleNode rcl preshutdown (velocity_smoother)
+[ros2-11] [velocity_smoother-8] [INFO] [1796514295.722538375] [velocity_smoother]: Cleaning up
+[ros2-11] [velocity_smoother-8] [INFO] [1796514295.722584975] [velocity_smoother]: Destroying bond (velocity_smoother) to lifecycle manager.
+[ros2-11] [waypoint_follower-7] [INFO] [1796514295.722677075] [rclcpp]: signal_handler(SIGINT/SIGTERM)
+[ros2-11] [waypoint_follower-7] [INFO] [1796514295.722785275] [waypoint_follower]: Running Nav2 LifecycleNode rcl preshutdown (waypoint_follower)
+[ros2-11] [waypoint_follower-7] [INFO] [1796514295.722913175] [waypoint_follower]: Cleaning up
+[ros2-11] [waypoint_follower-7] [INFO] [1796514295.753787949] [waypoint_follower]: Destroying bond (waypoint_follower) to lifecycle manager.
+[ros2-11] [ERROR] [controller_server-1]: process has died [pid 31166, exit code -2, cmd '/opt/ros/jazzy/lib/nav2_controller/controller_server --ros-args --log-level info --ros-args -p use_sim_time:=True --params-file /tmp/launch_params_yq1snva7 -r /tf:=tf -r /tf_static:=tf_static -r cmd_vel:=cmd_vel_nav'].
+[ros2-11] [lifecycle_manager-11] [INFO] [1796514295.723636677] [rclcpp]: signal_handler(SIGINT/SIGTERM)
+[ros2-11] [lifecycle_manager-11] [INFO] [1796514295.723736877] [lifecycle_manager_navigation]: Running Nav2 LifecycleManager rcl preshutdown (lifecycle_manager_navigation)
+[ros2-11] [behavior_server-5] [INFO] [1796514295.723818878] [rclcpp]: signal_handler(SIGINT/SIGTERM)
+[ros2-11] [behavior_server-5] [INFO] [1796514295.723906278] [behavior_server]: Running Nav2 LifecycleNode rcl preshutdown (behavior_server)
+[ros2-11] [behavior_server-5] [INFO] [1796514295.723980578] [behavior_server]: Cleaning up
+[ros2-11] [controller_server-1] [INFO] [1796514295.724705980] [rclcpp]: signal_handler(SIGINT/SIGTERM)
+[ros2-11] [controller_server-1] [INFO] [1796514295.724804680] [controller_server]: Running Nav2 LifecycleNode rcl preshutdown (controller_server)
+[ros2-11] [controller_server-1] [INFO] [1796514295.724844980] [controller_server]: Destroying bond (controller_server) to lifecycle manager.
+[ros2-11] [controller_server-1] [INFO] [1796514295.725997983] [local_costmap.local_costmap]: start
+[ros2-11] [controller_server-1] [ERROR] [1796514295.726198583] [local_costmap.local_costmap]: Caught exception in callback for transition 13
+[ros2-11] [controller_server-1] [ERROR] [1796514295.726207183] [local_costmap.local_costmap]: Original error: could not create subscription: rcl node's context is invalid, at ./src/rcl/node.c:404
+[ros2-11] [controller_server-1] [ERROR] [1796514295.726223483] [local_costmap.local_costmap]: Failed to finish transition 3. Current state is now: errorprocessing (Could not publish transition: publisher's context is invalid, at ./src/rcl/publisher.c:423, at ./src/rcl_lifecycle.c:368)
+[ros2-11] [controller_server-1] [ERROR] [1796514295.726236683] [controller_server]: Failed to finish transition 3. Current state is now: inactive (Could not publish transition: publisher's context is invalid, at ./src/rcl/publisher.c:423, at ./src/rcl_lifecycle.c:368)
+[ros2-11] [route_server-4] [INFO] [1796514295.725893783] [rclcpp]: signal_handler(SIGINT/SIGTERM)
+[ros2-11] [route_server-4] [INFO] [1796514295.726001883] [route_server]: Running Nav2 LifecycleNode rcl preshutdown (route_server)
+[ros2-11] [route_server-4] [INFO] [1796514295.726072383] [route_server]: Cleaning up
+[ros2-11] [bt_navigator-6] [INFO] [1796514295.727969787] [rclcpp]: signal_handler(SIGINT/SIGTERM)
+[ros2-11] [bt_navigator-6] [INFO] [1796514295.728084888] [bt_navigator]: Running Nav2 LifecycleNode rcl preshutdown (bt_navigator)
+[ros2-11] [bt_navigator-6] [INFO] [1796514295.728148688] [bt_navigator]: Cleaning up
+[ros2-11] [collision_monitor-9] [INFO] [1796514295.728219688] [rclcpp]: signal_handler(SIGINT/SIGTERM)
+[ros2-11] [collision_monitor-9] [INFO] [1796514295.728313788] [collision_monitor]: Running Nav2 LifecycleNode rcl preshutdown (collision_monitor)
+[ros2-11] [collision_monitor-9] [INFO] [1796514295.728384388] [collision_monitor]: Cleaning up
+[ros2-11] [collision_monitor-9] [INFO] [1796514295.728423389] [collision_monitor]: [FootprintApproach]: Destroying Polygon
+[ros2-11] [collision_monitor-9] [INFO] [1796514295.728440489] [collision_monitor]: [scan]: Destroying Scan
+[ros2-11] [collision_monitor-9] [INFO] [1796514295.759623263] [collision_monitor]: Destroying bond (collision_monitor) to lifecycle manager.
+[ros2-11] [planner_server-3] [INFO] [1796514295.733885902] [rclcpp]: signal_handler(SIGINT/SIGTERM)
+[ros2-11] [planner_server-3] [INFO] [1796514295.734058902] [planner_server]: Running Nav2 LifecycleNode rcl preshutdown (planner_server)
+[ros2-11] [planner_server-3] [INFO] [1796514295.734137802] [planner_server]: Cleaning up
+[ros2-11] [behavior_server-5] [INFO] [1796514295.792755241] [behavior_server]: Destroying bond (behavior_server) to lifecycle manager.
+[ros2-11] [smoother_server-2] [INFO] [1796514295.794329045] [rclcpp]: signal_handler(SIGINT/SIGTERM)
+[ros2-11] [smoother_server-2] [INFO] [1796514295.794464245] [smoother_server]: Running Nav2 LifecycleNode rcl preshutdown (smoother_server)
+[ros2-11] [smoother_server-2] [INFO] [1796514295.794553645] [smoother_server]: Cleaning up
+[ros2-11] [collision_monitor-9] [INFO] [1796514295.794518045] [rclcpp]: signal_handler(SIGINT/SIGTERM)
+[ros2-11] [velocity_smoother-8] [INFO] [1796514295.795455648] [velocity_smoother]: Destroying
+[ros2-11] [waypoint_follower-7] [INFO] [1796514295.799155656] [rclcpp]: signal_handler(SIGINT/SIGTERM)
+[ros2-11] [planner_server-3] [INFO] [1796514295.806562974] [global_costmap.global_costmap]: Cleaning up
+[ros2-11] [waypoint_follower-7] [INFO] [1796514295.825379419] [waypoint_follower]: Destroying
+[ros2-11] [behavior_server-5] [INFO] [1796514295.830773331] [rclcpp]: signal_handler(SIGINT/SIGTERM)
+[INFO] [parameter_bridge-3]: process has finished cleanly [pid 30880]
+[INFO] [static_transform_publisher-6]: process has finished cleanly [pid 30883]
+[INFO] [python3-9]: process has finished cleanly [pid 30886]
+[ros2-10] [INFO] [async_slam_toolbox_node-1]: sending signal 'SIGINT' to process[async_slam_toolbox_node-1]
+[ros2-10] [async_slam_toolbox_node-1] [INFO] [1796514295.729059490] [rclcpp]: signal_handler(SIGINT/SIGTERM)
+[ros2-10] [ERROR] [async_slam_toolbox_node-1]: process has died [pid 31060, exit code -2, cmd '/opt/ros/jazzy/lib/slam_toolbox/async_slam_toolbox_node --ros-args -r __node:=slam_toolbox -r __ns:=/ --params-file /home/armand/robotics_assignment/config/slam_mapping_only.yaml --params-file /tmp/launch_params_9_3ttrgx'].
+[INFO] [ros2-10]: process has finished cleanly [pid 31027]
+[ros2-11] [planner_server-3] [INFO] [1796514296.848072669] [planner_server]: Cleaning up plugin GridBased of type NavfnPlanner
+[ros2-11] [planner_server-3] [INFO] [1796514296.848318069] [planner_server]: Destroying plugin GridBased of type NavfnPlanner
+[ros2-11] [smoother_server-2] [INFO] [1796514296.855052873] [smoother_server]: Destroying bond (smoother_server) to lifecycle manager.
+[ros2-11] [route_server-4] [INFO] [1796514296.858684076] [route_server]: Destroying bond (route_server) to lifecycle manager.
+[ros2-11] [smoother_server-2] [INFO] [1796514296.858956976] [rclcpp]: signal_handler(SIGINT/SIGTERM)
+[ros2-11] [collision_monitor-9] [INFO] [1796514296.858974576] [collision_monitor]: Destroying
+[ros2-11] [route_server-4] [INFO] [1796514296.864044079] [rclcpp]: signal_handler(SIGINT/SIGTERM)
+[ros2-11] [smoother_server-2] [INFO] [1796514296.867028081] [smoother_server]: Destroying
+[ros2-11] [opennav_docking-10] [INFO] [1796514296.867292781] [docking_server]: Destroying bond (docking_server) to lifecycle manager.
+[ros2-11] [opennav_docking-10] [INFO] [1796514296.870884983] [rclcpp]: signal_handler(SIGINT/SIGTERM)
+[ros2-11] [route_server-4] [INFO] [1796514296.886597693] [route_server]: Destroying
+[ros2-11] [opennav_docking-10] [INFO] [1796514296.898220401] [docking_server]: Destroying
+[ros2-11] [planner_server-3] [INFO] [1796514296.903141604] [planner_server]: Destroying bond (planner_server) to lifecycle manager.
+[ros2-11] [planner_server-3] [INFO] [1796514296.908285507] [rclcpp]: signal_handler(SIGINT/SIGTERM)
+[ros2-11] [planner_server-3] [INFO] [1796514296.914583211] [global_costmap.global_costmap]: Destroying
+[ros2-11] [bt_navigator-6] [INFO] [1796514296.915172511] [bt_navigator]: Completed Cleaning up
+[ros2-11] [bt_navigator-6] [INFO] [1796514296.915246511] [bt_navigator]: Destroying bond (bt_navigator) to lifecycle manager.
+[ros2-11] [bt_navigator-6] [INFO] [1796514296.922634516] [rclcpp]: signal_handler(SIGINT/SIGTERM)
+[ros2-11] [behavior_server-5] [INFO] [1796514296.924173917] [behavior_server]: Destroying
+[ros2-11] [bt_navigator-6] [INFO] [1796514296.945334231] [bt_navigator]: Destroying
+[ros2-11] [planner_server-3] [INFO] [1796514296.946666531] [planner_server]: Destroying
+[INFO] [static_transform_publisher-5]: process has finished cleanly [pid 30882]
+[ros2-11] [INFO] [waypoint_follower-7]: process has finished cleanly [pid 31177]
+[ros2-11] [INFO] [collision_monitor-9]: process has finished cleanly [pid 31180]
+[ros2-11] [INFO] [smoother_server-2]: process has finished cleanly [pid 31168]
+[ros2-11] [INFO] [route_server-4]: process has finished cleanly [pid 31171]
+[ros2-11] [INFO] [opennav_docking-10]: process has finished cleanly [pid 31187]
+[ros2-11] [INFO] [behavior_server-5]: process has finished cleanly [pid 31173]
+[INFO] [python3-8]: process has finished cleanly [pid 30885]
+[INFO] [python3-7]: process has finished cleanly [pid 30884]
+[ros2-11] [INFO] [bt_navigator-6]: process has finished cleanly [pid 31175]
+[ros2-11] [INFO] [planner_server-3]: process has finished cleanly [pid 31169]
+[INFO] [gz-1]: process has finished cleanly [pid 30878]
+[ros2-11] [lifecycle_manager-11] [ERROR] [1796514297.729109083] [lifecycle_manager_navigation]: Failed to change state for node: controller_server. Exception: controller_server/get_state service client: async_send_request failed.
+[ros2-11] [lifecycle_manager-11] [ERROR] [1796514297.729208883] [lifecycle_manager_navigation]: Failed to bring up all requested nodes. Aborting bringup.
+[ros2-11] [lifecycle_manager-11] [INFO] [1796514297.741100292] [rclcpp]: signal_handler(SIGINT/SIGTERM)
+[ros2-11] [lifecycle_manager-11] [INFO] [1796514297.741200892] [lifecycle_manager_navigation]: Destroying lifecycle_manager_navigation
+[ros2-11] [INFO] [lifecycle_manager-11]: process has finished cleanly [pid 31190]
+[INFO] [ros2-11]: process has finished cleanly [pid 31117]
+[ERROR] [python3-4]: process has died [pid 30881, exit code -11, cmd 'python3 /home/armand/robotics_assignment/scripts/marker_detector.py --ros-args -p use_sim_time:=true'].
